@@ -1,0 +1,16 @@
+begin niedoida
+version: 18.10
+integral engine: OS1
+xc functionals: built-in
+begin input
+end input
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 8.37628 MB 
+
+termination: abnormal
+reason: [ERROR] Error while reading $ROOT->units->energy node.
+[PROBLEM] yaml-bad-conversion error.
+end niedoida
+timing: 0.01000s wall, 0.00000s user + 0.01000s system = 0.01000s CPU (100.0%)
+memory: 8.34448 MB 
+

@@ -34,6 +34,7 @@ parser_names = [
     "Molcas",
     "MOPAC",
     "NBO",
+    "Niedoida",
     "NWChem",
     "ORCA",
     "Psi4",

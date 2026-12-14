@@ -25,6 +25,7 @@ The current version is **cclib 1.8** (see the changelog_ for what's new). The fo
 - Molpro_ (versions 2006 and 2012)
 - MOPAC_ (version 2016)
 - NBO_ (version 7.0)
+- niedoida_ (version 18.10)
 - NWChem_ (versions 6.0, 6.1, 6.5, 6.6, 6.8, and 7.0)
 - ORCA_ (versions 4.1, 4.2, and 5.0)
 - Psi4_ (versions 1.2.1, 1.3.1, and 1.7)
@@ -84,6 +85,7 @@ A record for the latest release is also available on Zenodo_.
 .. _Molpro: https://www.molpro.net/
 .. _MOPAC: http://openmopac.net/
 .. _NBO: https://nbo7.chem.wisc.edu/
+.. _niedoida: https://github.com/grzegorzmazur/niedoida
 .. _NWChem: https://nwchemgit.github.io/
 .. _ORCA: https://orcaforum.kofo.mpg.de/app.php/portal
 .. _Psi4: https://psicode.org/

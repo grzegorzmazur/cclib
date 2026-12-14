@@ -166,6 +166,7 @@ class GenericSPTest:
     @skipForParser("QChem", "Hirshfeld charges not implemented")
     @skipForParser("Turbomole", "The parser is still being developed so we skip this test")
     @skipForParser("xTB", "Hirshfeld charges not implemented")
+    @skipForParser("niedoida", "Hirshfeld charges are not printed")
     def testatomcharges_hirshfeld(self, data: "ccData") -> None:
         """Do Hirshfeld atomic charges sum to roughly zero?"""
         charges = data.atomcharges["hirshfeld"]
@@ -241,6 +242,7 @@ class GenericSPTest:
     @skipForParser("Serenity", "not implemented yet")
     @skipForParser("Turbomole", "The parser is still being developed so we skip this test")
     @skipForParser("xTB", "not implemented yet")
+    @skipForParser("niedoida", "atomic masses are not printed")
     def testatommasses(self, data: "ccData") -> None:
         """Do the atom masses sum up to the molecular mass?"""
         mm = 1000 * sum(data.atommasses)
@@ -389,6 +391,7 @@ class GenericSPTest:
     @skipForParser("Serenity", "not implemented yet")
     @skipForParser("Turbomole", "The parser is still being developed so we skip this test")
     @skipForParser("xTB", "not implemented yet")
+    @skipForParser("niedoida", "the overlap matrix is not printed")
     def testaooverlaps(self, data: "ccData") -> None:
         """Are the dims and values of the overlap matrix correct?"""
 
@@ -429,6 +432,7 @@ class GenericSPTest:
     @skipForParser("Serenity", "No rot. constants in Serenity")
     @skipForParser("Turbomole", "Not implemented yet")
     @skipForParser("xTB", "not implemented yet")
+    @skipForParser("niedoida", "rotational constants are not printed")
     def testrotconsts(self, data: "ccData") -> None:
         """A single geometry leads to single set of rotational constants (in GHz)."""
         assert data.rotconsts.shape == (1, 3)
@@ -525,6 +529,7 @@ class GenericSPTest:
     @skipForParser("Serenity", "reading input file contents and name is not implemented")
     @skipForParser("Turbomole", "reading input file contents and name is not implemented")
     @skipForParser("xTB", "not implemented yet")
+    @skipForParser("niedoida", "the input file is not echoed")
     def testmetadata_input_file(self, data: "ccData") -> None:
         """Does metadata have expected keys and values?"""
         assert "input_file_contents" in data.metadata
@@ -738,6 +743,13 @@ class NWChemKSSPTest(GenericSPTest):
 class SerenitySPTest(GenericSPTest):
     """Customized restricted single point unittest"""
 
+    num_scf_criteria = 3
+
+
+class NiedoidaSPTest(GenericSPTest):
+    """Customized restricted single point unittest"""
+
+    # dE, RMS and maximum density change
     num_scf_criteria = 3
 
 

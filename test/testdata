@@ -31,6 +31,7 @@ Basis     Jaguar      GenericBasisTest      basicJaguar13.3       dvb_sp_ks.out
 Basis     Molcas      GenericBasisTest      basicOpenMolcas18.0   dvb_sp.out
 Basis     Molpro      GenericBasisTest      basicMolpro2006       dvb_sphf.out
 Basis     Molpro      GenericBasisTest      basicMolpro2012       dvb_sphf.out
+Basis     Niedoida    GenericBasisTest      basicNiedoida18.10    dvb_sp.log
 Basis     NWChem      GenericBasisTest      basicNWChem6.0        dvb_sp_hf.out
 Basis     NWChem      GenericBasisTest      basicNWChem6.0        dvb_sp_ks.out
 Basis     NWChem      GenericBasisTest      basicNWChem6.5        dvb_sp_hf.out
@@ -191,6 +192,7 @@ GeoOpt    NWChem      NWChemGeoOptTest      basicNWChem6.5        dvb_gopt_hf.ou
 GeoOpt    NWChem      NWChemGeoOptTest      basicNWChem6.5        dvb_gopt_ks.out
 GeoOpt    NWChem      NWChemGeoOptTest      basicNWChem7.0        dvb_gopt_hf.out
 GeoOpt    NWChem      NWChemGeoOptTest      basicNWChem7.0        dvb_gopt_ks.out
+GeoOpt    Niedoida    GenericGeoOptTest     basicNiedoida18.10    dvb_gopt.log
 GeoOpt    ORCA        OrcaGeoOptTest        basicORCA5.0          dvb_gopt.out
 GeoOpt    ORCA        OrcaGeoOptTest        basicORCA6.0          dvb_gopt.out
 GeoOpt    Psi4        Psi4GeoOptTest        basicPsi4-1.2.1       dvb_gopt_rhf.out
@@ -240,6 +242,7 @@ MP        Molpro      GenericMP3Test        basicMolpro2012       h2o_mp3.out
 MP        Molpro      GenericMP4SDTQTest    basicMolpro2006       h2o_mp4.out
 MP        Molpro      GenericMP4SDTQTest    basicMolpro2012       h2o_mp4.out
 MP        Molcas      GenericMP2Test        basicOpenMolcas18.0   water_mbpt2.out
+MP        Niedoida    GenericMP2Test        basicNiedoida18.10    water_mp2.log
 MP        NWChem      GenericMP2Test        basicNWChem6.0        water_mp2.out
 MP        NWChem      GenericMP2Test        basicNWChem6.5        water_mp2.out
 MP        NWChem      GenericMP2Test        basicNWChem7.0        water_mp2.out
@@ -335,6 +338,7 @@ SP        Molcas      MolcasSPTest          basicOpenMolcas18.0         dvb_sp.o
 SP        Molpro      MolproSPTest          basicMolpro2006             dvb_sphf.out
 SP        Molpro      MolproSPTest          basicMolpro2012             dvb_sphf.out
 SP        NBO         NBOSPTest             basicNBO7.0/basicORCA5.0    dvb_sp.nbo.out
+SP        Niedoida    NiedoidaSPTest        basicNiedoida18.10    dvb_sp.log
 SP        NWChem      GenericHFSPTest       basicNWChem6.0              dvb_sp_hf.out
 SP        NWChem      NWChemKSSPTest        basicNWChem6.0              dvb_sp_ks.out
 SP        NWChem      GenericHFSPTest       basicNWChem6.5              dvb_sp_hf.out
@@ -426,6 +430,7 @@ SPun      Jaguar      JaguarSPunTest        basicJaguar13.3        dvb_un_sp_ks.
 SPun      Molcas      GenericSPunTest       basicOpenMolcas18.0   dvb_sp_un.out
 SPun      Molpro      GenericSPunTest       basicMolpro2006       dvb_sphf_un.out
 SPun      Molpro      GenericSPunTest       basicMolpro2012       dvb_sphf_un.out
+SPun      Niedoida    GenericSPunTest       basicNiedoida18.10    dvb_sp_un.log
 SPun      NWChem      GenericSPunTest       basicNWChem6.0        dvb_un_sp_ks.out
 SPun      NWChem      GenericSPunTest       basicNWChem6.5        dvb_un_sp_ks.out
 SPun      NWChem      GenericSPunTest       basicNWChem7.0        dvb_un_sp_ks.out
@@ -466,6 +471,7 @@ TD        Gaussian    GaussianTDDFTTest     basicGaussian16       dvb_td.out
 TD        Gaussian    GaussianEOMCCSDTest   basicGaussian16       dvb_eomccsd.log
 TD        Jaguar      JaguarTDDFTTest       basicJaguar8.3        dvb_td.out
 TD        Jaguar      JaguarTDDFTTest       basicJaguar13.3        dvb_td.out
+TD        Niedoida    NiedoidaTDATest       basicNiedoida18.10    dvb_td.log
 TD        NWChem      GenericTDTest         basicNWChem7.0        dvb_td.out
 TD        ORCA        OrcaTDDFTTest         basicORCA5.0          dvb_td.out
 TD        ORCA        OrcaTDDFTTest         basicORCA6.0          dvb_td.out

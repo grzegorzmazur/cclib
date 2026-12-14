@@ -1,0 +1,656 @@
+begin niedoida
+version: 18.10
+integral engine: OS1
+xc functionals: built-in
+begin input
+end input
+timing: 0.01000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 8.37656 MB 
+
+begin job info
+job name: water_b2plyp
+job title: water b2plyp/STO-3G, energies in hartree
+basis set: sto-3g
+charge: 0
+multiplicity: 1
+theory: B2PLYP
+run type: single point
+length unit: angstrom
+energy unit: hartree
+end job info
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 8.37656 MB 
+
+begin parallelization info
+number of processes: 1
+total number of threads: 2
+end parallelization info
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 8.37656 MB 
+
+begin symmetry
+finite_group: C2v
+rank: 4
+character table: 4x4, 4
+                      C1           C2z         S1vxz         S1vyz
+        A1    1.00000000    1.00000000    1.00000000    1.00000000
+        A2    1.00000000    1.00000000   -1.00000000   -1.00000000
+        B1    1.00000000   -1.00000000   -1.00000000    1.00000000
+        B2    1.00000000   -1.00000000    1.00000000   -1.00000000
+
+largest_abelian_subgroup: C2v
+rank: 4
+end symmetry
+timing: 0.13000s wall, 0.10000s user + 0.00000s system = 0.10000s CPU (76.9%)
+memory: 8.88232 MB 
+
+begin basis set
+element: O
+no_shells: 2
+type: s
+exps: 3, 5
+             1             2             3
+  130.70932000   23.80886100    6.44360830
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+type: sp
+exps: 3, 5
+             1             2             3
+    5.03315130    1.16959610    0.38038900
+coeffs: 2x3, 4
+                 1             2             3
+   1   -0.09996723    0.39951283    0.70011547
+   2    0.15591627    0.60768372    0.39195739
+
+element: H
+no_shells: 1
+type: s
+exps: 3, 5
+             1             2             3
+    3.42525091    0.62391373    0.16885540
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+element: H
+no_shells: 1
+type: s
+exps: 3, 5
+             1             2             3
+    3.42525091    0.62391373    0.16885540
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+end basis set
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 8.88943 MB 
+
+coordinates: 3x3, 4
+                       x             y             z
+         O    0.00000000   -0.00000000    0.22247790
+         H    1.43839277   -0.00000000   -0.88994611
+         H   -1.43839277    0.00000000   -0.88994611
+
+external_charges_coords_and_charge_value: 0x4, 1
+rotation_to_std_frame: 3x3, 4
+                 1             2             3
+   1    0.96238102   -0.12078920    0.24337776
+   2    0.15638834    0.97874810   -0.13264554
+   3   -0.22218337    0.16571699    0.96081862
+
+translation_to_std_frame: 3, 5
+             1             2             3
+    3.42242951    2.34876347    0.75375052
+begin 1-electron integrals
+end 1-electron integrals
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 8.89503 MB 
+
+begin promolecule
+radial grid generator: gc-logm
+max_no_radial_points: 75
+spherical grid generator: Lebedev-Laikov
+max_no_angular_points: 1500
+grid type: angular-S-adaptive
+requested_accuracy:     6.00000000
+begin forming JK
+incremental: 0
+polarized: 1
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 40.9806 MB 
+
+begin grid integration
+begin molecular grid construction
+begin atomic grid construction
+begin partitioning
+end partitioning
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 41.1035 MB 
+
+begin trimming
+end trimming
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 41.1152 MB 
+
+begin rebatching
+end rebatching
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 41.0897 MB 
+
+end atomic grid construction
+timing: 0.00000s wall, 0.00000s user + 0.01000s system = 0.01000s CPU (n/a%)
+memory: 41.0886 MB 
+
+no_points: 796
+no_blocks: 6
+average_shells_per_point:     1.75628141
+average_shells_per_block:     1.83333333
+end molecular grid construction
+timing: 0.00000s wall, 0.00000s user + 0.01000s system = 0.01000s CPU (n/a%)
+memory: 41.0886 MB 
+
+ao_cache_hit_ratio:     0.00000000
+absolute_grid_accuracy:    11.99726987
+relative_grid_accuracy:    12.90035986
+xc_energy:    -4.08656043
+end grid integration
+timing: 0.00000s wall, 0.00000s user + 0.01000s system = 0.01000s CPU (n/a%)
+memory: 41.414 MB 
+
+begin forming JK
+incremental: 0
+polarized: 1
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 41.4151 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.50000000
+absolute_grid_accuracy:    11.99573932
+relative_grid_accuracy:    12.89882931
+xc_energy:    -4.08656043
+end grid integration
+timing: 0.00000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (n/a%)
+memory: 41.4167 MB 
+
+radial grid generator: gc-logm
+max_no_radial_points: 75
+spherical grid generator: Lebedev-Laikov
+max_no_angular_points: 1500
+grid type: angular-S-adaptive
+requested_accuracy:     6.00000000
+begin forming JK
+incremental: 0
+polarized: 1
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 39.5757 MB 
+
+begin grid integration
+begin molecular grid construction
+begin atomic grid construction
+begin partitioning
+end partitioning
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 39.6562 MB 
+
+begin trimming
+end trimming
+timing: 0.01000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 39.6585 MB 
+
+begin rebatching
+end rebatching
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 39.6447 MB 
+
+end atomic grid construction
+timing: 0.01000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 39.6447 MB 
+
+no_points: 742
+no_blocks: 6
+average_shells_per_point:     1.00000000
+average_shells_per_block:     1.00000000
+end molecular grid construction
+timing: 0.01000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 39.6447 MB 
+
+ao_cache_hit_ratio:     0.00000000
+absolute_grid_accuracy:    14.95458977
+relative_grid_accuracy:    14.95458977
+xc_energy:    -0.18022731
+end grid integration
+timing: 0.01000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 39.7635 MB 
+
+begin forming JK
+incremental: 0
+polarized: 1
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 39.7641 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.50000000
+absolute_grid_accuracy:    14.95458977
+relative_grid_accuracy:    14.95458977
+xc_energy:    -0.18022731
+end grid integration
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 39.7642 MB 
+
+end promolecule
+timing: 0.02000s wall, 0.01000s user + 0.01000s system = 0.02000s CPU (100.0%)
+memory: 9.08946 MB 
+
+Initial guess: will be constructed from promolecular fragments
+radial grid generator: gc-logm
+max_no_radial_points: 75
+spherical grid generator: Lebedev-Laikov
+max_no_angular_points: 1500
+grid type: angular-rho0-adaptive
+requested_accuracy:     6.00000000
+begin scf
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 41.1236 MB 
+
+begin grid integration
+begin molecular grid construction
+begin atomic grid construction
+begin partitioning
+end partitioning
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 45.8234 MB 
+
+begin trimming
+end trimming
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 45.9234 MB 
+
+begin rebatching
+end rebatching
+timing: 0.09000s wall, 0.15000s user + 0.01000s system = 0.16000s CPU (177.8%)
+memory: 45.7939 MB 
+
+end atomic grid construction
+timing: 0.11000s wall, 0.16000s user + 0.01000s system = 0.17000s CPU (154.5%)
+memory: 45.7915 MB 
+
+begin atomic grid construction
+begin partitioning
+end partitioning
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 49.378 MB 
+
+begin trimming
+end trimming
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 49.3862 MB 
+
+begin rebatching
+end rebatching
+timing: 0.08000s wall, 0.14000s user + 0.00000s system = 0.14000s CPU (175.0%)
+memory: 49.3564 MB 
+
+end atomic grid construction
+timing: 0.09000s wall, 0.15000s user + 0.00000s system = 0.15000s CPU (166.7%)
+memory: 49.3584 MB 
+
+begin atomic grid construction
+begin partitioning
+end partitioning
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 52.9392 MB 
+
+begin trimming
+end trimming
+timing: 0.00000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (n/a%)
+memory: 52.9466 MB 
+
+begin rebatching
+end rebatching
+timing: 0.08000s wall, 0.13000s user + 0.00000s system = 0.13000s CPU (162.5%)
+memory: 52.9141 MB 
+
+end atomic grid construction
+timing: 0.09000s wall, 0.15000s user + 0.00000s system = 0.15000s CPU (166.7%)
+memory: 52.9141 MB 
+
+no_points: 116361
+no_blocks: 124
+average_shells_per_point:     3.69346259
+average_shells_per_block:     3.82258065
+end molecular grid construction
+timing: 0.29000s wall, 0.47000s user + 0.01000s system = 0.48000s CPU (165.5%)
+memory: 52.9141 MB 
+
+ao_cache_hit_ratio:     0.00000000
+absolute_grid_accuracy:     6.07207626
+relative_grid_accuracy:     7.07207626
+xc_energy:    -4.48555510
+end grid integration
+timing: 0.39000s wall, 0.64000s user + 0.04000s system = 0.68000s CPU (174.4%)
+memory: 90.5744 MB 
+
+target_dE: 1.000000e-06
+target_dPRMS: 1.000000e-08
+target_dPMax: 1.000000e-06
+i: 0
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 90.5752 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.50000000
+absolute_grid_accuracy:     5.91051124
+relative_grid_accuracy:     6.91051124
+xc_energy:    -4.56045444
+end grid integration
+timing: 0.08000s wall, 0.16000s user + 0.00000s system = 0.16000s CPU (200.0%)
+memory: 90.5745 MB 
+
+E:   -84.31400451
+dE:   -84.31400451
+dPRMS:     0.01973215
+dPMax:     0.33333333
+i: 1
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 90.5778 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.66666667
+absolute_grid_accuracy:     5.91352992
+relative_grid_accuracy:     6.91352992
+xc_energy:    -4.49529246
+end grid integration
+timing: 0.08000s wall, 0.15000s user + 0.00000s system = 0.15000s CPU (187.5%)
+memory: 90.5846 MB 
+
+E:   -84.34217751
+dE:    -0.02817300
+dPRMS:     0.00600551
+dPMax:     0.14388784
+i: 2
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 90.5865 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.75000000
+absolute_grid_accuracy:     5.91333802
+relative_grid_accuracy:     6.91333802
+xc_energy:    -4.51293686
+end grid integration
+timing: 0.08000s wall, 0.16000s user + 0.00000s system = 0.16000s CPU (200.0%)
+memory: 90.5866 MB 
+
+E:   -84.34639568
+dE:    -0.00421818
+dPRMS:     0.00145071
+dPMax:     0.03344654
+i: 3
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 90.5879 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.80000000
+absolute_grid_accuracy:     5.91358453
+relative_grid_accuracy:     6.91358453
+xc_energy:    -4.51322915
+end grid integration
+timing: 0.08000s wall, 0.16000s user + 0.00000s system = 0.16000s CPU (200.0%)
+memory: 90.5879 MB 
+
+E:   -84.34640170
+dE:    -0.00000602
+dPRMS:     0.00006620
+dPMax:     0.00199282
+i: 4
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 90.5894 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.83333333
+absolute_grid_accuracy:     5.91358869
+relative_grid_accuracy:     6.91358869
+xc_energy:    -4.51324343
+end grid integration
+timing: 0.08000s wall, 0.16000s user + 0.00000s system = 0.16000s CPU (200.0%)
+memory: 90.5895 MB 
+
+E:   -84.34640171
+dE:    -0.00000000
+dPRMS:     0.00000135
+dPMax:     0.00003203
+i: 5
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 90.591 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.85714286
+absolute_grid_accuracy:     5.91358858
+relative_grid_accuracy:     6.91358858
+xc_energy:    -4.51324331
+end grid integration
+timing: 0.08000s wall, 0.16000s user + 0.00000s system = 0.16000s CPU (200.0%)
+memory: 90.591 MB 
+
+E:   -84.34640171
+dE:    -0.00000000
+dPRMS:     0.00000005
+dPMax:     0.00000112
+i: 6
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 90.5924 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.87500000
+absolute_grid_accuracy:     5.91358855
+relative_grid_accuracy:     6.91358855
+xc_energy:    -4.51324331
+end grid integration
+timing: 0.08000s wall, 0.16000s user + 0.00000s system = 0.16000s CPU (200.0%)
+memory: 90.5926 MB 
+
+E:   -84.34640171
+dE:    -0.00000000
+dPRMS:     0.00000001
+dPMax:     0.00000028
+i: 7
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 90.5945 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.88888889
+absolute_grid_accuracy:     5.91358854
+relative_grid_accuracy:     6.91358854
+xc_energy:    -4.51324331
+end grid integration
+timing: 0.08000s wall, 0.15000s user + 0.00000s system = 0.15000s CPU (187.5%)
+memory: 90.594 MB 
+
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 90.594 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.90000000
+absolute_grid_accuracy:     5.91358854
+relative_grid_accuracy:     6.91358854
+xc_energy:    -4.51324331
+end grid integration
+timing: 0.07000s wall, 0.12000s user + 0.00000s system = 0.12000s CPU (171.4%)
+memory: 90.5941 MB 
+
+E:   -84.34640171
+dE:    -0.00000000
+dPRMS:     0.00000000
+dPMax:     0.00000000
+scf converged: 1
+begin results
+total_energy:   -75.19969088
+ground state symmetry: A1
+alpha_orbital_energies: 7, 5
+        1 - a1        2 - a1        3 - b2        4 - a1        5 - b1
+  -19.42575871   -1.07132524   -0.51465585   -0.32377072   -0.24743146
+        6 - a1        7 - b2
+    0.45252048    0.57677030
+alpha_orbital_occupations: 7, 5
+        1 - a1        2 - a1        3 - b2        4 - a1        5 - b1
+    1.00000000    1.00000000    1.00000000    1.00000000    1.00000000
+        6 - a1        7 - b2
+    0.00000000    0.00000000
+begin Mulliken analysis
+Mulliken orbital populations: 7, 5
+             1             2             3             4             5
+    1.99746986    1.84277897    1.07194282    2.00000000    1.45250322
+             6             7
+    0.81765257    0.81765257
+Mulliken atomic populations: 3, 5
+             1             2             3
+    8.36469487    0.81765257    0.81765257
+Mulliken atomic charges: 3, 5
+             1             2             3
+   -0.36469487    0.18234743    0.18234743
+Mulliken overlap populations: 3x3, 4
+                 1             2             3
+   1    7.84919555    0.25774966    0.25774966
+   2    0.25774966    0.60573967   -0.04583676
+   3    0.25774966   -0.04583676    0.60573967
+
+end Mulliken analysis
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 90.5934 MB 
+
+begin Lowdin analysis
+Lowdin orbital populations: 7, 5
+             1             2             3             4             5
+    1.99604208    1.68953683    1.10066866    2.00000000    1.46614456
+             6             7
+    0.87380394    0.87380394
+Lowdin atomic populations: 3, 5
+             1             2             3
+    8.25239212    0.87380394    0.87380394
+Lowdin atomic charges: 3, 5
+             1             2             3
+   -0.25239212    0.12619606    0.12619606
+end Lowdin analysis
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 90.5942 MB 
+
+begin Mayer analysis
+bond order threshold:     0.05000000
+bond orders: 2, 5
+           1 2           1 3
+    0.95456023    0.95456023
+Vtotal: 3, 5
+             1             2             3
+    1.90912047    0.96674941    0.96674941
+Vfree: 3, 5
+             1             2             3
+    0.00000000    0.00000000    0.00000000
+end Mayer analysis
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 90.5942 MB 
+
+begin Gopinathan-Jug analysis
+bond order threshold:     0.05000000
+bond orders: 2, 5
+           1 2           1 3
+    0.49171145    0.49171145
+end Gopinathan-Jug analysis
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 90.5942 MB 
+
+begin Nalewajski-Mrozek analysis
+bond order threshold:     0.05000000
+bond orders: 2, 5
+           1 2           1 3
+    1.20314050    1.20314050
+Vab: 3x3, 4
+                 1             2             3
+   1    0.00000000    0.49171145    0.49171145
+   2    0.49171145    0.00000000    0.00032582
+   3    0.49171145    0.00032582    0.00000000
+
+Vi: 3, 5
+             1             2             3
+    0.83091405    0.25398136    0.25398136
+Vc: 3, 5
+             1             2             3
+    0.08431770    0.00000000    0.00000000
+end Nalewajski-Mrozek analysis
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 90.5944 MB 
+
+end results
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 90.5936 MB 
+
+end scf
+timing: 1.11000s wall, 2.03000s user + 0.04000s system = 2.07000s CPU (186.5%)
+memory: 90.5928 MB 
+
+no_passes: 1
+begin pass
+pass: 0
+first: 0
+last: 5
+end pass
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 138.434 MB 
+
+mp2_energy_correction:    -0.04522080
+mp2_scaling_factor:     0.27000000
+total_mp2_energy:   -75.21190050
+integral cache searches:     6.00000000
+integral cache hit ratio:     0.33333333
+integral cache searches:     1.00000000
+integral cache hit ratio:     1.00000000
+termination: normal
+end niedoida
+timing: 1.28000s wall, 2.14000s user + 0.06000s system = 2.20000s CPU (171.9%)
+memory: 9.00272 MB 
+

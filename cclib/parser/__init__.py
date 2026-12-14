@@ -29,6 +29,7 @@ from cclib.parser.molcasparser import Molcas
 from cclib.parser.molproparser import Molpro
 from cclib.parser.mopacparser import MOPAC
 from cclib.parser.nboparser import NBO
+from cclib.parser.niedoidaparser import Niedoida
 from cclib.parser.nwchemparser import NWChem
 from cclib.parser.orcaparser import ORCA
 from cclib.parser.psi4parser import Psi4

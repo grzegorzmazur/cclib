@@ -211,6 +211,7 @@ class GenericGeoOptTest:
     @skipForParser("Molcas", "Not implemented yet")
     @skipForParser("Molpro", "Not implemented yet")
     @skipForLogfile("MOPAC/basicMOPAC2016", "Not present in this file")
+    @skipForParser("niedoida", "rotational constants are not printed")
     @skipForParser("NWChem", "Not implemented yet")
     @skipForParser("Psi4", "Not implemented yet")
     @skipForParser(

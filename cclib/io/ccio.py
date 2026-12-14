@@ -37,6 +37,7 @@ from cclib.parser.molcasparser import Molcas
 from cclib.parser.molproparser import Molpro
 from cclib.parser.mopacparser import MOPAC
 from cclib.parser.nboparser import NBO
+from cclib.parser.niedoidaparser import Niedoida
 from cclib.parser.nwchemparser import NWChem
 from cclib.parser.orcaparser import ORCA
 from cclib.parser.psi4parser import Psi4
@@ -86,6 +87,7 @@ triggers = [
     (Molpro, ["1PROGRAM"], False),
     (MOPAC, ["MOPAC20"], True),
     (NBO, ["N A T U R A L   A T O M I C   O R B I T A L   A N D"], True),
+    (Niedoida, ["begin niedoida"], True),
     (NWChem, ["Northwest Computational Chemistry Package"], True),
     (ORCA, ["O   R   C   A"], True),
     (Psi4, ["Psi4: An Open-Source Ab Initio Electronic Structure Package"], True),

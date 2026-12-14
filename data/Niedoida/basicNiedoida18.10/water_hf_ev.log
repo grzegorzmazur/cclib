@@ -1,0 +1,373 @@
+begin niedoida
+version: 18.10
+integral engine: OS1
+xc functionals: built-in
+begin input
+end input
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 8.37659 MB 
+
+begin job info
+job name: water_hf_ev
+job title: water hf/STO-3G, energies in ev
+basis set: sto-3g
+charge: 0
+multiplicity: 1
+theory: HF
+run type: single point
+length unit: angstrom
+energy unit: ev
+end job info
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 8.3765 MB 
+
+begin parallelization info
+number of processes: 1
+total number of threads: 2
+end parallelization info
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 8.3765 MB 
+
+begin symmetry
+finite_group: C2v
+rank: 4
+character table: 4x4, 4
+                      C1           C2z         S1vxz         S1vyz
+        A1    1.00000000    1.00000000    1.00000000    1.00000000
+        A2    1.00000000    1.00000000   -1.00000000   -1.00000000
+        B1    1.00000000   -1.00000000   -1.00000000    1.00000000
+        B2    1.00000000   -1.00000000    1.00000000   -1.00000000
+
+largest_abelian_subgroup: C2v
+rank: 4
+end symmetry
+timing: 0.16000s wall, 0.10000s user + 0.00000s system = 0.10000s CPU (62.5%)
+memory: 8.88408 MB 
+
+begin basis set
+element: O
+no_shells: 2
+type: s
+exps: 3, 5
+             1             2             3
+  130.70932000   23.80886100    6.44360830
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+type: sp
+exps: 3, 5
+             1             2             3
+    5.03315130    1.16959610    0.38038900
+coeffs: 2x3, 4
+                 1             2             3
+   1   -0.09996723    0.39951283    0.70011547
+   2    0.15591627    0.60768372    0.39195739
+
+element: H
+no_shells: 1
+type: s
+exps: 3, 5
+             1             2             3
+    3.42525091    0.62391373    0.16885540
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+element: H
+no_shells: 1
+type: s
+exps: 3, 5
+             1             2             3
+    3.42525091    0.62391373    0.16885540
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+end basis set
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 8.89084 MB 
+
+coordinates: 3x3, 4
+                       x             y             z
+         O    0.00000000   -0.00000000    0.22247790
+         H    1.43839277   -0.00000000   -0.88994611
+         H   -1.43839277    0.00000000   -0.88994611
+
+external_charges_coords_and_charge_value: 0x4, 1
+rotation_to_std_frame: 3x3, 4
+                 1             2             3
+   1    0.96238102   -0.12078920    0.24337776
+   2    0.15638834    0.97874810   -0.13264554
+   3   -0.22218337    0.16571699    0.96081862
+
+translation_to_std_frame: 3, 5
+             1             2             3
+    3.42242951    2.34876347    0.75375052
+begin 1-electron integrals
+end 1-electron integrals
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 8.89647 MB 
+
+begin promolecule
+begin forming JK
+incremental: 0
+polarized: 1
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 40.9772 MB 
+
+begin forming JK
+incremental: 0
+polarized: 1
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 40.9795 MB 
+
+integral cache searches:     6.00000000
+integral cache hit ratio:     0.33333333
+begin forming JK
+incremental: 0
+polarized: 1
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 39.4624 MB 
+
+begin forming JK
+incremental: 0
+polarized: 1
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 39.4629 MB 
+
+integral cache searches:     1.00000000
+integral cache hit ratio:     1.00000000
+end promolecule
+timing: 0.01000s wall, 0.00000s user + 0.01000s system = 0.01000s CPU (100.0%)
+memory: 8.90706 MB 
+
+Initial guess: will be constructed from promolecular fragments
+begin scf
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 40.936 MB 
+
+target_dE: 2.721138e-05
+target_dPRMS: 1.000000e-08
+target_dPMax: 1.000000e-06
+i: 0
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 40.9376 MB 
+
+E: -2287.69608469
+dE: -2287.69608469
+dPRMS:     0.01964690
+dPMax:     0.33333333
+i: 1
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 40.9419 MB 
+
+E: -2288.74506500
+dE:    -1.04898030
+dPRMS:     0.00505130
+dPMax:     0.12953250
+i: 2
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 40.9437 MB 
+
+E: -2288.75670141
+dE:    -0.01163642
+dPRMS:     0.00040379
+dPMax:     0.01140128
+i: 3
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 40.9454 MB 
+
+E: -2288.75736084
+dE:    -0.00065943
+dPRMS:     0.00014775
+dPMax:     0.00444893
+i: 4
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 40.947 MB 
+
+E: -2288.75736099
+dE:    -0.00000015
+dPRMS:     0.00000215
+dPMax:     0.00005222
+i: 5
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 40.9488 MB 
+
+E: -2288.75736101
+dE:    -0.00000002
+dPRMS:     0.00000108
+dPMax:     0.00002343
+i: 6
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 40.9503 MB 
+
+E: -2288.75736101
+dE:    -0.00000000
+dPRMS:     0.00000006
+dPMax:     0.00000143
+i: 7
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 40.9523 MB 
+
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 40.9523 MB 
+
+E: -2288.75736101
+dE:     0.00000000
+dPRMS:     0.00000000
+dPMax:     0.00000000
+scf converged: 1
+begin results
+total_energy: -2039.86269554
+ground state symmetry: A1
+alpha_orbital_energies: 7, 5
+        1 - a1        2 - a1        3 - b2        4 - a1        5 - b1
+  -20.24227663   -1.26578117   -0.61534829   -0.45227627   -0.39087953
+        6 - a1        7 - b2
+    0.60057555    0.73655759
+alpha_orbital_occupations: 7, 5
+        1 - a1        2 - a1        3 - b2        4 - a1        5 - b1
+    1.00000000    1.00000000    1.00000000    1.00000000    1.00000000
+        6 - a1        7 - b2
+    0.00000000    0.00000000
+begin Mulliken analysis
+Mulliken orbital populations: 7, 5
+             1             2             3             4             5
+    1.99763551    1.83079665    1.06948988    2.00000000    1.46378295
+             6             7
+    0.81914750    0.81914750
+Mulliken atomic populations: 3, 5
+             1             2             3
+    8.36170499    0.81914750    0.81914750
+Mulliken atomic charges: 3, 5
+             1             2             3
+   -0.36170499    0.18085250    0.18085250
+Mulliken overlap populations: 3x3, 4
+                 1             2             3
+   1    7.83583179    0.26293660    0.26293660
+   2    0.26293660    0.60340987   -0.04719897
+   3    0.26293660   -0.04719897    0.60340987
+
+end Mulliken analysis
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 40.9525 MB 
+
+begin Lowdin analysis
+Lowdin orbital populations: 7, 5
+             1             2             3             4             5
+    1.99603038    1.67937732    1.09855884    2.00000000    1.47672491
+             6             7
+    0.87465428    0.87465428
+Lowdin atomic populations: 3, 5
+             1             2             3
+    8.25069145    0.87465428    0.87465428
+Lowdin atomic charges: 3, 5
+             1             2             3
+   -0.25069145    0.12534572    0.12534572
+end Lowdin analysis
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 40.9536 MB 
+
+begin Mayer analysis
+bond order threshold:     0.05000000
+bond orders: 2, 5
+           1 2           1 3
+    0.95489074    0.95489074
+Vtotal: 3, 5
+             1             2             3
+    1.90978149    0.96729237    0.96729237
+Vfree: 3, 5
+             1             2             3
+    0.00000000    0.00000000    0.00000000
+end Mayer analysis
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 40.9532 MB 
+
+begin Gopinathan-Jug analysis
+bond order threshold:     0.05000000
+bond orders: 2, 5
+           1 2           1 3
+    0.49178546    0.49178546
+end Gopinathan-Jug analysis
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 40.9532 MB 
+
+begin Nalewajski-Mrozek analysis
+bond order threshold:     0.05000000
+bond orders: 2, 5
+           1 2           1 3
+    1.20509274    1.20509274
+Vab: 3x3, 4
+                 1             2             3
+   1    0.00000000    0.49178546    0.49178546
+   2    0.49178546    0.00000000    0.00035877
+   3    0.49178546    0.00035877    0.00000000
+
+Vi: 3, 5
+             1             2             3
+    0.83379594    0.25392789    0.25392789
+Vc: 3, 5
+             1             2             3
+    0.08533307    0.00000000    0.00000000
+end Nalewajski-Mrozek analysis
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 40.9533 MB 
+
+end results
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 40.9525 MB 
+
+end scf
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 40.9518 MB 
+
+termination: normal
+end niedoida
+timing: 0.18000s wall, 0.10000s user + 0.02000s system = 0.12000s CPU (66.7%)
+memory: 8.91058 MB 
+

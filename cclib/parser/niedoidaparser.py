@@ -1,0 +1,504 @@
+# Copyright (c) 2018-2026, the cclib development team
+#
+# This file is part of cclib (http://cclib.github.io) and is distributed under
+# the terms of the BSD 3-Clause License.
+
+"""Parser for niedoida output files.
+
+niedoida (https://github.com/grzegorzmazur/niedoida) writes a structured log
+through its ``SimpleLogger``: nested ``begin <section>`` / ``end <section>``
+blocks containing ``key: value`` lines.  Vectors and matrices are written as
+
+    key: <n>, <elements per row>                 (vector)
+    key: <rows>x<cols>, <columns per section>    (matrix)
+
+followed by blocks of a header line (labels, right-aligned in the same
+fixed-width columns as the values) and the values; every block of a matrix
+ends with a blank line.  Labels may contain spaces (molecular orbital labels
+look like ``1 - ag``), so they are cut out by column position rather than
+split on whitespace.
+
+Coordinates and gradients are printed in bohr in niedoida's standard frame,
+energies in hartree (``total_energy`` in eV when the input asks for
+``energy: ev``).
+"""
+
+import datetime
+import re
+
+from cclib.parser import data, logfileparser, utils
+
+import numpy
+
+
+# Sections whose SCF iterations, energies and orbitals belong to auxiliary
+# calculations (atomic SCFs of the promolecule guess, the SCFs of gradient
+# evaluations during an optimisation), not to the reported wavefunction.
+_AUXILIARY_SECTIONS = ("promolecule", "initial guess", "energy gradient")
+
+# Excited-state section name -> metadata["excited_states_method"].
+_TD_METHODS = {
+    "restricted cis": "CIS",
+    "restricted dressed cis": "dressed CIS",
+    "restricted tdks tda": "TDA",
+    "restricted tdks dressed tda": "dressed TDA",
+    "restricted tdks rpa": "TD-DFT",
+}
+
+# Number of basis functions in a shell of angular momentum l.
+_SHELL_L = {"S": 0, "P": 1, "D": 2, "F": 3, "G": 4, "H": 5, "I": 6}
+
+
+def _spherical(l):
+    return 2 * l + 1
+
+
+def _cartesian(l):
+    return (l + 1) * (l + 2) // 2
+
+
+class Niedoida(logfileparser.Logfile):
+    """A niedoida log file."""
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, logname="niedoida", **kwargs)
+
+    def __str__(self):
+        """Return a string representation of the object."""
+        return f"niedoida log file {self.filename}"
+
+    def __repr__(self):
+        """Return a representation of the object."""
+        return f'Niedoida("{self.filename}")'
+
+    def normalisesym(self, label):
+        """Normalise niedoida's lower-case Mulliken labels (ag, b1u, a', e'')."""
+        label = label.strip()
+        if not label or label.startswith("?"):
+            return "?"
+        return label[0].upper() + label[1:]
+
+    # ------------------------------------------------------------------
+    # readers for the SimpleLogger vector and matrix format
+
+    @staticmethod
+    def _column_labels(header, row, n):
+        """Cut the labels of the last n columns of row out of header.
+
+        Each label is right-aligned to the end of its value.
+        """
+        ends = [m.end() for m in re.finditer(r"\S+", row)][-n:]
+        starts = [0] + ends[:-1]
+        return [header[s:e].strip() for s, e in zip(starts, ends)]
+
+    def _read_vector(self, inputfile, size_info):
+        """Read a vector, returning (labels, values)."""
+        n = int(size_info.split(",")[0])
+        labels, values = [], []
+        while len(values) < n:
+            header = next(inputfile).rstrip("\n")
+            row = next(inputfile).rstrip("\n")
+            tokens = row.split()
+            values.extend(utils.float(t) for t in tokens)
+            labels.extend(self._column_labels(header, row, len(tokens)))
+        return labels, values
+
+    def _read_matrix(self, inputfile, size_info):
+        """Read a matrix, returning (row labels, column labels, rows)."""
+        dims, per_block = size_info.split(",")
+        nrows, ncols = (int(x) for x in dims.split("x"))
+        per_block = int(per_block)
+        row_labels, col_labels = [], []
+        rows = [[] for _ in range(nrows)]
+        if nrows == 0 or ncols == 0:
+            return row_labels, col_labels, rows
+        for first in range(0, ncols, per_block):
+            n = min(per_block, ncols - first)
+            header = next(inputfile).rstrip("\n")
+            for i in range(nrows):
+                row = next(inputfile).rstrip("\n")
+                tokens = row.split()
+                rows[i].extend(utils.float(t) for t in tokens[-n:])
+                if first == 0:
+                    row_labels.append(" ".join(tokens[:-n]))
+                if i == 0:
+                    col_labels.extend(self._column_labels(header, row, n))
+            next(inputfile)  # blank line closing the block
+        return row_labels, col_labels, rows
+
+    # ------------------------------------------------------------------
+
+    def before_parsing(self):
+        self.sections = []
+        self.last_ended = None
+        self.energy_unit = "hartree"
+        self.metadata["methods"] = []
+        self.metadata["success"] = False
+        self.metadata["unrestricted"] = False
+
+        self.elements = []  # element symbols, from the orbital basis set
+        self.double_hybrid = False
+        self.opt_converged = False
+        # the SCF of the latest energy and gradient evaluation of an
+        # optimisation, as (values, targets); it belongs to the next
+        # geometry step unless another evaluation (a trial point of the
+        # line search) replaces it first
+        self.step_scf = None
+
+        # excited states: per multiplicity block, then all states together
+        self.td_states = []  # (energy, osc, sym, secs)
+        self.td_energies = []
+        self.td_syms = []
+        self.td_secs = []
+        self.td_oscs = []
+
+    def after_parsing(self):
+        super().after_parsing()
+
+        if self.td_states:
+            self.td_states.sort(key=lambda state: state[0])
+            energies, oscs, syms, secs = zip(*self.td_states)
+            self.set_attribute("etenergies", list(energies))
+            self.set_attribute("etoscs", list(oscs))
+            self.set_attribute("etsyms", list(syms))
+            self.set_attribute("etsecs", list(secs))
+
+        if hasattr(self, "moenergies"):
+            self.set_attribute("nmo", len(self.moenergies[0]))
+        if hasattr(self, "mocoeffs"):
+            self.set_attribute("nbasis", self.mocoeffs[0].shape[1])
+        self._set_atombasis()
+
+        if hasattr(self, "geovalues") and not hasattr(self, "geotargets"):
+            # builds before target_gradient_norm was printed used this
+            # threshold (hartree/bohr), hard-coded since the first release
+            self.set_attribute("geotargets", numpy.array([1e-3]))
+
+        if hasattr(self, "optstatus"):
+            if self.opt_converged:
+                self.optstatus[-1] += data.ccData.OPT_DONE
+                self.set_attribute("optdone", [len(self.optstatus) - 1])
+            else:
+                self.optstatus[-1] += data.ccData.OPT_UNCONVERGED
+                self.set_attribute("optdone", [])
+
+    def _set_atombasis(self):
+        """Derive atombasis (and nbasis, if not printed) from gbasis.
+
+        niedoida uses spherical or Cartesian functions depending on the basis
+        set, which the log does not say; the convention is taken as the one
+        that reproduces the number of basis functions (or of MOs, which is
+        the same unless linear dependencies were removed).
+        """
+        if not hasattr(self, "gbasis") or len(self.gbasis) != getattr(self, "natom", -1):
+            return
+        target = getattr(self, "nbasis", getattr(self, "nmo", None))
+        if target is None:
+            return
+        for count in (_spherical, _cartesian):
+            sizes = [sum(count(_SHELL_L[shell]) for shell, _ in atom) for atom in self.gbasis]
+            if sum(sizes) == target:
+                break
+        else:
+            return
+        if not hasattr(self, "nbasis"):
+            self.set_attribute("nbasis", target)
+        atombasis, start = [], 0
+        for size in sizes:
+            atombasis.append(list(range(start, start + size)))
+            start += size
+        self.set_attribute("atombasis", atombasis)
+
+    def _in(self, name):
+        return name in self.sections
+
+    def _auxiliary(self):
+        return any(s in self.sections for s in _AUXILIARY_SECTIONS)
+
+    def _step_scf(self):
+        """Is this the SCF of an energy and gradient evaluation of an optimisation?"""
+        return self._in("scf") and self._in("energy gradient")
+
+    def _final_scf(self):
+        """Is this the single point that repeats the last optimisation step?"""
+        return self._in("Geometry optimization") and not self._in("energy gradient")
+
+    def _energy(self, value):
+        """Convert an energy printed in the job's energy unit to hartree."""
+        if self.energy_unit == "ev":
+            return utils.convertor(value, "eV", "hartree")
+        return value
+
+    def _end_td_block(self, multiplicity):
+        """Combine the per-state data of one multiplicity block."""
+        for i, energy in enumerate(self.td_energies):
+            sym = self.td_syms[i] if i < len(self.td_syms) else "?"
+            secs = self.td_secs[i] if i < len(self.td_secs) else []
+            osc = self.td_oscs[i] if i < len(self.td_oscs) else 0.0
+            self.td_states.append((energy, osc, f"{multiplicity}-{self.normalisesym(sym)}", secs))
+        self.td_energies, self.td_syms, self.td_secs, self.td_oscs = [], [], [], []
+
+    # ------------------------------------------------------------------
+
+    def extract(self, inputfile, line):
+        """Extract information from the file object inputfile."""
+
+        line = line.rstrip("\n")
+
+        # section bookkeeping
+        if line.startswith("begin ") and ":" not in line:
+            name = line[6:].strip()
+            self.sections.append(name)
+            if name in _TD_METHODS:
+                self.metadata["excited_states_method"] = _TD_METHODS[name]
+            elif name == "scf" and (not self._auxiliary() or self._step_scf()):
+                self.scfvalues_current = []
+                self.scftargets_current = []
+            return
+
+        if line.startswith("end ") and ":" not in line:
+            name = line[4:].strip()
+            if self.sections and self.sections[-1] == name:
+                self.sections.pop()
+                self.last_ended = name
+                if name in ("singlet states", "triplet states"):
+                    self._end_td_block(name.split()[0].capitalize())
+                elif name == "scf" and self._in("energy gradient"):
+                    self.step_scf = (numpy.array(self.scfvalues_current), self.scftargets_current)
+                elif name == "scf" and not self._auxiliary() and not self._final_scf():
+                    self.append_attribute("scfvalues", numpy.array(self.scfvalues_current))
+                    self.append_attribute("scftargets", self.scftargets_current)
+            return
+
+        if ":" not in line:
+            return
+
+        key, _, value = line.partition(":")
+        value = value.strip()
+
+        # ---- whole job ---------------------------------------------------
+        if key == "version" and len(self.sections) == 1:
+            self.metadata["legacy_package_version"] = value
+            self.metadata["package_version"] = value
+
+        elif key == "termination":
+            self.metadata["success"] = value == "normal"
+
+        elif key == "timing" and self.last_ended == "niedoida":
+            # "<wall>s wall, <user>s user + <system>s system = <cpu>s CPU (...)"
+            times = re.findall(r"([0-9.]+)s (wall|CPU)", value)
+            for seconds, kind in times:
+                name = "wall_time" if kind == "wall" else "cpu_time"
+                self.metadata.setdefault(name, []).append(
+                    datetime.timedelta(seconds=float(seconds))
+                )
+
+        elif key == "number of processes":
+            self.metadata["num_cpu"] = int(value)
+
+        # ---- job info ----------------------------------------------------
+        elif self._in("job info"):
+            if key == "job name" and not re.fullmatch(r"niedoida-\d+", value):
+                # the job name is the input file name without ".inp"
+                self.metadata["input_file_name"] = f"{value}.inp"
+            elif key == "charge":
+                self.set_attribute("charge", int(value))
+            elif key == "multiplicity":
+                self.set_attribute("mult", int(value))
+            elif key == "basis set":
+                self.metadata["basis_set"] = value
+            elif key == "theory":
+                if value.lower() == "hf":
+                    self.metadata["methods"].append("HF")
+                elif value.lower().startswith("extended"):
+                    self.metadata["methods"].append("EHT")
+                else:
+                    self.metadata["methods"].append("DFT")
+                    self.metadata["functional"] = value
+            elif key == "energy unit":
+                self.energy_unit = value.lower()
+
+        # ---- symmetry ----------------------------------------------------
+        elif self._in("symmetry") and key == "finite_group":
+            # the orbitals and states are labelled in this group
+            self.metadata["symmetry_detected"] = value.lower()
+            self.metadata["symmetry_used"] = value.lower()
+
+        # ---- orbital basis set (not the auxiliary ones) -----------------
+        elif self.sections and self.sections[-1] == "basis set":
+            if key == "element":
+                self.elements.append(value)
+                self.append_attribute("gbasis", [])
+            elif key == "type":
+                self.shell_type = value.upper()
+            elif key == "exps":
+                self.shell_exps = self._read_vector(inputfile, value)[1]
+            elif key == "coeffs":
+                # one row of contraction coefficients per angular momentum
+                # (two for an SP shell)
+                _, _, coeffs = self._read_matrix(inputfile, value)
+                for shell, c in zip(self.shell_type, coeffs):
+                    self.gbasis[-1].append((shell, list(zip(self.shell_exps, c))))
+
+        # ---- geometry ----------------------------------------------------
+        elif key == "coordinates" and "x" in value:
+            labels, _, coords = self._read_matrix(inputfile, value)
+            coords = utils.convertor(numpy.array(coords), "bohr", "Angstrom")
+            self.append_attribute("atomcoords", coords.tolist())
+            if not hasattr(self, "atomnos"):
+                symbols = self.elements if len(self.elements) == len(labels) else labels
+                pt = utils.PeriodicTable()
+                atomnos = [pt.number[re.sub(r"[^A-Za-z]", "", s).capitalize()] for s in symbols]
+                self.set_attribute("atomnos", atomnos)
+                self.set_attribute("natom", len(atomnos))
+
+        elif key == "optimized coordinates" and "x" in value:
+            # repeats the geometry of the last optimisation step
+            self._read_matrix(inputfile, value)
+
+        # ---- geometry optimisation --------------------------------------
+        elif (
+            self._in("Geometry optimization")
+            and not self._in("scf")
+            and not self._in("energy gradient")
+        ):
+            if key == "geometry step":
+                if int(value) == 0:
+                    # step 0 prints the input geometry again
+                    self.atomcoords = []
+                    status = data.ccData.OPT_NEW
+                else:
+                    status = data.ccData.OPT_UNKNOWN
+                self.append_attribute("optstatus", status)
+                # the last evaluation before a step is at its geometry
+                if self.step_scf is not None:
+                    values, targets = self.step_scf
+                    self.append_attribute("scfvalues", values)
+                    self.append_attribute("scftargets", targets)
+                    self.step_scf = None
+            elif key == "target_gradient_norm":
+                # in hartree/bohr, like the gradient norms in geovalues
+                self.set_attribute("geotargets", numpy.array([utils.float(value)]))
+            elif key == "energy":
+                self.append_attribute("scfenergies", utils.float(value))
+            elif key == "gradient norm":
+                self.append_attribute("geovalues", [utils.float(value)])
+            elif key == "gradient" and "x" in value:
+                # dE/dx in hartree/bohr, in the frame of atomcoords
+                self.append_attribute("grads", self._read_matrix(inputfile, value)[2])
+            elif key == "status":
+                self.opt_converged = "satisfied" in value and "NOT" not in value
+
+        # ---- SCF ---------------------------------------------------------
+        elif self._step_scf():
+            self._extract_scf_convergence(key, value)
+
+        elif self._in("scf") and not self._auxiliary():
+            self._extract_scf(inputfile, key, value)
+
+        # ---- MP2 ---------------------------------------------------------
+        elif key == "mp2_scaling_factor":
+            self.double_hybrid = True
+
+        elif key == "total_mp2_energy" and not self._auxiliary():
+            # for double-hybrid functionals this is the total DFT energy,
+            # which niedoida's own tests read from mpenergies too
+            if not self.double_hybrid and "MP2" not in self.metadata["methods"]:
+                self.metadata["methods"].append("MP2")
+            self.append_attribute("mpenergies", [utils.float(value)])
+
+        # ---- electric properties ----------------------------------------
+        elif key == "dipoles (in std-frame) [total, electrons contribution]":
+            # The standard frame (that of atomcoords) has its origin at the
+            # centre of nuclear charge, where the nuclear contribution
+            # vanishes, so this is the total dipole about that origin, in the
+            # frame of atomcoords.  (The input-frame dipole of charged
+            # molecules is also wrong in builds before niedoida commit
+            # fd4b5ce, which shifted it by a translation in angstrom as if
+            # in bohr.)
+            dipole = numpy.array(self._read_vector(inputfile, value)[1])
+            self.set_attribute(
+                "moments",
+                [numpy.zeros(3), utils.convertor(dipole, "ebohr", "Debye")],
+                check_change=False,
+            )
+
+        # ---- excited states ----------------------------------------------
+        elif (self._in("singlet states") or self._in("triplet states")) and not self._in("NTO"):
+            if key == "energies":
+                self.td_energies = self._read_vector(inputfile, value)[1]
+            elif key == "symmetry":
+                self.td_syms.append(value)
+            elif key == "coefficients":
+                # labels are "<occupied>-><virtual>", counted from 1
+                labels, coeffs = self._read_vector(inputfile, value)
+                secs = []
+                for label, c in zip(labels, coeffs):
+                    occ, virt = (int(x) - 1 for x in label.split("->"))
+                    secs.append([(occ, 0), (virt, 0), c])
+                self.td_secs.append(secs)
+            elif key == "oscillator_strength":
+                self.td_oscs = self._read_vector(inputfile, value)[1]
+
+    def _extract_scf_convergence(self, key, value):
+        """Collect the convergence targets and values of the current SCF."""
+        if key in ("target_dE", "target_dPRMS", "target_dPMax"):
+            self.scftargets_current.append(utils.float(value))
+
+        elif key == "i":
+            self.scfvalues_current.append([])
+
+        elif key in ("dE", "dPRMS", "dPMax") and self.scfvalues_current:
+            self.scfvalues_current[-1].append(abs(utils.float(value)))
+
+    def _extract_scf(self, inputfile, key, value):
+        if key in ("target_dE", "target_dPRMS", "target_dPMax", "i", "dE", "dPRMS", "dPMax"):
+            self._extract_scf_convergence(key, value)
+
+        elif key == "dispersion_energy":
+            self.append_attribute("dispersionenergies", self._energy(utils.float(value)))
+
+        elif key == "total_energy":
+            # after an optimisation, the final single point repeats the
+            # energy of the last step
+            if not self._in("Geometry optimization"):
+                self.append_attribute("scfenergies", self._energy(utils.float(value)))
+
+        elif key in ("alpha_orbital_energies", "beta_orbital_energies"):
+            labels, energies = self._read_vector(inputfile, value)
+            # labels are "<number> - <irrep>"
+            syms = [self.normalisesym(label.split("-", 1)[-1]) for label in labels]
+            if key.startswith("alpha"):
+                self.moenergies = [numpy.array(energies)]
+                self.mosyms = [syms]
+            else:
+                self.metadata["unrestricted"] = True
+                self.moenergies.append(numpy.array(energies))
+                self.mosyms.append(syms)
+
+        elif key in (
+            "alpha_orbital_occupations",
+            "beta_orbital_occupations",
+            "beta orbital occupations",  # spelling of niedoida 18.10
+        ):
+            occupations = numpy.array(self._read_vector(inputfile, value)[1])
+            occupied = numpy.nonzero(occupations > 1.0e-8)[0]
+            homo = int(occupied[-1]) if len(occupied) else -1
+            if key.startswith("alpha"):
+                self.homos = [homo]
+            else:
+                self.homos.append(homo)
+
+        elif key in ("alpha_mo_coefficients", "beta_mo_coefficients"):
+            # printed as basis functions x MOs; cclib wants MOs x basis
+            coeffs = numpy.array(self._read_matrix(inputfile, value)[2]).T
+            if key.startswith("alpha"):
+                self.mocoeffs = [coeffs]
+            else:
+                self.mocoeffs.append(coeffs)
+
+        elif key in ("Mulliken atomic charges", "Lowdin atomic charges", "Bader atomic charges"):
+            charges = self._read_vector(inputfile, value)[1]
+            if not hasattr(self, "atomcharges"):
+                self.atomcharges = {}
+            self.atomcharges[key.split()[0].lower()] = charges

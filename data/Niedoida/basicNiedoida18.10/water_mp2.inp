@@ -1,0 +1,18 @@
+title: water MP2/STO-3G
+
+run_type: single_point
+theory: hf
+basis_set: sto-3g
+moller_plesset:
+  order: 2
+output:
+  output_verbosity: verbose
+
+units:
+  length: angstrom
+  energy: hartree
+
+atoms:
+ - O 1.784914 1.262422 0.511985
+ - H 2.648237 1.072929 0.131631
+ - H 1.183168 1.256816 -0.238835

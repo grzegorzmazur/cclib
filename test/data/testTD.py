@@ -149,6 +149,7 @@ class GenericTDTest:
     @skipForLogfile(
         "ORCA/basicORCA6.0/dvb_pno_eom_ccsd.log", "etrotats are not printed by default in Orca 6"
     )
+    @skipForParser("niedoida", "rotatory strengths are not printed")
     def testrotatsnumber(self, data: "ccData") -> None:
         """Is the length of etrotats correct?"""
         assert len(data.etrotats) == self.number
@@ -169,6 +170,7 @@ class GenericTDTest:
         "Serenity does not offer linear response calculations where optstate would be applicable",
     )
     @skipForParser("Turbomole", "optstate is not yet implemented")
+    @skipForParser("niedoida", "there are no excited-state gradients in this job")
     def testoptstate(self, data: "ccData") -> None:
         # All our examples have a default state-of-interest of 1 (index 0).
         assert data.metadata["opt_state"] == 0
@@ -255,6 +257,27 @@ class OrcaTDDFTTest(GenericTDTest):
     ]
     method = "TDA"
     expected_f_max = 1.17
+
+
+class NiedoidaTDATest(OrcaTDDFTTest):
+    """Customized time-dependent DFT unittest
+
+    The same job as ORCA's dvb_td: TDA, five singlet and five triplet states.
+    In niedoida the fifth triplet lies above the first singlet.
+    """
+
+    symmetries = [
+        "Triplet-Bu",
+        "Triplet-Ag",
+        "Triplet-Bu",
+        "Triplet-Bu",
+        "Singlet-Bu",
+        "Triplet-Bu",
+        "Singlet-Bu",
+        "Singlet-Ag",
+        "Singlet-Bu",
+        "Singlet-Ag",
+    ]
 
 
 class QChemTDDFTTest(GenericTDTest):

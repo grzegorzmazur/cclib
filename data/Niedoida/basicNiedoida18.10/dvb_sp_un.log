@@ -1,0 +1,3940 @@
+begin niedoida
+version: 18.10
+integral engine: OS1
+xc functionals: built-in
+begin input
+end input
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 8.37772 MB 
+
+begin job info
+job name: dvb_sp_un
+job title: divinylbenzene cation UB3LYP/STO-3G single point
+basis set: sto-3g
+charge: 1
+multiplicity: 2
+theory: B3LYP
+run type: single point
+length unit: angstrom
+energy unit: hartree
+end job info
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 8.37772 MB 
+
+begin parallelization info
+number of processes: 1
+total number of threads: 2
+end parallelization info
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 8.37772 MB 
+
+begin symmetry
+finite_group: C2h
+rank: 4
+character table: 4x4, 4
+                      C1           C2z           S1h             i
+        Ag    1.00000000    1.00000000    1.00000000    1.00000000
+        Bg    1.00000000   -1.00000000   -1.00000000    1.00000000
+        Au    1.00000000    1.00000000   -1.00000000   -1.00000000
+        Bu    1.00000000   -1.00000000    1.00000000   -1.00000000
+
+largest_abelian_subgroup: C2h
+rank: 4
+end symmetry
+timing: 0.15000s wall, 0.14000s user + 0.00000s system = 0.14000s CPU (93.3%)
+memory: 8.88815 MB 
+
+begin basis set
+element: C
+no_shells: 2
+type: s
+exps: 3, 5
+             1             2             3
+   71.61683700   13.04509600    3.53051220
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+type: sp
+exps: 3, 5
+             1             2             3
+    2.94124940    0.68348310    0.22228990
+coeffs: 2x3, 4
+                 1             2             3
+   1   -0.09996723    0.39951283    0.70011547
+   2    0.15591627    0.60768372    0.39195739
+
+element: C
+no_shells: 2
+type: s
+exps: 3, 5
+             1             2             3
+   71.61683700   13.04509600    3.53051220
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+type: sp
+exps: 3, 5
+             1             2             3
+    2.94124940    0.68348310    0.22228990
+coeffs: 2x3, 4
+                 1             2             3
+   1   -0.09996723    0.39951283    0.70011547
+   2    0.15591627    0.60768372    0.39195739
+
+element: C
+no_shells: 2
+type: s
+exps: 3, 5
+             1             2             3
+   71.61683700   13.04509600    3.53051220
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+type: sp
+exps: 3, 5
+             1             2             3
+    2.94124940    0.68348310    0.22228990
+coeffs: 2x3, 4
+                 1             2             3
+   1   -0.09996723    0.39951283    0.70011547
+   2    0.15591627    0.60768372    0.39195739
+
+element: C
+no_shells: 2
+type: s
+exps: 3, 5
+             1             2             3
+   71.61683700   13.04509600    3.53051220
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+type: sp
+exps: 3, 5
+             1             2             3
+    2.94124940    0.68348310    0.22228990
+coeffs: 2x3, 4
+                 1             2             3
+   1   -0.09996723    0.39951283    0.70011547
+   2    0.15591627    0.60768372    0.39195739
+
+element: C
+no_shells: 2
+type: s
+exps: 3, 5
+             1             2             3
+   71.61683700   13.04509600    3.53051220
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+type: sp
+exps: 3, 5
+             1             2             3
+    2.94124940    0.68348310    0.22228990
+coeffs: 2x3, 4
+                 1             2             3
+   1   -0.09996723    0.39951283    0.70011547
+   2    0.15591627    0.60768372    0.39195739
+
+element: C
+no_shells: 2
+type: s
+exps: 3, 5
+             1             2             3
+   71.61683700   13.04509600    3.53051220
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+type: sp
+exps: 3, 5
+             1             2             3
+    2.94124940    0.68348310    0.22228990
+coeffs: 2x3, 4
+                 1             2             3
+   1   -0.09996723    0.39951283    0.70011547
+   2    0.15591627    0.60768372    0.39195739
+
+element: H
+no_shells: 1
+type: s
+exps: 3, 5
+             1             2             3
+    3.42525091    0.62391373    0.16885540
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+element: H
+no_shells: 1
+type: s
+exps: 3, 5
+             1             2             3
+    3.42525091    0.62391373    0.16885540
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+element: H
+no_shells: 1
+type: s
+exps: 3, 5
+             1             2             3
+    3.42525091    0.62391373    0.16885540
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+element: H
+no_shells: 1
+type: s
+exps: 3, 5
+             1             2             3
+    3.42525091    0.62391373    0.16885540
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+element: C
+no_shells: 2
+type: s
+exps: 3, 5
+             1             2             3
+   71.61683700   13.04509600    3.53051220
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+type: sp
+exps: 3, 5
+             1             2             3
+    2.94124940    0.68348310    0.22228990
+coeffs: 2x3, 4
+                 1             2             3
+   1   -0.09996723    0.39951283    0.70011547
+   2    0.15591627    0.60768372    0.39195739
+
+element: C
+no_shells: 2
+type: s
+exps: 3, 5
+             1             2             3
+   71.61683700   13.04509600    3.53051220
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+type: sp
+exps: 3, 5
+             1             2             3
+    2.94124940    0.68348310    0.22228990
+coeffs: 2x3, 4
+                 1             2             3
+   1   -0.09996723    0.39951283    0.70011547
+   2    0.15591627    0.60768372    0.39195739
+
+element: H
+no_shells: 1
+type: s
+exps: 3, 5
+             1             2             3
+    3.42525091    0.62391373    0.16885540
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+element: H
+no_shells: 1
+type: s
+exps: 3, 5
+             1             2             3
+    3.42525091    0.62391373    0.16885540
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+element: C
+no_shells: 2
+type: s
+exps: 3, 5
+             1             2             3
+   71.61683700   13.04509600    3.53051220
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+type: sp
+exps: 3, 5
+             1             2             3
+    2.94124940    0.68348310    0.22228990
+coeffs: 2x3, 4
+                 1             2             3
+   1   -0.09996723    0.39951283    0.70011547
+   2    0.15591627    0.60768372    0.39195739
+
+element: C
+no_shells: 2
+type: s
+exps: 3, 5
+             1             2             3
+   71.61683700   13.04509600    3.53051220
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+type: sp
+exps: 3, 5
+             1             2             3
+    2.94124940    0.68348310    0.22228990
+coeffs: 2x3, 4
+                 1             2             3
+   1   -0.09996723    0.39951283    0.70011547
+   2    0.15591627    0.60768372    0.39195739
+
+element: H
+no_shells: 1
+type: s
+exps: 3, 5
+             1             2             3
+    3.42525091    0.62391373    0.16885540
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+element: H
+no_shells: 1
+type: s
+exps: 3, 5
+             1             2             3
+    3.42525091    0.62391373    0.16885540
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+element: H
+no_shells: 1
+type: s
+exps: 3, 5
+             1             2             3
+    3.42525091    0.62391373    0.16885540
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+element: H
+no_shells: 1
+type: s
+exps: 3, 5
+             1             2             3
+    3.42525091    0.62391373    0.16885540
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+end basis set
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 8.90106 MB 
+
+coordinates: 20x3, 4
+                       x             y             z
+         C   -2.67034820    0.45951051    0.00000000
+         C    2.67034820   -0.45951051    0.00000000
+         C   -0.91289719    2.49242890    0.00000000
+         C    0.91289719   -2.49242890    0.00000000
+         C    1.69953387    2.04612953    0.00000000
+         C   -1.69953387   -2.04612953    0.00000000
+         H   -1.62151337    4.44403987    0.00000000
+         H    1.62151337   -4.44403987    0.00000000
+         H    3.01531497    3.64808984    0.00000000
+         H   -3.01531497   -3.64808984    0.00000000
+         C    5.44183577   -1.03455530    0.00000000
+         C   -5.44183577    1.03455530    0.00000000
+         H    5.90659769   -3.06254630    0.00000000
+         H   -5.90659769    3.06254630    0.00000000
+         C    7.33852123    0.65523045    0.00000000
+         C   -7.33852123   -0.65523045    0.00000000
+         H    7.00692309    2.69960494    0.00000000
+         H   -7.00692309   -2.69960494    0.00000000
+         H    9.32029844    0.04908511    0.00000000
+         H   -9.32029844   -0.04908511    0.00000000
+
+external_charges_coords_and_charge_value: 0x4, 1
+rotation_to_std_frame: 3x3, 4
+                 1             2             3
+   1    0.99995813    0.00915055    0.00000000
+   2   -0.00915055    0.99995813    0.00000000
+   3    0.00000000    0.00000000    1.00000000
+
+translation_to_std_frame: 3, 5
+             1             2             3
+    0.00000000    0.00000000    0.00000000
+begin 1-electron integrals
+end 1-electron integrals
+timing: 0.01000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (100.0%)
+memory: 9.01277 MB 
+
+begin promolecule
+radial grid generator: gc-logm
+max_no_radial_points: 75
+spherical grid generator: Lebedev-Laikov
+max_no_angular_points: 1500
+grid type: angular-S-adaptive
+requested_accuracy:     6.00000000
+begin forming JK
+incremental: 0
+polarized: 1
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 41.212 MB 
+
+begin grid integration
+begin molecular grid construction
+begin atomic grid construction
+atom: 0
+begin partitioning
+end partitioning
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 41.3375 MB 
+
+begin trimming
+end trimming
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 41.3494 MB 
+
+begin rebatching
+end rebatching
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 41.3275 MB 
+
+no_points: 838
+no_blocks: 6
+average_shells_per_point:     1.74940334
+average_shells_per_block:     1.83333333
+end atomic grid construction
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 41.3264 MB 
+
+no_points: 838
+no_blocks: 6
+average_shells_per_point:     1.74940334
+average_shells_per_block:     1.83333333
+end molecular grid construction
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 41.3264 MB 
+
+ao_cache_hit_ratio:     0.00000000
+absolute_grid_accuracy:    13.08771196
+relative_grid_accuracy:    13.86586321
+xc_energy:    -4.33369893
+end grid integration
+timing: 0.00000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (n/a%)
+memory: 41.6658 MB 
+
+diis coeffs: 2, 5
+             1             2
+    1.00000000    0.00000000
+begin forming JK
+incremental: 0
+polarized: 1
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 41.6672 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.50000000
+absolute_grid_accuracy:    13.10701711
+relative_grid_accuracy:    13.88516836
+xc_energy:    -4.33369893
+end grid integration
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 41.6675 MB 
+
+radial grid generator: gc-logm
+max_no_radial_points: 75
+spherical grid generator: Lebedev-Laikov
+max_no_angular_points: 1500
+grid type: angular-S-adaptive
+requested_accuracy:     6.00000000
+begin forming JK
+incremental: 0
+polarized: 1
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 39.8151 MB 
+
+begin grid integration
+begin molecular grid construction
+begin atomic grid construction
+atom: 0
+begin partitioning
+end partitioning
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 39.8961 MB 
+
+begin trimming
+end trimming
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 39.8992 MB 
+
+begin rebatching
+end rebatching
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 39.8843 MB 
+
+no_points: 742
+no_blocks: 6
+average_shells_per_point:     1.00000000
+average_shells_per_block:     1.00000000
+end atomic grid construction
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 39.8845 MB 
+
+no_points: 742
+no_blocks: 6
+average_shells_per_point:     1.00000000
+average_shells_per_block:     1.00000000
+end molecular grid construction
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 39.8845 MB 
+
+ao_cache_hit_ratio:     0.00000000
+absolute_grid_accuracy:    14.95458977
+relative_grid_accuracy:    14.95458977
+xc_energy:    -0.31079312
+end grid integration
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 40.0141 MB 
+
+diis coeffs: 2, 5
+             1             2
+    1.00000000   -0.00000000
+begin forming JK
+incremental: 0
+polarized: 1
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 40.0151 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.50000000
+absolute_grid_accuracy:    14.95458977
+relative_grid_accuracy:    14.95458977
+xc_energy:    -0.31079312
+end grid integration
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 40.0152 MB 
+
+end promolecule
+timing: 0.00000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (n/a%)
+memory: 9.32916 MB 
+
+Initial guess: will be constructed from promolecular fragments
+radial grid generator: gc-logm
+max_no_radial_points: 75
+spherical grid generator: Lebedev-Laikov
+max_no_angular_points: 1500
+grid type: angular-rho0-adaptive
+requested_accuracy:     6.00000000
+begin scf
+begin forming JK
+incremental: 0
+polarized: 1
+end forming JK
+timing: 0.08000s wall, 0.12000s user + 0.00000s system = 0.12000s CPU (150.0%)
+memory: 42.4824 MB 
+
+begin grid integration
+begin molecular grid construction
+begin atomic grid construction
+atom: 0
+begin partitioning
+end partitioning
+timing: 0.01000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (100.0%)
+memory: 58.3391 MB 
+
+begin trimming
+end trimming
+timing: 0.00000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (n/a%)
+memory: 58.3581 MB 
+
+begin rebatching
+end rebatching
+timing: 0.11000s wall, 0.18000s user + 0.00000s system = 0.18000s CPU (163.6%)
+memory: 58.2596 MB 
+
+no_points: 46634
+no_blocks: 49
+average_shells_per_point:    23.33898014
+average_shells_per_block:    24.85714286
+end atomic grid construction
+timing: 0.21000s wall, 0.30000s user + 0.00000s system = 0.30000s CPU (142.9%)
+memory: 58.2585 MB 
+
+begin atomic grid construction
+atom: 1
+begin partitioning
+end partitioning
+timing: 0.01000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (100.0%)
+memory: 70.4745 MB 
+
+begin trimming
+end trimming
+timing: 0.00000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (n/a%)
+memory: 70.4857 MB 
+
+begin rebatching
+end rebatching
+timing: 0.12000s wall, 0.18000s user + 0.01000s system = 0.19000s CPU (158.3%)
+memory: 70.3939 MB 
+
+no_points: 46683
+no_blocks: 49
+average_shells_per_point:    23.33772465
+average_shells_per_block:    24.93877551
+end atomic grid construction
+timing: 0.25000s wall, 0.30000s user + 0.01000s system = 0.31000s CPU (124.0%)
+memory: 70.3947 MB 
+
+begin atomic grid construction
+atom: 2
+begin partitioning
+end partitioning
+timing: 0.01000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (100.0%)
+memory: 81.6968 MB 
+
+begin trimming
+end trimming
+timing: 0.00000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (n/a%)
+memory: 81.7046 MB 
+
+begin rebatching
+end rebatching
+timing: 0.10000s wall, 0.18000s user + 0.00000s system = 0.18000s CPU (180.0%)
+memory: 81.6122 MB 
+
+no_points: 44912
+no_blocks: 47
+average_shells_per_point:    22.58630210
+average_shells_per_block:    24.23404255
+end atomic grid construction
+timing: 0.22000s wall, 0.30000s user + 0.00000s system = 0.30000s CPU (136.4%)
+memory: 81.613 MB 
+
+begin atomic grid construction
+atom: 3
+begin partitioning
+end partitioning
+timing: 0.00000s wall, 0.02000s user + 0.00000s system = 0.02000s CPU (n/a%)
+memory: 92.9048 MB 
+
+begin trimming
+end trimming
+timing: 0.01000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 92.9109 MB 
+
+begin rebatching
+end rebatching
+timing: 0.10000s wall, 0.18000s user + 0.00000s system = 0.18000s CPU (180.0%)
+memory: 92.7961 MB 
+
+no_points: 44829
+no_blocks: 47
+average_shells_per_point:    22.59334359
+average_shells_per_block:    24.23404255
+end atomic grid construction
+timing: 0.21000s wall, 0.29000s user + 0.01000s system = 0.30000s CPU (142.9%)
+memory: 92.795 MB 
+
+begin atomic grid construction
+atom: 4
+begin partitioning
+end partitioning
+timing: 0.01000s wall, 0.02000s user + 0.00000s system = 0.02000s CPU (200.0%)
+memory: 104.097 MB 
+
+begin trimming
+end trimming
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 104.103 MB 
+
+begin rebatching
+end rebatching
+timing: 0.10000s wall, 0.18000s user + 0.00000s system = 0.18000s CPU (180.0%)
+memory: 103.991 MB 
+
+no_points: 44686
+no_blocks: 47
+average_shells_per_point:    22.58577631
+average_shells_per_block:    24.27659574
+end atomic grid construction
+timing: 0.21000s wall, 0.29000s user + 0.01000s system = 0.30000s CPU (142.9%)
+memory: 103.99 MB 
+
+begin atomic grid construction
+atom: 5
+begin partitioning
+end partitioning
+timing: 0.01000s wall, 0.02000s user + 0.00000s system = 0.02000s CPU (200.0%)
+memory: 115.294 MB 
+
+begin trimming
+end trimming
+timing: 0.01000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 115.3 MB 
+
+begin rebatching
+end rebatching
+timing: 0.10000s wall, 0.19000s user + 0.00000s system = 0.19000s CPU (190.0%)
+memory: 115.192 MB 
+
+no_points: 44722
+no_blocks: 47
+average_shells_per_point:    22.59064890
+average_shells_per_block:    24.34042553
+end atomic grid construction
+timing: 0.22000s wall, 0.30000s user + 0.02000s system = 0.32000s CPU (145.5%)
+memory: 115.195 MB 
+
+begin atomic grid construction
+atom: 6
+begin partitioning
+end partitioning
+timing: 0.01000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (100.0%)
+memory: 124.982 MB 
+
+begin trimming
+end trimming
+timing: 0.00000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (n/a%)
+memory: 125.006 MB 
+
+begin rebatching
+end rebatching
+timing: 0.08000s wall, 0.12000s user + 0.00000s system = 0.12000s CPU (150.0%)
+memory: 124.888 MB 
+
+no_points: 40180
+no_blocks: 42
+average_shells_per_point:    20.88078646
+average_shells_per_block:    22.90476190
+end atomic grid construction
+timing: 0.18000s wall, 0.21000s user + 0.00000s system = 0.21000s CPU (116.7%)
+memory: 124.888 MB 
+
+begin atomic grid construction
+atom: 7
+begin partitioning
+end partitioning
+timing: 0.01000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (100.0%)
+memory: 134.674 MB 
+
+begin trimming
+end trimming
+timing: 0.00000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (n/a%)
+memory: 134.698 MB 
+
+begin rebatching
+end rebatching
+timing: 0.08000s wall, 0.16000s user + 0.00000s system = 0.16000s CPU (200.0%)
+memory: 134.568 MB 
+
+no_points: 40123
+no_blocks: 42
+average_shells_per_point:    20.87942078
+average_shells_per_block:    22.92857143
+end atomic grid construction
+timing: 0.18000s wall, 0.25000s user + 0.01000s system = 0.26000s CPU (144.4%)
+memory: 134.568 MB 
+
+begin atomic grid construction
+atom: 8
+begin partitioning
+end partitioning
+timing: 0.00000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (n/a%)
+memory: 144.539 MB 
+
+begin trimming
+end trimming
+timing: 0.00000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (n/a%)
+memory: 144.554 MB 
+
+begin rebatching
+end rebatching
+timing: 0.10000s wall, 0.16000s user + 0.00000s system = 0.16000s CPU (160.0%)
+memory: 144.434 MB 
+
+no_points: 41008
+no_blocks: 43
+average_shells_per_point:    20.82644850
+average_shells_per_block:    23.06976744
+end atomic grid construction
+timing: 0.20000s wall, 0.26000s user + 0.01000s system = 0.27000s CPU (135.0%)
+memory: 144.433 MB 
+
+begin atomic grid construction
+atom: 9
+begin partitioning
+end partitioning
+timing: 0.01000s wall, 0.02000s user + 0.00000s system = 0.02000s CPU (200.0%)
+memory: 154.4 MB 
+
+begin trimming
+end trimming
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 154.443 MB 
+
+begin rebatching
+end rebatching
+timing: 0.09000s wall, 0.16000s user + 0.00000s system = 0.16000s CPU (177.8%)
+memory: 154.283 MB 
+
+no_points: 40965
+no_blocks: 43
+average_shells_per_point:    20.82565605
+average_shells_per_block:    23.04651163
+end atomic grid construction
+timing: 0.18000s wall, 0.25000s user + 0.02000s system = 0.27000s CPU (150.0%)
+memory: 154.282 MB 
+
+begin atomic grid construction
+atom: 10
+begin partitioning
+end partitioning
+timing: 0.01000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (100.0%)
+memory: 165.322 MB 
+
+begin trimming
+end trimming
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 165.464 MB 
+
+begin rebatching
+end rebatching
+timing: 0.10000s wall, 0.18000s user + 0.01000s system = 0.19000s CPU (190.0%)
+memory: 165.227 MB 
+
+no_points: 44890
+no_blocks: 47
+average_shells_per_point:    22.30245043
+average_shells_per_block:    23.63829787
+end atomic grid construction
+timing: 0.20000s wall, 0.27000s user + 0.02000s system = 0.29000s CPU (145.0%)
+memory: 165.226 MB 
+
+begin atomic grid construction
+atom: 11
+begin partitioning
+end partitioning
+timing: 0.01000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (100.0%)
+memory: 176.266 MB 
+
+begin trimming
+end trimming
+timing: 0.00000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (n/a%)
+memory: 176.271 MB 
+
+begin rebatching
+end rebatching
+timing: 0.10000s wall, 0.19000s user + 0.00000s system = 0.19000s CPU (190.0%)
+memory: 176.19 MB 
+
+no_points: 44965
+no_blocks: 47
+average_shells_per_point:    22.29820972
+average_shells_per_block:    23.53191489
+end atomic grid construction
+timing: 0.20000s wall, 0.28000s user + 0.01000s system = 0.29000s CPU (145.0%)
+memory: 176.197 MB 
+
+begin atomic grid construction
+atom: 12
+begin partitioning
+end partitioning
+timing: 0.01000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (100.0%)
+memory: 185.788 MB 
+
+begin trimming
+end trimming
+timing: 0.00000s wall, 0.00000s user + 0.01000s system = 0.01000s CPU (n/a%)
+memory: 185.806 MB 
+
+begin rebatching
+end rebatching
+timing: 0.09000s wall, 0.16000s user + 0.00000s system = 0.16000s CPU (177.8%)
+memory: 185.676 MB 
+
+no_points: 39852
+no_blocks: 42
+average_shells_per_point:    19.85636856
+average_shells_per_block:    22.47619048
+end atomic grid construction
+timing: 0.18000s wall, 0.24000s user + 0.01000s system = 0.25000s CPU (138.9%)
+memory: 185.676 MB 
+
+begin atomic grid construction
+atom: 13
+begin partitioning
+end partitioning
+timing: 0.01000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (100.0%)
+memory: 195.27 MB 
+
+begin trimming
+end trimming
+timing: 0.00000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (n/a%)
+memory: 195.291 MB 
+
+begin rebatching
+end rebatching
+timing: 0.09000s wall, 0.16000s user + 0.00000s system = 0.16000s CPU (177.8%)
+memory: 195.165 MB 
+
+no_points: 39896
+no_blocks: 42
+average_shells_per_point:    19.85715360
+average_shells_per_block:    22.30952381
+end atomic grid construction
+timing: 0.17000s wall, 0.25000s user + 0.01000s system = 0.26000s CPU (152.9%)
+memory: 195.165 MB 
+
+begin atomic grid construction
+atom: 14
+begin partitioning
+end partitioning
+timing: 0.00000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (n/a%)
+memory: 206.051 MB 
+
+begin trimming
+end trimming
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 206.156 MB 
+
+begin rebatching
+end rebatching
+timing: 0.12000s wall, 0.19000s user + 0.01000s system = 0.20000s CPU (166.7%)
+memory: 205.972 MB 
+
+no_points: 46670
+no_blocks: 49
+average_shells_per_point:    20.54246840
+average_shells_per_block:    21.89795918
+end atomic grid construction
+timing: 0.20000s wall, 0.27000s user + 0.01000s system = 0.28000s CPU (140.0%)
+memory: 205.971 MB 
+
+begin atomic grid construction
+atom: 15
+begin partitioning
+end partitioning
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 216.86 MB 
+
+begin trimming
+end trimming
+timing: 0.00000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (n/a%)
+memory: 216.871 MB 
+
+begin rebatching
+end rebatching
+timing: 0.09000s wall, 0.13000s user + 0.00000s system = 0.13000s CPU (144.4%)
+memory: 216.759 MB 
+
+no_points: 46602
+no_blocks: 49
+average_shells_per_point:    20.54695077
+average_shells_per_block:    21.87755102
+end atomic grid construction
+timing: 0.20000s wall, 0.22000s user + 0.00000s system = 0.22000s CPU (110.0%)
+memory: 216.757 MB 
+
+begin atomic grid construction
+atom: 16
+begin partitioning
+end partitioning
+timing: 0.01000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (100.0%)
+memory: 226.153 MB 
+
+begin trimming
+end trimming
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 226.201 MB 
+
+begin rebatching
+end rebatching
+timing: 0.07000s wall, 0.10000s user + 0.01000s system = 0.11000s CPU (157.1%)
+memory: 226.053 MB 
+
+no_points: 39734
+no_blocks: 42
+average_shells_per_point:    19.27845170
+average_shells_per_block:    21.73809524
+end atomic grid construction
+timing: 0.16000s wall, 0.18000s user + 0.01000s system = 0.19000s CPU (118.8%)
+memory: 226.053 MB 
+
+begin atomic grid construction
+atom: 17
+begin partitioning
+end partitioning
+timing: 0.00000s wall, 0.00000s user + 0.01000s system = 0.01000s CPU (n/a%)
+memory: 235.532 MB 
+
+begin trimming
+end trimming
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 235.755 MB 
+
+begin rebatching
+end rebatching
+timing: 0.08000s wall, 0.11000s user + 0.00000s system = 0.11000s CPU (137.5%)
+memory: 235.416 MB 
+
+no_points: 40079
+no_blocks: 42
+average_shells_per_point:    19.28628459
+average_shells_per_block:    21.61904762
+end atomic grid construction
+timing: 0.15000s wall, 0.18000s user + 0.01000s system = 0.19000s CPU (126.7%)
+memory: 235.416 MB 
+
+begin atomic grid construction
+atom: 18
+begin partitioning
+end partitioning
+timing: 0.00000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (n/a%)
+memory: 243.734 MB 
+
+begin trimming
+end trimming
+timing: 0.01000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 243.932 MB 
+
+begin rebatching
+end rebatching
+timing: 0.09000s wall, 0.11000s user + 0.01000s system = 0.12000s CPU (133.3%)
+memory: 243.626 MB 
+
+no_points: 38214
+no_blocks: 41
+average_shells_per_point:    16.91801434
+average_shells_per_block:    19.53658537
+end atomic grid construction
+timing: 0.17000s wall, 0.19000s user + 0.01000s system = 0.20000s CPU (117.6%)
+memory: 243.625 MB 
+
+begin atomic grid construction
+atom: 19
+begin partitioning
+end partitioning
+timing: 0.00000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (n/a%)
+memory: 251.945 MB 
+
+begin trimming
+end trimming
+timing: 0.01000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 251.976 MB 
+
+begin rebatching
+end rebatching
+timing: 0.05000s wall, 0.10000s user + 0.01000s system = 0.11000s CPU (220.0%)
+memory: 251.831 MB 
+
+no_points: 38279
+no_blocks: 41
+average_shells_per_point:    16.92408370
+average_shells_per_block:    19.39024390
+end atomic grid construction
+timing: 0.13000s wall, 0.16000s user + 0.01000s system = 0.17000s CPU (130.8%)
+memory: 251.831 MB 
+
+no_points: 853923
+no_blocks: 898
+average_shells_per_point:    21.01533745
+average_shells_per_block:    22.90757238
+end molecular grid construction
+timing: 3.85000s wall, 5.01000s user + 0.19000s system = 5.20000s CPU (135.1%)
+memory: 251.83 MB 
+
+ao_cache_hit_ratio:     0.00000000
+absolute_grid_accuracy:     0.00000025
+relative_grid_accuracy:     1.83884934
+xc_energy:   -47.35381511
+end grid integration
+timing: 5.88000s wall, 8.80000s user + 0.22000s system = 9.02000s CPU (153.4%)
+memory: 295.92 MB 
+
+target_dE: 1.000000e-06
+target_dPRMS: 1.000000e-08
+target_dPMax: 1.000000e-06
+i: 0
+begin forming JK
+incremental: 0
+polarized: 1
+end forming JK
+timing: 0.14000s wall, 0.21000s user + 0.00000s system = 0.21000s CPU (150.0%)
+memory: 296.03 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.04670913
+absolute_grid_accuracy:     6.31410489
+relative_grid_accuracy:     8.15295398
+xc_energy:   -46.34462017
+end grid integration
+timing: 2.14000s wall, 3.95000s user + 0.00000s system = 3.95000s CPU (184.6%)
+memory: 296.031 MB 
+
+diis coeffs: 2, 5
+             1             2
+    1.00000000    0.01783896
+E:  -827.99155394
+dE:  -827.99155394
+dPRMS:     0.00094643
+dPMax:     0.64037294
+i: 1
+begin forming JK
+incremental: 0
+polarized: 1
+end forming JK
+timing: 0.10000s wall, 0.19000s user + 0.00000s system = 0.19000s CPU (190.0%)
+memory: 296.199 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.08924949
+absolute_grid_accuracy:     6.11366776
+relative_grid_accuracy:     7.95251685
+xc_energy:   -46.42344828
+end grid integration
+timing: 2.11000s wall, 3.96000s user + 0.00000s system = 3.96000s CPU (187.7%)
+memory: 296.196 MB 
+
+diis coeffs: 3, 5
+             1             2             3
+    0.53291062    0.46708938    0.00200939
+E:  -827.99196514
+dE:    -0.00041119
+dPRMS:     0.00010818
+dPMax:     0.08465952
+i: 2
+begin forming JK
+incremental: 0
+polarized: 1
+end forming JK
+timing: 0.11000s wall, 0.20000s user + 0.00000s system = 0.20000s CPU (181.8%)
+memory: 296.306 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.12815534
+absolute_grid_accuracy:     6.15274927
+relative_grid_accuracy:     7.99159836
+xc_energy:   -46.39940962
+end grid integration
+timing: 2.62000s wall, 5.15000s user + 0.00000s system = 5.15000s CPU (196.6%)
+memory: 296.307 MB 
+
+diis coeffs: 4, 5
+             1             2             3             4
+    0.17832106    0.24369923    0.57797971    0.00028543
+E:  -828.01619579
+dE:    -0.02423065
+dPRMS:     0.00006442
+dPMax:     0.06913238
+i: 3
+begin forming JK
+incremental: 1
+polarized: 1
+end forming JK
+timing: 0.14000s wall, 0.27000s user + 0.00000s system = 0.27000s CPU (192.9%)
+memory: 296.416 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.16387337
+absolute_grid_accuracy:     6.17425720
+relative_grid_accuracy:     8.01310629
+xc_energy:   -46.39032762
+end grid integration
+timing: 2.85000s wall, 5.67000s user + 0.00000s system = 5.67000s CPU (198.9%)
+memory: 296.418 MB 
+
+diis coeffs: 5, 5
+             1             2             3             4             5
+    0.00558321    0.03782698    0.21774689    0.73884292    0.00006533
+E:  -828.01804834
+dE:    -0.00185255
+dPRMS:     0.00001906
+dPMax:     0.02306292
+i: 4
+begin forming JK
+incremental: 1
+polarized: 1
+end forming JK
+timing: 0.13000s wall, 0.26000s user + 0.00000s system = 0.26000s CPU (200.0%)
+memory: 296.528 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.19677996
+absolute_grid_accuracy:     6.17157935
+relative_grid_accuracy:     8.01042844
+xc_energy:   -46.39086837
+end grid integration
+timing: 2.94000s wall, 5.86000s user + 0.00000s system = 5.86000s CPU (199.3%)
+memory: 296.528 MB 
+
+diis coeffs: 6, 5
+             1             2             3             4             5
+   -0.03611170   -0.03358229   -0.02407298    0.39091355    0.70285341
+             6
+    0.00001873
+E:  -828.01826386
+dE:    -0.00021552
+dPRMS:     0.00000901
+dPMax:     0.01366704
+i: 5
+begin forming JK
+incremental: 1
+polarized: 1
+end forming JK
+timing: 0.13000s wall, 0.25000s user + 0.00000s system = 0.25000s CPU (192.3%)
+memory: 296.638 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.22719449
+absolute_grid_accuracy:     6.17009778
+relative_grid_accuracy:     8.00894687
+xc_energy:   -46.39226995
+end grid integration
+timing: 2.86000s wall, 5.60000s user + 0.00000s system = 5.60000s CPU (195.8%)
+memory: 296.638 MB 
+
+diis coeffs: 7, 5
+             1             2             3             4             5
+    0.00035651   -0.00993341   -0.07556887   -0.25241335   -0.10502018
+             6             7
+    1.44257931    0.00000379
+E:  -828.01837038
+dE:    -0.00010652
+dPRMS:     0.00000499
+dPMax:     0.00668335
+i: 6
+begin forming JK
+incremental: 1
+polarized: 1
+end forming JK
+timing: 0.12000s wall, 0.22000s user + 0.00000s system = 0.22000s CPU (183.3%)
+memory: 296.748 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.25538972
+absolute_grid_accuracy:     6.17001312
+relative_grid_accuracy:     8.00886221
+xc_energy:   -46.39269340
+end grid integration
+timing: 2.96000s wall, 5.90000s user + 0.00000s system = 5.90000s CPU (199.3%)
+memory: 296.748 MB 
+
+diis coeffs: 8, 5
+             1             2             3             4             5
+    0.00865052    0.00131763   -0.04260816   -0.25110222   -0.23660542
+             6             7             8
+    0.94401598    0.57633168    0.00000031
+E:  -828.01840988
+dE:    -0.00003950
+dPRMS:     0.00000434
+dPMax:     0.00688716
+i: 7
+begin forming JK
+incremental: 1
+polarized: 1
+end forming JK
+timing: 0.13000s wall, 0.25000s user + 0.00000s system = 0.25000s CPU (192.3%)
+memory: 296.859 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.28160000
+absolute_grid_accuracy:     6.17042010
+relative_grid_accuracy:     8.00926919
+xc_energy:   -46.39269346
+end grid integration
+timing: 2.92000s wall, 5.82000s user + 0.00000s system = 5.82000s CPU (199.3%)
+memory: 296.856 MB 
+
+diis coeffs: 9, 5
+             1             2             3             4             5
+    0.00121557    0.00079482   -0.00101728   -0.01725980   -0.02859072
+             6             7             8             9
+    0.04834338    0.06515106    0.93136298    0.00000009
+E:  -828.01841766
+dE:    -0.00000778
+dPRMS:     0.00000149
+dPMax:     0.00223303
+i: 8
+begin forming JK
+incremental: 1
+polarized: 1
+end forming JK
+timing: 0.11000s wall, 0.19000s user + 0.00000s system = 0.19000s CPU (172.7%)
+memory: 296.966 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.30602782
+absolute_grid_accuracy:     6.17043498
+relative_grid_accuracy:     8.00928407
+xc_energy:   -46.39270146
+end grid integration
+timing: 2.90000s wall, 5.78000s user + 0.00000s system = 5.78000s CPU (199.3%)
+memory: 296.967 MB 
+
+diis coeffs: 9, 5
+             1             2             3             4             5
+    0.00114709    0.00889856    0.03593178    0.02201797   -0.15489827
+             6             7             8             9
+   -0.08122259    0.55623636    0.61188911    0.00000001
+E:  -828.01841783
+dE:    -0.00000017
+dPRMS:     0.00000031
+dPMax:     0.00029371
+i: 9
+begin forming JK
+incremental: 1
+polarized: 1
+end forming JK
+timing: 0.12000s wall, 0.24000s user + 0.00000s system = 0.24000s CPU (200.0%)
+memory: 296.967 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.32884903
+absolute_grid_accuracy:     6.17040037
+relative_grid_accuracy:     8.00924946
+xc_energy:   -46.39271342
+end grid integration
+timing: 2.87000s wall, 5.72000s user + 0.00000s system = 5.72000s CPU (199.3%)
+memory: 296.968 MB 
+
+diis coeffs: 9, 5
+             1             2             3             4             5
+    0.00020103    0.00068356    0.00145211    0.00165392   -0.01242252
+             6             7             8             9
+   -0.17004745   -0.01058503    1.18906440    0.00000000
+E:  -828.01841795
+dE:    -0.00000012
+dPRMS:     0.00000015
+dPMax:     0.00015775
+i: 10
+begin forming JK
+incremental: 1
+polarized: 1
+end forming JK
+timing: 0.12000s wall, 0.22000s user + 0.00000s system = 0.22000s CPU (183.3%)
+memory: 296.968 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.35021708
+absolute_grid_accuracy:     6.17040160
+relative_grid_accuracy:     8.00925069
+xc_energy:   -46.39270990
+end grid integration
+timing: 2.83000s wall, 5.61000s user + 0.00000s system = 5.61000s CPU (198.2%)
+memory: 296.968 MB 
+
+diis coeffs: 9, 5
+             1             2             3             4             5
+   -0.00027600   -0.00054972    0.00167633   -0.00098578    0.00836157
+             6             7             8             9
+   -0.02096065   -0.10028974    1.11302399    0.00000000
+E:  -828.01841796
+dE:    -0.00000001
+dPRMS:     0.00000007
+dPMax:     0.00006180
+i: 11
+begin forming JK
+incremental: 1
+polarized: 1
+end forming JK
+timing: 0.11000s wall, 0.22000s user + 0.00000s system = 0.22000s CPU (200.0%)
+memory: 296.968 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.37026648
+absolute_grid_accuracy:     6.17039813
+relative_grid_accuracy:     8.00924723
+xc_energy:   -46.39271077
+end grid integration
+timing: 2.83000s wall, 5.58000s user + 0.00000s system = 5.58000s CPU (197.2%)
+memory: 296.968 MB 
+
+diis coeffs: 9, 5
+             1             2             3             4             5
+   -0.00034791   -0.00034495    0.00114695    0.03287232   -0.00161188
+             6             7             8             9
+   -0.18062721   -0.33279383    1.48170650    0.00000000
+E:  -828.01841796
+dE:    -0.00000000
+dPRMS:     0.00000002
+dPMax:     0.00001743
+i: 12
+begin forming JK
+incremental: 1
+polarized: 1
+end forming JK
+timing: 0.11000s wall, 0.20000s user + 0.01000s system = 0.21000s CPU (190.9%)
+memory: 296.968 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.38911565
+absolute_grid_accuracy:     6.17039711
+relative_grid_accuracy:     8.00924620
+xc_energy:   -46.39271071
+end grid integration
+timing: 2.82000s wall, 5.57000s user + 0.00000s system = 5.57000s CPU (197.5%)
+memory: 296.968 MB 
+
+diis coeffs: 9, 5
+             1             2             3             4             5
+    0.00003085   -0.00030440   -0.00023425   -0.00104026    0.02199889
+             6             7             8             9
+   -0.20247330    0.21569283    0.96632964    0.00000000
+E:  -828.01841796
+dE:    -0.00000000
+dPRMS:     0.00000002
+dPMax:     0.00001774
+i: 13
+begin forming JK
+incremental: 1
+polarized: 1
+end forming JK
+timing: 0.11000s wall, 0.20000s user + 0.00000s system = 0.20000s CPU (181.8%)
+memory: 296.968 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.40686922
+absolute_grid_accuracy:     6.17039696
+relative_grid_accuracy:     8.00924605
+xc_energy:   -46.39271079
+end grid integration
+timing: 2.91000s wall, 5.81000s user + 0.00000s system = 5.81000s CPU (199.7%)
+memory: 296.968 MB 
+
+diis coeffs: 9, 5
+             1             2             3             4             5
+   -0.00019715   -0.00194610    0.00009448    0.02540575   -0.05400523
+             6             7             8             9
+   -0.27578092    0.68796827    0.61846090    0.00000000
+E:  -828.01841796
+dE:    -0.00000000
+dPRMS:     0.00000001
+dPMax:     0.00000523
+i: 14
+begin forming JK
+incremental: 0
+polarized: 1
+end forming JK
+timing: 0.14000s wall, 0.28000s user + 0.00000s system = 0.28000s CPU (200.0%)
+memory: 296.968 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.42362003
+absolute_grid_accuracy:     6.17039631
+relative_grid_accuracy:     8.00924540
+xc_energy:   -46.39271087
+end grid integration
+timing: 2.92000s wall, 5.83000s user + 0.00000s system = 5.83000s CPU (199.7%)
+memory: 296.968 MB 
+
+diis coeffs: 9, 5
+             1             2             3             4             5
+   -0.00175784   -0.00036514    0.01110956    0.02374872   -0.19723473
+             6             7             8             9
+    0.06405993    0.24273865    0.85770087    0.00000000
+E:  -828.01841796
+dE:    -0.00000000
+dPRMS:     0.00000000
+dPMax:     0.00000440
+i: 15
+begin forming JK
+incremental: 1
+polarized: 1
+end forming JK
+timing: 0.10000s wall, 0.20000s user + 0.00000s system = 0.20000s CPU (200.0%)
+memory: 296.968 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.43945069
+absolute_grid_accuracy:     6.17039628
+relative_grid_accuracy:     8.00924537
+xc_energy:   -46.39271085
+end grid integration
+timing: 2.85000s wall, 5.67000s user + 0.00000s system = 5.67000s CPU (198.9%)
+memory: 296.968 MB 
+
+diis coeffs: 9, 5
+             1             2             3             4             5
+   -0.00017052   -0.00039849    0.03255610   -0.01313937   -0.13365632
+             6             7             8             9
+   -0.02028003    0.43616828    0.69892033    0.00000000
+E:  -828.01841796
+dE:    -0.00000000
+dPRMS:     0.00000000
+dPMax:     0.00000196
+i: 16
+begin forming JK
+incremental: 1
+polarized: 1
+end forming JK
+timing: 0.10000s wall, 0.18000s user + 0.00000s system = 0.18000s CPU (180.0%)
+memory: 296.968 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.45443499
+absolute_grid_accuracy:     6.17039639
+relative_grid_accuracy:     8.00924548
+xc_energy:   -46.39271083
+end grid integration
+timing: 2.83000s wall, 5.63000s user + 0.01000s system = 5.64000s CPU (199.3%)
+memory: 296.968 MB 
+
+begin forming JK
+incremental: 0
+polarized: 1
+end forming JK
+timing: 0.13000s wall, 0.24000s user + 0.00000s system = 0.24000s CPU (184.6%)
+memory: 296.968 MB 
+
+begin grid integration
+ao_cache_hit_ratio:     0.46863905
+absolute_grid_accuracy:     6.17039626
+relative_grid_accuracy:     8.00924535
+xc_energy:   -46.39271081
+end grid integration
+timing: 2.59000s wall, 5.11000s user + 0.00000s system = 5.11000s CPU (197.3%)
+memory: 296.968 MB 
+
+E:  -828.01841796
+dE:     0.00000000
+dPRMS:     0.00000000
+dPMax:     0.00000065
+scf converged: 1
+begin results
+total_energy:  -382.08143798
+S_z:     0.50000000
+S^2:     0.77777885
+ground state symmetry: Bg
+alpha_orbital_energies: 60, 5
+        1 - bu        2 - ag        3 - bu        4 - ag        5 - bu
+  -10.25360038  -10.25354991  -10.21953142  -10.21949048  -10.21806831
+        6 - ag        7 - bu        8 - ag        9 - ag       10 - bu
+  -10.21797015  -10.21758926  -10.21758570  -10.21526076  -10.21526055
+       11 - ag       12 - bu       13 - ag       14 - bu       15 - bu
+   -1.02075410   -0.96191496   -0.92161530   -0.89924280   -0.87671882
+       16 - ag       17 - ag       18 - bu       19 - ag       20 - ag
+   -0.78710726   -0.75986205   -0.72249244   -0.70359384   -0.65047545
+       21 - bu       22 - bu       23 - bu       24 - ag       25 - bu
+   -0.63497460   -0.60398810   -0.59608234   -0.58781615   -0.56884595
+       26 - bu       27 - ag       28 - au       29 - bu       30 - ag
+   -0.55224006   -0.53709984   -0.53363122   -0.50105035   -0.49329488
+       31 - ag       32 - bg       33 - au       34 - bg       35 - bg
+   -0.48270770   -0.47361376   -0.41790657   -0.39434253   -0.36970749
+       36 - au       37 - au       38 - bg       39 - au       40 - bg
+   -0.17745126   -0.11153244   -0.09436099   -0.02962581    0.05995099
+       41 - ag       42 - bu       43 - bu       44 - ag       45 - ag
+    0.13971000    0.14900134    0.17924926    0.19645991    0.21468140
+       46 - bu       47 - ag       48 - bu       49 - bu       50 - ag
+    0.22035881    0.23967670    0.24058239    0.26301866    0.28531552
+       51 - ag       52 - bu       53 - ag       54 - bu       55 - bu
+    0.31978572    0.34427882    0.38000054    0.39782605    0.42547307
+       56 - ag       57 - ag       58 - bu       59 - ag       60 - bu
+    0.43817090    0.47775203    0.50604330    0.56760182    0.58174661
+beta_orbital_energies: 60, 5
+        1 - bu        2 - ag        3 - bu        4 - ag        5 - ag
+  -10.25062395  -10.25057792  -10.21920409  -10.21916758  -10.21843400
+        6 - bu        7 - bu        8 - ag        9 - ag       10 - bu
+  -10.21843382  -10.21786373  -10.21776087  -10.21079546  -10.21079531
+       11 - ag       12 - bu       13 - ag       14 - bu       15 - bu
+   -1.01470022   -0.95447807   -0.91373946   -0.89759441   -0.86452022
+       16 - ag       17 - ag       18 - bu       19 - ag       20 - ag
+   -0.78181948   -0.75579861   -0.71859570   -0.70046145   -0.64827659
+       21 - bu       22 - bu       23 - bu       24 - ag       25 - bu
+   -0.63290283   -0.60127807   -0.59325012   -0.58491679   -0.56814216
+       26 - bu       27 - ag       28 - au       29 - bu       30 - ag
+   -0.54929058   -0.53514795   -0.51735986   -0.49943309   -0.49178982
+       31 - ag       32 - bg       33 - bg       34 - au       35 - bg
+   -0.48113895   -0.45079400   -0.39116012   -0.38873705   -0.30047324
+       36 - au       37 - au       38 - bg       39 - au       40 - bg
+   -0.14701803   -0.10342860   -0.07365189   -0.00826124    0.07614079
+       41 - ag       42 - bu       43 - bu       44 - ag       45 - ag
+    0.14216262    0.15087645    0.18114852    0.19793655    0.22034973
+       46 - bu       47 - bu       48 - ag       49 - bu       50 - ag
+    0.22574615    0.24203070    0.24632960    0.27003332    0.29046474
+       51 - ag       52 - bu       53 - ag       54 - bu       55 - bu
+    0.32351314    0.34773152    0.38149739    0.40000671    0.42979436
+       56 - ag       57 - ag       58 - bu       59 - ag       60 - bu
+    0.44073816    0.48153164    0.51146002    0.57134117    0.58488736
+alpha_orbital_occupations: 60, 5
+        1 - bu        2 - ag        3 - bu        4 - ag        5 - bu
+    1.00000000    1.00000000    1.00000000    1.00000000    1.00000000
+        6 - ag        7 - bu        8 - ag        9 - ag       10 - bu
+    1.00000000    1.00000000    1.00000000    1.00000000    1.00000000
+       11 - ag       12 - bu       13 - ag       14 - bu       15 - bu
+    1.00000000    1.00000000    1.00000000    1.00000000    1.00000000
+       16 - ag       17 - ag       18 - bu       19 - ag       20 - ag
+    1.00000000    1.00000000    1.00000000    1.00000000    1.00000000
+       21 - bu       22 - bu       23 - bu       24 - ag       25 - bu
+    1.00000000    1.00000000    1.00000000    1.00000000    1.00000000
+       26 - bu       27 - ag       28 - au       29 - bu       30 - ag
+    1.00000000    1.00000000    1.00000000    1.00000000    1.00000000
+       31 - ag       32 - bg       33 - au       34 - bg       35 - bg
+    1.00000000    1.00000000    1.00000000    1.00000000    1.00000000
+       36 - au       37 - au       38 - bg       39 - au       40 - bg
+    0.00000000    0.00000000    0.00000000    0.00000000    0.00000000
+       41 - ag       42 - bu       43 - bu       44 - ag       45 - ag
+    0.00000000    0.00000000    0.00000000    0.00000000    0.00000000
+       46 - bu       47 - ag       48 - bu       49 - bu       50 - ag
+    0.00000000    0.00000000    0.00000000    0.00000000    0.00000000
+       51 - ag       52 - bu       53 - ag       54 - bu       55 - bu
+    0.00000000    0.00000000    0.00000000    0.00000000    0.00000000
+       56 - ag       57 - ag       58 - bu       59 - ag       60 - bu
+    0.00000000    0.00000000    0.00000000    0.00000000    0.00000000
+beta orbital occupations: 60, 5
+        1 - bu        2 - ag        3 - bu        4 - ag        5 - ag
+    1.00000000    1.00000000    1.00000000    1.00000000    1.00000000
+        6 - bu        7 - bu        8 - ag        9 - ag       10 - bu
+    1.00000000    1.00000000    1.00000000    1.00000000    1.00000000
+       11 - ag       12 - bu       13 - ag       14 - bu       15 - bu
+    1.00000000    1.00000000    1.00000000    1.00000000    1.00000000
+       16 - ag       17 - ag       18 - bu       19 - ag       20 - ag
+    1.00000000    1.00000000    1.00000000    1.00000000    1.00000000
+       21 - bu       22 - bu       23 - bu       24 - ag       25 - bu
+    1.00000000    1.00000000    1.00000000    1.00000000    1.00000000
+       26 - bu       27 - ag       28 - au       29 - bu       30 - ag
+    1.00000000    1.00000000    1.00000000    1.00000000    1.00000000
+       31 - ag       32 - bg       33 - bg       34 - au       35 - bg
+    1.00000000    1.00000000    1.00000000    1.00000000    0.00000000
+       36 - au       37 - au       38 - bg       39 - au       40 - bg
+    0.00000000    0.00000000    0.00000000    0.00000000    0.00000000
+       41 - ag       42 - bu       43 - bu       44 - ag       45 - ag
+    0.00000000    0.00000000    0.00000000    0.00000000    0.00000000
+       46 - bu       47 - bu       48 - ag       49 - bu       50 - ag
+    0.00000000    0.00000000    0.00000000    0.00000000    0.00000000
+       51 - ag       52 - bu       53 - ag       54 - bu       55 - bu
+    0.00000000    0.00000000    0.00000000    0.00000000    0.00000000
+       56 - ag       57 - ag       58 - bu       59 - ag       60 - bu
+    0.00000000    0.00000000    0.00000000    0.00000000    0.00000000
+alpha_mo_coefficients: 60x60, 4
+            1 - bu        2 - ag        3 - bu        4 - ag
+   1    0.70122094   -0.69933461    0.00992445   -0.00621268
+   2    0.03131324   -0.03103387   -0.00758587    0.00408522
+   3    0.00102461   -0.00074919   -0.00238119    0.00080541
+   4   -0.00005357    0.00000103    0.00324572   -0.00483173
+   5   -0.00000000    0.00000000   -0.00000000   -0.00000000
+   6   -0.69931081   -0.70124468   -0.00990772   -0.00623901
+   7   -0.03122847   -0.03111916    0.00757485    0.00410535
+   8    0.00102256    0.00075199   -0.00237895   -0.00081177
+   9   -0.00005357   -0.00000117    0.00323306    0.00484011
+  10    0.00000000    0.00000000    0.00000000   -0.00000000
+  11   -0.00703823    0.00744161    0.15532490    0.18017763
+  12   -0.00713688    0.00652486    0.01347402    0.01419091
+  13    0.00273353   -0.00294505    0.00434013    0.00431624
+  14    0.00352165   -0.00333340   -0.00109863   -0.00103131
+  15   -0.00000000   -0.00000000    0.00000000    0.00000000
+  16    0.00701792    0.00746078   -0.15577581    0.17974309
+  17    0.00711905    0.00654430   -0.01351038    0.01415433
+  18    0.00272549    0.00295250    0.00435151   -0.00430481
+  19    0.00351254    0.00334300   -0.00110132    0.00102838
+  20   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  21    0.00734094    0.00774219   -0.68180044   -0.67759150
+  22    0.00708794    0.00649642   -0.03174538   -0.03152180
+  23    0.00138699    0.00166935    0.00177742    0.00173155
+  24   -0.00419682   -0.00409388    0.00072462    0.00041352
+  25    0.00000000   -0.00000000    0.00000000    0.00000000
+  26   -0.00736203    0.00772213    0.68358815   -0.67579984
+  27   -0.00710563    0.00647706    0.03182831   -0.03143812
+  28    0.00139153   -0.00166556    0.00178184   -0.00172671
+  29   -0.00420797    0.00408241    0.00072573   -0.00041164
+  30   -0.00000000   -0.00000000    0.00000000    0.00000000
+  31    0.00022316   -0.00011062   -0.00156585   -0.00167085
+  32   -0.00022286   -0.00011123    0.00157004   -0.00166650
+  33   -0.00021815   -0.00010907    0.00615344    0.00618063
+  34    0.00021844   -0.00010848   -0.00616975    0.00616445
+  35    0.00883039    0.00896383    0.00171762    0.00402225
+  36    0.00587134    0.00594958   -0.00016052    0.00010538
+  37   -0.00397350   -0.00402710    0.00005264   -0.00005210
+  38    0.00090078    0.00091197   -0.00006719   -0.00011625
+  39   -0.00000000    0.00000000   -0.00000000   -0.00000000
+  40   -0.00885480    0.00893972   -0.00172849    0.00401779
+  41   -0.00588754    0.00593355    0.00016023    0.00010581
+  42   -0.00398447    0.00401625    0.00005251    0.00005225
+  43    0.00090326   -0.00090950   -0.00006749    0.00011608
+  44    0.00000000    0.00000000    0.00000000    0.00000000
+  45   -0.00015345   -0.00016188    0.00002673    0.00001235
+  46    0.00015389   -0.00016146   -0.00002677    0.00001227
+  47   -0.00003672   -0.00004383    0.00272169    0.00204532
+  48   -0.00027268   -0.00027353    0.00019154    0.00013216
+  49    0.00018883    0.00019428   -0.00006818   -0.00003704
+  50   -0.00008480   -0.00008564    0.00005221    0.00005319
+  51    0.00000000   -0.00000000   -0.00000000    0.00000000
+  52    0.00003684   -0.00004374   -0.00272714    0.00203819
+  53    0.00027342   -0.00027279   -0.00019188    0.00013166
+  54    0.00018936   -0.00019377   -0.00006827    0.00003686
+  55   -0.00008504    0.00008540    0.00005235   -0.00005305
+  56    0.00000000   -0.00000000   -0.00000000    0.00000000
+  57    0.00014047    0.00013336   -0.00019240   -0.00019111
+  58   -0.00014083    0.00013298    0.00019290   -0.00019061
+  59    0.00002376    0.00002297   -0.00000260   -0.00000173
+  60   -0.00002383    0.00002290    0.00000261   -0.00000172
+
+            5 - bu        6 - ag        7 - bu        8 - ag
+   1    0.00578246   -0.00962371   -0.01021403    0.01060734
+   2   -0.00467258    0.00670193    0.00529583   -0.00552268
+   3   -0.00262640    0.00349775   -0.00407824    0.00367127
+   4   -0.00402767    0.00209344    0.00074866   -0.00078119
+   5   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+   6   -0.00577320   -0.00962968    0.00977515    0.01101295
+   7    0.00466615    0.00670665   -0.00506731   -0.00573298
+   8   -0.00262316   -0.00350017   -0.00392608   -0.00383362
+   9   -0.00402590   -0.00209709    0.00071631    0.00081093
+  10    0.00000000   -0.00000000    0.00000000   -0.00000000
+  11    0.68311279   -0.67458472   -0.01449130    0.05229747
+  12    0.02876151   -0.02803216   -0.00072733    0.00215953
+  13   -0.00048558    0.00073445    0.00003005   -0.00015485
+  14   -0.00090208    0.00053030   -0.00000072    0.00007006
+  15    0.00000000   -0.00000000   -0.00000000    0.00000000
+  16   -0.68249218   -0.67522437    0.01234095    0.05284812
+  17   -0.02873596   -0.02805932    0.00063843    0.00218752
+  18   -0.00048474   -0.00073476    0.00002373    0.00015593
+  19   -0.00090163   -0.00053117    0.00000211   -0.00007002
+  20   -0.00000000   -0.00000000   -0.00000000    0.00000000
+  21    0.15664371   -0.17993705   -0.00204538    0.01789344
+  22    0.00034002   -0.00169612    0.00021625    0.00040712
+  23    0.00409831   -0.00406703   -0.00003520    0.00043874
+  24   -0.00079649    0.00077136    0.00003343    0.00001984
+  25   -0.00000000   -0.00000000   -0.00000000    0.00000000
+  26   -0.15645163   -0.18005944    0.00131280    0.01796138
+  27   -0.00033729   -0.00169536   -0.00023265    0.00039795
+  28    0.00409460    0.00407090   -0.00001727   -0.00043984
+  29   -0.00079576   -0.00077208    0.00003417   -0.00001847
+  30    0.00000000    0.00000000   -0.00000000   -0.00000000
+  31   -0.00604387    0.00609647    0.00013904   -0.00049824
+  32    0.00603827    0.00610213   -0.00011856   -0.00050352
+  33   -0.00122385    0.00158788   -0.00012855   -0.00032978
+  34    0.00122214    0.00158881    0.00014186   -0.00032430
+  35    0.01350032    0.05566365    0.68342589    0.70957326
+  36    0.00045196    0.00234600    0.03063917    0.03180737
+  37    0.00004181    0.00003334    0.00122034    0.00128477
+  38    0.00000488    0.00009822    0.00113218    0.00117344
+  39   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  40   -0.01354610    0.05566902   -0.71164086    0.68127144
+  41   -0.00045387    0.00234639   -0.03190393    0.03053855
+  42    0.00004183   -0.00003333    0.00127144   -0.00123422
+  43    0.00000495   -0.00009824    0.00117884   -0.00112655
+  44    0.00000000    0.00000000   -0.00000000    0.00000000
+  45   -0.00007640   -0.00042082   -0.00619540   -0.00643834
+  46    0.00007673   -0.00042091    0.00645142   -0.00618177
+  47   -0.00044865   -0.00033343   -0.05888474   -0.06159836
+  48   -0.00011768   -0.00052243   -0.00972649   -0.01012446
+  49    0.00004083    0.00018999    0.00348699    0.00362748
+  50    0.00004066    0.00025163    0.00302672    0.00314228
+  51    0.00000000   -0.00000000    0.00000000    0.00000000
+  52    0.00044851   -0.00033446    0.06133388   -0.05915881
+  53    0.00011809   -0.00052258    0.01012907   -0.00972162
+  54    0.00004097   -0.00019004    0.00363124   -0.00348307
+  55    0.00004087   -0.00025167    0.00315167   -0.00301694
+  56   -0.00000000   -0.00000000    0.00000000   -0.00000000
+  57    0.00002611   -0.00000430    0.00065404    0.00068593
+  58   -0.00002610   -0.00000430   -0.00068131    0.00065883
+  59    0.00000384    0.00003338    0.00066990    0.00069807
+  60   -0.00000387    0.00003340   -0.00069766    0.00067032
+
+            9 - ag       10 - bu       11 - ag       12 - bu
+   1   -0.00109393    0.00059676    0.11236106    0.11229442
+   2    0.00031821   -0.00018074   -0.29061356   -0.30213118
+   3   -0.00030269    0.00014672   -0.04777933    0.02548345
+   4    0.00008817   -0.00005044    0.00803326   -0.00104333
+   5    0.00000000    0.00000000    0.00000000   -0.00000000
+   6    0.00053879    0.00112364    0.11236089   -0.11229454
+   7   -0.00015255   -0.00033266   -0.29061310    0.30213148
+   8   -0.00015984   -0.00029597    0.04777933    0.02548320
+   9    0.00004206    0.00009247   -0.00803325   -0.00104330
+  10    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  11   -0.00241164    0.00312944    0.09563321    0.04080779
+  12   -0.00008478    0.00003077   -0.23921017   -0.10575880
+  13   -0.00008967   -0.00002127   -0.01166723    0.06241433
+  14   -0.00000964    0.00002178    0.06124844    0.03290816
+  15    0.00000000    0.00000000   -0.00000000   -0.00000000
+  16    0.00012740    0.00394894    0.09563314   -0.04080799
+  17    0.00005080    0.00007453   -0.23920999    0.10575933
+  18   -0.00008519   -0.00003516    0.01166733    0.06241423
+  19    0.00000490   -0.00002330   -0.06124839    0.03290826
+  20   -0.00000000    0.00000000    0.00000000    0.00000000
+  21    0.00145027    0.00411415    0.09616370   -0.04670138
+  22    0.00006782    0.00008194   -0.24118369    0.12182768
+  23   -0.00008688   -0.00009486    0.03071932    0.04783723
+  24    0.00000590    0.00000731    0.05408513   -0.05195878
+  25    0.00000000   -0.00000000    0.00000000    0.00000000
+  26   -0.00358160    0.00249040    0.09616378    0.04670119
+  27   -0.00010293    0.00002683   -0.24118390   -0.12182718
+  28   -0.00012594    0.00002618   -0.03071926    0.04783738
+  29    0.00000906   -0.00000249   -0.05408522   -0.05195870
+  30    0.00000000   -0.00000000    0.00000000   -0.00000000
+  31    0.00003603   -0.00003792   -0.03738285   -0.02351696
+  32   -0.00000707   -0.00005182   -0.03738281    0.02351704
+  33    0.00005004    0.00008502   -0.03859628    0.02855109
+  34   -0.00009030    0.00003973   -0.03859633   -0.02855100
+  35    0.03928368    0.07687263    0.04654948   -0.10812585
+  36   -0.00301749   -0.00588706   -0.11806162    0.27892403
+  37   -0.00216656   -0.00422801    0.02886235   -0.01282225
+  38   -0.00196038   -0.00382781   -0.01498490    0.04011826
+  39   -0.00000000   -0.00000000    0.00000000   -0.00000000
+  40   -0.07680644    0.03941090    0.04654960    0.10812600
+  41    0.00588944   -0.00301292   -0.11806193   -0.27892443
+  42   -0.00422925    0.00216415   -0.02886240   -0.01282213
+  43   -0.00382803    0.00195995    0.01498493    0.04011834
+  44   -0.00000000    0.00000000    0.00000000   -0.00000000
+  45   -0.00027443   -0.00053842   -0.02035684    0.05423222
+  46    0.00053738   -0.00027645   -0.02035689   -0.05423230
+  47    0.44987510    0.87850820    0.02278779   -0.07625105
+  48    0.01951839    0.03811270   -0.05880172    0.20089702
+  49   -0.00054279   -0.00105830    0.02052408   -0.05371266
+  50   -0.00048712   -0.00095047    0.01193718   -0.03691569
+  51   -0.00000000   -0.00000000    0.00000000   -0.00000000
+  52   -0.87852171    0.44984891    0.02278786    0.07625121
+  53   -0.03811432    0.01951526   -0.05880191   -0.20089745
+  54   -0.00105901    0.00054142   -0.02052414   -0.05371275
+  55   -0.00095081    0.00048647   -0.01193721   -0.03691577
+  56    0.00000000   -0.00000000   -0.00000000    0.00000000
+  57   -0.00407114   -0.00795011   -0.01118563    0.04003342
+  58    0.00795021   -0.00407095   -0.01118566   -0.04003351
+  59   -0.00406101   -0.00793040   -0.00800833    0.03385612
+  60    0.00793047   -0.00406088   -0.00800836   -0.03385620
+
+           13 - ag       14 - bu       15 - bu       16 - ag
+   1   -0.00527291   -0.01741761   -0.09540748    0.07503225
+   2    0.01733492    0.04829713    0.26688009   -0.22404897
+   3   -0.10042075    0.02899020    0.06680768    0.07873267
+   4    0.00992644    0.13502358   -0.02732410   -0.13317633
+   5   -0.00000000    0.00000000   -0.00000000    0.00000000
+   6   -0.00527326    0.01741760    0.09540746    0.07503231
+   7    0.01733588   -0.04829709   -0.26688000   -0.22404910
+   8    0.10042065    0.02899025    0.06680790   -0.07873248
+   9   -0.00992647    0.13502345   -0.02732411    0.13317628
+  10    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  11    0.04392016   -0.13456103   -0.03232855    0.00059245
+  12   -0.11476584    0.36392811    0.08824951   -0.00290077
+  13   -0.03435645    0.05111887   -0.08785491    0.17109297
+  14    0.02033816   -0.01186836   -0.03988022    0.02913799
+  15    0.00000000    0.00000000    0.00000000    0.00000000
+  16    0.04391997    0.13456101    0.03232868    0.00059257
+  17   -0.11476534   -0.36392805   -0.08824985   -0.00290113
+  18    0.03435667    0.05111896   -0.08785477   -0.17109295
+  19   -0.02033804   -0.01186837   -0.03988026   -0.02913802
+  20   -0.00000000   -0.00000000    0.00000000    0.00000000
+  21    0.03884875   -0.11827775    0.07489686   -0.08664570
+  22   -0.10117536    0.32043059   -0.20526754    0.24907761
+  23    0.04693298   -0.06900608   -0.03866408   -0.03163432
+  24    0.00564818    0.02632093    0.05770960    0.05775167
+  25   -0.00000000    0.00000000    0.00000000   -0.00000000
+  26    0.03884889    0.11827783   -0.07489676   -0.08664573
+  27   -0.10117575   -0.32043082    0.20526728    0.24907772
+  28   -0.04693280   -0.06900607   -0.03866425    0.03163417
+  29   -0.00564835    0.02632092    0.05770962   -0.05775160
+  30   -0.00000000   -0.00000000   -0.00000000    0.00000000
+  31   -0.01911139    0.08698809    0.02089338   -0.01580370
+  32   -0.01911128   -0.08698805   -0.02089344   -0.01580379
+  33   -0.01298922    0.07880908   -0.04695893    0.09665949
+  34   -0.01298931   -0.07880914    0.04695889    0.09665954
+  35   -0.11948976   -0.00229602   -0.06156056    0.04912374
+  36    0.31235981    0.00515297    0.16222773   -0.14818879
+  37    0.05841960    0.02348915    0.12447690    0.13757195
+  38    0.05570529    0.02447033    0.04544282    0.07462794
+  39    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  40   -0.11948968    0.00229596    0.06156038    0.04912383
+  41    0.31235962   -0.00515279   -0.16222725   -0.14818908
+  42   -0.05841982    0.02348915    0.12447689   -0.13757199
+  43   -0.05570532    0.02447035    0.04544275   -0.07462801
+  44   -0.00000000    0.00000000    0.00000000    0.00000000
+  45    0.06568377   -0.00704140    0.03801574   -0.06568364
+  46    0.06568374    0.00704145   -0.03801562   -0.06568376
+  47   -0.12014082   -0.01850517   -0.11386109   -0.08132195
+  48    0.32250503    0.04961831    0.31356239    0.23894756
+  49   -0.06409892   -0.00901311   -0.03345730    0.02667671
+  50   -0.05305400   -0.00085271   -0.04224278    0.02483003
+  51    0.00000000    0.00000000   -0.00000000   -0.00000000
+  52   -0.12014086    0.01850512    0.11386095   -0.08132198
+  53    0.32250516   -0.04961820   -0.31356203    0.23894768
+  54    0.06409890   -0.00901308   -0.03345722   -0.02667677
+  55    0.05305401   -0.00085268   -0.04224272   -0.02483011
+  56   -0.00000000   -0.00000000   -0.00000000    0.00000000
+  57    0.06692416    0.01495120    0.06905841    0.08612818
+  58    0.06692418   -0.01495116   -0.06905833    0.08612825
+  59    0.06354008    0.00999348    0.07438695    0.07958536
+  60    0.06354012   -0.00999345   -0.07438688    0.07958541
+
+           17 - ag       18 - bu       19 - ag       20 - ag
+   1   -0.05279710    0.00878333   -0.04940572   -0.03074433
+   2    0.16017031   -0.02484089    0.15078986    0.10373447
+   3   -0.07507368   -0.16071950    0.16237142   -0.12606546
+   4   -0.20365104    0.06391341    0.00842595    0.05427674
+   5    0.00000000    0.00000000    0.00000000    0.00000000
+   6   -0.05279713   -0.00878311   -0.04940571   -0.03074433
+   7    0.16017036    0.02484025    0.15078981    0.10373445
+   8    0.07507357   -0.16071918   -0.16237178    0.12606488
+   9    0.20365099    0.06391353   -0.00842576   -0.05427676
+  10    0.00000000    0.00000000    0.00000000   -0.00000000
+  11    0.11307204    0.05004263    0.01585665   -0.01650972
+  12   -0.33434002   -0.15359606   -0.05458693    0.06224300
+  13    0.03645866   -0.00046056   -0.08627864   -0.13456421
+  14   -0.05786908    0.01294822   -0.18970664    0.13336922
+  15   -0.00000000    0.00000000    0.00000000    0.00000000
+  16    0.11307205   -0.05004269    0.01585648   -0.01650979
+  17   -0.33434004    0.15359624   -0.05458641    0.06224322
+  18   -0.03645848   -0.00046102    0.08627860    0.13456442
+  19    0.05786910    0.01294775    0.18970654   -0.13336913
+  20   -0.00000000   -0.00000000    0.00000000    0.00000000
+  21   -0.05700850   -0.02988273    0.05288381    0.01533911
+  22    0.16985689    0.09148765   -0.17072975   -0.04215305
+  23    0.17803631    0.07830190   -0.03065046    0.13234856
+  24   -0.09029649   -0.04394710   -0.20326401    0.09044915
+  25    0.00000000    0.00000000    0.00000000   -0.00000000
+  26   -0.05700841    0.02988251    0.05288390    0.01533920
+  27    0.16985663   -0.09148697   -0.17073007   -0.04215335
+  28   -0.17803641    0.07830198    0.03065077   -0.13234868
+  29    0.09029654   -0.04394769    0.20326398   -0.09044927
+  30    0.00000000   -0.00000000    0.00000000    0.00000000
+  31   -0.14423836   -0.04207100   -0.10239452    0.12235441
+  32   -0.14423836    0.04207120   -0.10239429    0.12235451
+  33    0.07714400    0.04755576   -0.15480947    0.08834927
+  34    0.07714394   -0.04755532   -0.15480972    0.08834929
+  35   -0.00525831    0.10004568    0.06005634    0.04911546
+  36    0.01747400   -0.30925579   -0.18552635   -0.15806846
+  37   -0.08077313    0.06276711    0.01760142   -0.18121646
+  38    0.04318978    0.10921589    0.06084580    0.10982907
+  39    0.00000000    0.00000000    0.00000000   -0.00000000
+  40   -0.00525833   -0.10004582    0.06005608    0.04911541
+  41    0.01747408    0.30925622   -0.18552555   -0.15806830
+  42    0.08077316    0.06276700   -0.01760125    0.18121693
+  43   -0.04318982    0.10921605   -0.06084552   -0.10982940
+  44    0.00000000    0.00000000   -0.00000000   -0.00000000
+  45   -0.02806241   -0.15283549   -0.09989509   -0.14588762
+  46   -0.02806241    0.15283573   -0.09989469   -0.14588783
+  47    0.04024474   -0.08497156   -0.05498213   -0.02458763
+  48   -0.12254484    0.26835716    0.17745437    0.09123728
+  49   -0.04147149    0.08892961    0.07835036    0.01541153
+  50    0.01731374    0.11662219    0.07345437    0.22814572
+  51   -0.00000000    0.00000000    0.00000000    0.00000000
+  52    0.04024474    0.08497165   -0.05498191   -0.02458759
+  53   -0.12254484   -0.26835747    0.17745370    0.09123716
+  54    0.04147153    0.08892979   -0.07835015   -0.01541119
+  55   -0.01731373    0.11662243   -0.07345406   -0.22814612
+  56   -0.00000000    0.00000000    0.00000000   -0.00000000
+  57   -0.02222989    0.14725271    0.08778155    0.17794258
+  58   -0.02222989   -0.14725293    0.08778116    0.17794282
+  59   -0.05739352    0.11449705    0.08795719    0.00374978
+  60   -0.05739355   -0.11449721    0.08795691    0.00374948
+
+           21 - bu       22 - bu       23 - bu       24 - ag
+   1    0.01605420    0.05016224   -0.04942778    0.01761861
+   2   -0.05653205   -0.17517495    0.17323192   -0.06013399
+   3    0.14914932    0.07057486    0.15357160    0.00202652
+   4    0.17255587   -0.18213765   -0.14585268   -0.01085330
+   5    0.00000000    0.00000000   -0.00000000   -0.00000000
+   6   -0.01605428   -0.05016230    0.04942776    0.01761862
+   7    0.05653234    0.17517514   -0.17323180   -0.06013405
+   8    0.14914952    0.07057480    0.15357178   -0.00202599
+   9    0.17255580   -0.18213761   -0.14585264    0.01085370
+  10   -0.00000000   -0.00000000    0.00000000   -0.00000000
+  11   -0.01592016   -0.04850952    0.02674156   -0.02456315
+  12    0.05439794    0.16655674   -0.09604216    0.08308502
+  13   -0.21523265    0.09109846    0.07886697    0.07059489
+  14   -0.02193690    0.18268304   -0.11566438   -0.00757805
+  15    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  16    0.01592021    0.04850949   -0.02674158   -0.02456313
+  17   -0.05439809   -0.16655662    0.09604223    0.08308497
+  18   -0.21523231    0.09109877    0.07886714   -0.07059551
+  19   -0.02193709    0.18268288   -0.11566472    0.00757784
+  20   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  21    0.03687325    0.04863492   -0.01827402    0.02053637
+  22   -0.12036228   -0.16822913    0.06858682   -0.07626613
+  23    0.14058956   -0.17989555    0.06028169   -0.12910376
+  24   -0.10577929    0.01561744    0.28365685   -0.03433255
+  25    0.00000000    0.00000000   -0.00000000    0.00000000
+  26   -0.03687328   -0.04863486    0.01827402    0.02053633
+  27    0.12036240    0.16822894   -0.06858682   -0.07626602
+  28    0.14058910   -0.17989579    0.06028145    0.12910439
+  29   -0.10577949    0.01561757    0.28365676    0.03433253
+  30    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  31    0.06142637    0.17431743   -0.14023825    0.00805916
+  32   -0.06142625   -0.17431719    0.14023853    0.00805913
+  33   -0.03785636   -0.13735288    0.23403502   -0.10320013
+  34    0.03785670    0.13735284   -0.23403488   -0.10320038
+  35   -0.01220213    0.01247345   -0.00534488   -0.02206919
+  36    0.03574287   -0.03359349    0.01882231    0.06214100
+  37   -0.09461469   -0.20867801   -0.10720080    0.06092116
+  38    0.21231249   -0.00253426   -0.00051261    0.26538587
+  39   -0.00000000   -0.00000000    0.00000000    0.00000000
+  40    0.01220222   -0.01247339    0.00534493   -0.02206917
+  41   -0.03574317    0.03359328   -0.01882247    0.06214090
+  42   -0.09461435   -0.20867804   -0.10720063   -0.06092156
+  43    0.21231259   -0.00253451   -0.00051261   -0.26538605
+  44    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  45   -0.13651581   -0.05391522    0.00271523   -0.15042473
+  46    0.13651574    0.05391500   -0.00271532   -0.15042486
+  47    0.01441694   -0.01490342    0.00496497    0.00283995
+  48   -0.05335149    0.06395390   -0.01167504   -0.02488476
+  49   -0.19879379    0.06699948   -0.08426821   -0.35074352
+  50    0.08285472    0.20260937    0.17601488    0.00351797
+  51   -0.00000000   -0.00000000    0.00000000   -0.00000000
+  52   -0.01441697    0.01490340   -0.00496498    0.00283992
+  53    0.05335163   -0.06395383    0.01167508   -0.02488466
+  54   -0.19879414    0.06699957   -0.08426842    0.35074376
+  55    0.08285435    0.20260934    0.17601481   -0.00351770
+  56    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  57    0.05131623    0.14399991    0.14369432    0.02154238
+  58   -0.05131595   -0.14399987   -0.14369429    0.02154222
+  59   -0.15132933    0.02776097   -0.09551313   -0.24618451
+  60    0.15132953   -0.02776099    0.09551329   -0.24618460
+
+           25 - bu       26 - bu       27 - ag       28 - au
+   1    0.00364778   -0.00542262   -0.02328039   -0.00000000
+   2   -0.01305598    0.02016780    0.08530103    0.00000000
+   3   -0.10446429   -0.16453701    0.03613588    0.00000000
+   4   -0.10112259   -0.13364168   -0.09489307   -0.00000000
+   5    0.00000000    0.00000000    0.00000001   -0.36204809
+   6   -0.00364777    0.00542269   -0.02328036   -0.00000000
+   7    0.01305596   -0.02016806    0.08530088    0.00000000
+   8   -0.10446421   -0.16453684   -0.03613651   -0.00000000
+   9   -0.10112236   -0.13364166    0.09489318    0.00000000
+  10    0.00000000    0.00000000    0.00000001   -0.36204750
+  11    0.02129803    0.01217129   -0.00873911    0.00000000
+  12   -0.06569993   -0.04602341    0.04035692   -0.00000000
+  13   -0.11669744    0.22048037   -0.16937545   -0.00000000
+  14    0.33560920    0.04032732    0.14318465    0.00000000
+  15    0.00000000    0.00000000    0.00000000   -0.28543416
+  16   -0.02129803   -0.01217134   -0.00873916   -0.00000000
+  17    0.06569990    0.04602358    0.04035708    0.00000000
+  18   -0.11669755    0.22047982    0.16937563    0.00000000
+  19    0.33560902    0.04032743   -0.14318463   -0.00000000
+  20    0.00000000   -0.00000000    0.00000001   -0.28543395
+  21    0.01638072   -0.00903382    0.00919007    0.00000000
+  22   -0.05155010    0.02619069   -0.03088383   -0.00000000
+  23    0.19464289   -0.21035059    0.16858832    0.00000000
+  24    0.19435541    0.02750472   -0.06948154   -0.00000000
+  25    0.00000000    0.00000000    0.00000000   -0.28747633
+  26   -0.01638073    0.00903386    0.00919014    0.00000000
+  27    0.05155014   -0.02619083   -0.03088404   -0.00000000
+  28    0.19464301   -0.21034994   -0.16858857   -0.00000000
+  29    0.19435563    0.02750483    0.06948125    0.00000000
+  30    0.00000000    0.00000000    0.00000001   -0.28747658
+  31    0.24824435   -0.04300903    0.17016401    0.00000000
+  32   -0.24824423    0.04300888    0.17016413    0.00000000
+  33    0.19087711   -0.07288260    0.00436743    0.00000000
+  34   -0.19087731    0.07288217    0.00436761    0.00000000
+  35   -0.00369133   -0.00082608    0.02362541    0.00000000
+  36    0.00854625   -0.01326130   -0.09674849   -0.00000000
+  37    0.08861736    0.16969170    0.11982271    0.00000001
+  38    0.01679022    0.21470786    0.19210624    0.00000000
+  39   -0.00000000    0.00000000    0.00000000   -0.16359338
+  40    0.00369133    0.00082600    0.02362541    0.00000000
+  41   -0.00854622    0.01326160   -0.09674850   -0.00000000
+  42    0.08861740    0.16969186   -0.11982212   -0.00000000
+  43    0.01679023    0.21470768   -0.19210620   -0.00000000
+  44    0.00000000    0.00000000    0.00000000   -0.16359378
+  45   -0.00603269   -0.13919912   -0.17274053   -0.00000000
+  46    0.00603272    0.13919909   -0.17274064   -0.00000000
+  47    0.00357406   -0.01287881   -0.00970240   -0.00000000
+  48   -0.01812495    0.02993912    0.02398917   -0.00000000
+  49   -0.04288111   -0.28439529    0.03970366   -0.00000000
+  50   -0.08848736   -0.08877003   -0.29482803   -0.00000000
+  51   -0.00000000    0.00000000    0.00000000   -0.09263786
+  52   -0.00357406    0.01287882   -0.00970239   -0.00000000
+  53    0.01812495   -0.02993917    0.02398916    0.00000000
+  54   -0.04288119   -0.28439470   -0.03970426   -0.00000000
+  55   -0.08848735   -0.08877048    0.29482800    0.00000000
+  56    0.00000000    0.00000000    0.00000000   -0.09263813
+  57   -0.05385511   -0.03162764   -0.23765675   -0.00000000
+  58    0.05385506    0.03162801   -0.23765683   -0.00000000
+  59   -0.01881690   -0.17827268    0.11462131    0.00000000
+  60    0.01881697    0.17827213    0.11462179    0.00000000
+
+           29 - bu       30 - ag       31 - ag       32 - bg
+   1   -0.01406864    0.00516382   -0.01130925   -0.00000000
+   2    0.05892820   -0.02700512    0.05090172    0.00000000
+   3   -0.21831994    0.24879697   -0.13403859   -0.00000000
+   4    0.08468689    0.17996683    0.25805727    0.00000000
+   5    0.00000000    0.00000000   -0.00000000    0.38375936
+   6    0.01406861    0.00516390   -0.01130930    0.00000000
+   7   -0.05892806   -0.02700544    0.05090192   -0.00000000
+   8   -0.21831846   -0.24879809    0.13403927    0.00000000
+   9    0.08468674   -0.17996665   -0.25805764   -0.00000000
+  10   -0.00000000   -0.00000000    0.00000000   -0.38375983
+  11    0.00377637    0.00039156   -0.00572876    0.00000000
+  12   -0.01046364   -0.00380677    0.01313293   -0.00000000
+  13   -0.04646124   -0.24615125    0.08678347    0.00000000
+  14    0.05474670   -0.17044392   -0.20276405   -0.00000000
+  15    0.00000000    0.00000000   -0.00000000    0.13424820
+  16   -0.00377638    0.00039150   -0.00572874   -0.00000000
+  17    0.01046364   -0.00380655    0.01313288    0.00000000
+  18   -0.04646276    0.24615116   -0.08678327   -0.00000000
+  19    0.05474680    0.17044436    0.20276404   -0.00000000
+  20   -0.00000000   -0.00000000    0.00000000   -0.13424878
+  21   -0.01018201    0.00367814    0.00221509    0.00000000
+  22    0.03583661   -0.00410528   -0.00445660   -0.00000000
+  23    0.00867662    0.21866784   -0.10787990   -0.00000000
+  24   -0.12664234    0.14134686    0.25241502    0.00000000
+  25    0.00000000    0.00000000   -0.00000000   -0.14017873
+  26    0.01018199    0.00367820    0.00221504    0.00000000
+  27   -0.03583655   -0.00410549   -0.00445641   -0.00000000
+  28    0.00867810   -0.21866784    0.10787986    0.00000000
+  29   -0.12664257   -0.14134717   -0.25241451    0.00000000
+  30    0.00000000    0.00000000   -0.00000000    0.14017816
+  31    0.03941187   -0.07447379   -0.23450042   -0.00000000
+  32   -0.03941251   -0.07447402   -0.23450042   -0.00000000
+  33   -0.04045126    0.25964872    0.11056697   -0.00000000
+  34    0.04045049    0.25964874    0.11056681   -0.00000000
+  35   -0.00527850    0.01392209   -0.00763717   -0.00000000
+  36    0.02545842   -0.05939760    0.02488577   -0.00000000
+  37    0.13710167    0.21051971   -0.13645503   -0.00000000
+  38   -0.23675265   -0.04114705    0.16673433    0.00000000
+  39   -0.00000000   -0.00000000    0.00000000   -0.34291995
+  40    0.00527840    0.01392211   -0.00763718   -0.00000000
+  41   -0.02545798   -0.05939769    0.02488582    0.00000000
+  42    0.13710310   -0.21051893    0.13645459    0.00000000
+  43   -0.23675311    0.04114617   -0.16673359   -0.00000000
+  44    0.00000000    0.00000000   -0.00000000    0.34292016
+  45    0.26043824    0.05347722   -0.20074337   -0.00000000
+  46   -0.26043885    0.05347619   -0.20074253   -0.00000000
+  47    0.00669713   -0.00467794   -0.00480969   -0.00000000
+  48   -0.02457064    0.00970116    0.01940382    0.00000000
+  49   -0.14646329   -0.15215142    0.07728483    0.00000000
+  50    0.23522277   -0.01323883   -0.13853740   -0.00000000
+  51    0.00000000   -0.00000000    0.00000000   -0.26543908
+  52   -0.00669712   -0.00467795   -0.00480967    0.00000000
+  53    0.02457064    0.00970123    0.01940374   -0.00000000
+  54   -0.14646414    0.15215061   -0.07728445    0.00000000
+  55    0.23522283    0.01323970    0.13853671    0.00000000
+  56    0.00000000    0.00000000   -0.00000000    0.26543939
+  57    0.23536735    0.05163060   -0.14119434   -0.00000000
+  58   -0.23536773    0.05162966   -0.14119364   -0.00000000
+  59   -0.20487843   -0.12788742    0.12135263    0.00000000
+  60    0.20487920   -0.12788644    0.12135203    0.00000000
+
+           33 - au       34 - bg       35 - bg       36 - au
+   1    0.00000000   -0.00000000   -0.00000000    0.00000000
+   2    0.00000000    0.00000000    0.00000000   -0.00000000
+   3   -0.00000000   -0.00000000    0.00000000   -0.00000000
+   4   -0.00000000    0.00000000    0.00000000   -0.00000000
+   5   -0.02863517    0.00547575   -0.37781619   -0.45460286
+   6   -0.00000000   -0.00000000    0.00000000    0.00000000
+   7   -0.00000000    0.00000000   -0.00000000   -0.00000000
+   8    0.00000000    0.00000000    0.00000000    0.00000000
+   9    0.00000000   -0.00000000    0.00000000    0.00000000
+  10   -0.02863416   -0.00547573    0.37781620   -0.45460285
+  11   -0.00000000    0.00000000    0.00000000    0.00000000
+  12    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  13   -0.00000000    0.00000000    0.00000000   -0.00000000
+  14    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  15   -0.16900815    0.46086064   -0.19398691    0.25708875
+  16   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  17    0.00000000    0.00000000    0.00000000    0.00000000
+  18   -0.00000000   -0.00000000    0.00000000   -0.00000000
+  19    0.00000000   -0.00000000   -0.00000000    0.00000000
+  20   -0.16900772   -0.46086049    0.19398732    0.25708840
+  21    0.00000000   -0.00000000    0.00000000   -0.00000000
+  22   -0.00000000    0.00000000   -0.00000000    0.00000000
+  23   -0.00000000    0.00000000   -0.00000000   -0.00000000
+  24   -0.00000000    0.00000000   -0.00000000   -0.00000000
+  25   -0.16785141    0.46037676    0.20117047    0.29889951
+  26   -0.00000000    0.00000000    0.00000000    0.00000000
+  27   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  28   -0.00000000    0.00000000   -0.00000000   -0.00000000
+  29   -0.00000000   -0.00000000    0.00000000    0.00000000
+  30   -0.16785195   -0.46037687   -0.20117008    0.29889983
+  31   -0.00000000   -0.00000000    0.00000000    0.00000000
+  32   -0.00000000   -0.00000000    0.00000000    0.00000000
+  33   -0.00000000    0.00000000    0.00000000   -0.00000000
+  34   -0.00000000   -0.00000000    0.00000000    0.00000000
+  35   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  36    0.00000000    0.00000000    0.00000000    0.00000000
+  37   -0.00000000   -0.00000000   -0.00000000    0.00000000
+  38    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  39    0.38990397   -0.00489194   -0.22826347   -0.24804882
+  40    0.00000000    0.00000000   -0.00000000   -0.00000000
+  41   -0.00000000   -0.00000000    0.00000000    0.00000000
+  42   -0.00000000    0.00000000    0.00000000   -0.00000000
+  43    0.00000000   -0.00000000   -0.00000000    0.00000000
+  44    0.38990401    0.00489191    0.22826284   -0.24804927
+  45   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  46    0.00000000    0.00000000   -0.00000000   -0.00000000
+  47    0.00000000   -0.00000000    0.00000000    0.00000000
+  48   -0.00000000    0.00000000   -0.00000000   -0.00000000
+  49    0.00000000    0.00000000    0.00000000   -0.00000000
+  50   -0.00000000   -0.00000000    0.00000000    0.00000000
+  51    0.44752967    0.00485402   -0.42942430    0.41409190
+  52   -0.00000000    0.00000000   -0.00000000    0.00000000
+  53    0.00000000   -0.00000000    0.00000000    0.00000000
+  54    0.00000000    0.00000000   -0.00000000   -0.00000000
+  55   -0.00000000    0.00000000   -0.00000000    0.00000000
+  56    0.44753007   -0.00485408    0.42942364    0.41409226
+  57   -0.00000000   -0.00000000    0.00000000   -0.00000000
+  58   -0.00000000    0.00000000   -0.00000000    0.00000000
+  59    0.00000000    0.00000000    0.00000000   -0.00000000
+  60    0.00000000    0.00000000   -0.00000000   -0.00000000
+
+           37 - au       38 - bg       39 - au       40 - bg
+   1   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+   2    0.00000000    0.00000000    0.00000000    0.00000001
+   3   -0.00000000    0.00000000   -0.00000000   -0.00000000
+   4    0.00000000    0.00000000    0.00000000    0.00000000
+   5   -0.02925624   -0.01675165   -0.46806639    0.52687403
+   6    0.00000000   -0.00000000   -0.00000000   -0.00000000
+   7   -0.00000000    0.00000000   -0.00000000    0.00000000
+   8   -0.00000000    0.00000000   -0.00000000    0.00000000
+   9    0.00000000   -0.00000000    0.00000000    0.00000000
+  10   -0.02925625    0.01675253   -0.46806592   -0.52687452
+  11    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  12   -0.00000000    0.00000000    0.00000000    0.00000000
+  13   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  14    0.00000000    0.00000000    0.00000000    0.00000000
+  15    0.58357825    0.24536360    0.15965614   -0.47295351
+  16    0.00000000    0.00000000    0.00000000   -0.00000000
+  17   -0.00000000   -0.00000000   -0.00000000    0.00000000
+  18   -0.00000000   -0.00000000    0.00000000    0.00000000
+  19    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  20    0.58357836   -0.24536401    0.15965545    0.47295370
+  21   -0.00000000   -0.00000000    0.00000000   -0.00000000
+  22    0.00000000    0.00000000   -0.00000000    0.00000000
+  23    0.00000000    0.00000000   -0.00000000    0.00000000
+  24    0.00000000    0.00000000   -0.00000000    0.00000000
+  25   -0.55248503   -0.23540053    0.19208830    0.47378086
+  26   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  27    0.00000000    0.00000000    0.00000000    0.00000000
+  28   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  29    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  30   -0.55248492    0.23540005    0.19208898   -0.47378063
+  31   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  32    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  33   -0.00000000   -0.00000000    0.00000000   -0.00000000
+  34    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  35   -0.00000000    0.00000000   -0.00000000    0.00000000
+  36    0.00000000   -0.00000000    0.00000001   -0.00000001
+  37   -0.00000000    0.00000000   -0.00000000    0.00000000
+  38   -0.00000000   -0.00000000   -0.00000000    0.00000001
+  39    0.00545362    0.54055378    0.55382960    0.29205285
+  40   -0.00000000    0.00000000    0.00000000    0.00000000
+  41    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  42   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  43    0.00000000   -0.00000000    0.00000000    0.00000001
+  44    0.00545362   -0.54055411    0.55382929   -0.29205240
+  45    0.00000000    0.00000000   -0.00000001    0.00000001
+  46   -0.00000000    0.00000000   -0.00000000   -0.00000001
+  47   -0.00000000   -0.00000000    0.00000000    0.00000000
+  48    0.00000000    0.00000000   -0.00000000   -0.00000000
+  49   -0.00000000    0.00000000    0.00000000   -0.00000000
+  50    0.00000000   -0.00000000    0.00000000    0.00000000
+  51    0.00764452   -0.50054148   -0.38636488   -0.15570902
+  52   -0.00000000    0.00000000   -0.00000000   -0.00000000
+  53    0.00000000   -0.00000000    0.00000000    0.00000001
+  54   -0.00000000    0.00000000   -0.00000000   -0.00000000
+  55    0.00000000    0.00000000    0.00000000    0.00000000
+  56    0.00764452    0.50054153   -0.38636452    0.15570874
+  57   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  58    0.00000000    0.00000000    0.00000000    0.00000000
+  59    0.00000000   -0.00000000    0.00000000    0.00000000
+  60   -0.00000000    0.00000000   -0.00000000   -0.00000001
+
+           41 - ag       42 - bu       43 - bu       44 - ag
+   1    0.08212585   -0.04998130   -0.05889906    0.03827348
+   2   -0.48809075    0.29398382    0.34330991   -0.23460017
+   3    0.29299071   -0.21982068   -0.44839297   -0.10850637
+   4   -0.09520378    0.30142108   -0.17968005   -0.10964126
+   5    0.00000000   -0.00000000    0.00000000   -0.00000000
+   6    0.08212544    0.04998182    0.05889911    0.03827330
+   7   -0.48808836   -0.29398688   -0.34331024   -0.23459907
+   8   -0.29298866   -0.21982251   -0.44839303    0.10850623
+   9    0.09520213    0.30142146   -0.17967951    0.10964209
+  10   -0.00000001    0.00000001    0.00000000    0.00000000
+  11    0.01934703    0.01714457    0.02561216   -0.07583777
+  12   -0.11907924   -0.09840000   -0.15326203    0.46747394
+  13    0.01582593   -0.04068231   -0.26059726   -0.15440074
+  14   -0.29533616    0.34025185   -0.18700865   -0.02253716
+  15   -0.00000000    0.00000000   -0.00000000    0.00000000
+  16    0.01934717   -0.01714438   -0.02561223   -0.07583757
+  17   -0.11908001    0.09839886    0.15326243    0.46747274
+  18   -0.01582537   -0.04068249   -0.26059744    0.15440053
+  19    0.29533424    0.34025368   -0.18700796    0.02253810
+  20    0.00000000   -0.00000001   -0.00000000   -0.00000000
+  21    0.03833603   -0.02097003   -0.01553328   -0.02864543
+  22   -0.23200438    0.12333265    0.08945163    0.18054362
+  23   -0.08579502   -0.07037016   -0.29105270    0.24889276
+  24   -0.20678911    0.25662591   -0.30208432    0.14742344
+  25    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  26    0.03833589    0.02097027    0.01553343   -0.02864561
+  27   -0.23200361   -0.12333409   -0.08945259    0.18054472
+  28    0.08579588   -0.07036940   -0.29105270   -0.24889302
+  29    0.20678802    0.25662753   -0.30208436   -0.14742261
+  30   -0.00000000    0.00000001   -0.00000000    0.00000000
+  31    0.37808867   -0.29551509    0.16704964   -0.32190045
+  32    0.37808701    0.29551773   -0.16704922   -0.32189878
+  33    0.39058122   -0.22313864    0.40005676   -0.33256097
+  34    0.39058053    0.22314141   -0.40005621   -0.33256102
+  35   -0.06049726   -0.02026407   -0.09990095    0.05371667
+  36    0.34759726    0.11952508    0.58719351   -0.32286483
+  37   -0.37030206   -0.28229632   -0.32539827   -0.07343877
+  38    0.24868757    0.32994087   -0.01352588    0.29482839
+  39    0.00000001   -0.00000000   -0.00000000   -0.00000000
+  40   -0.06049753    0.02026365    0.09990099    0.05371663
+  41    0.34759883   -0.11952263   -0.58719386   -0.32286457
+  42    0.37030434   -0.28229402   -0.32539790    0.07343901
+  43   -0.24868970    0.32993962   -0.01352674   -0.29482810
+  44   -0.00000000    0.00000000   -0.00000000    0.00000000
+  45    0.12259919    0.35376571   -0.26784331    0.52075007
+  46    0.12260111   -0.35376545    0.26784445    0.52074973
+  47    0.03836049    0.00977533    0.03526626   -0.02222138
+  48   -0.22212919   -0.05940502   -0.20157309    0.12897235
+  49   -0.11786653   -0.13677890   -0.05534646   -0.20759191
+  50    0.15608888    0.31499015    0.05557054    0.30761462
+  51   -0.00000000    0.00000000    0.00000000    0.00000000
+  52    0.03836062   -0.00977508   -0.03526620   -0.02222144
+  53   -0.22212997    0.05940356    0.20157269    0.12897281
+  54    0.11786748   -0.13677828   -0.05534606    0.20759204
+  55   -0.15609087    0.31498943    0.05557015   -0.30761480
+  56    0.00000000   -0.00000000    0.00000000   -0.00000000
+  57   -0.13244224   -0.32296231    0.00235031   -0.40304294
+  58   -0.13244417    0.32296180   -0.00235069   -0.40304336
+  59    0.34742564    0.30474271    0.21760565    0.22625277
+  60    0.34742794   -0.30474071   -0.21760484    0.22625270
+
+           45 - ag       46 - bu       47 - ag       48 - bu
+   1   -0.07096892    0.08393648    0.11739899   -0.01704466
+   2    0.43369323   -0.50515071   -0.72424994    0.11281407
+   3   -0.11723865   -0.10710047   -0.17337730    0.19590869
+   4   -0.32680001    0.14969971   -0.04413519   -0.09268704
+   5   -0.00000000   -0.00000000    0.00000000   -0.00000000
+   6   -0.07096826   -0.08393699    0.11739867    0.01704647
+   7    0.43368927    0.50515378   -0.72424782   -0.11282524
+   8    0.11723965   -0.10709943    0.17337383    0.19591145
+   9    0.32679884    0.14970244    0.04413573   -0.09268564
+  10   -0.00000000    0.00000000    0.00000000    0.00000000
+  11   -0.06628185   -0.08108948   -0.10218983    0.04412131
+  12    0.40594430    0.48431653    0.63881241   -0.27563149
+  13    0.23485858   -0.07972807   -0.23233334    0.30090670
+  14   -0.00927817    0.11157068   -0.04268978   -0.25952552
+  15    0.00000000    0.00000000   -0.00000000    0.00000000
+  16   -0.06628244    0.08108888   -0.10218911   -0.04412310
+  17    0.40594774   -0.48431288    0.63880784    0.27564267
+  18   -0.23485801   -0.07973014    0.23232797    0.30091013
+  19    0.00927772    0.11157087    0.04269299   -0.25952471
+  20    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  21    0.12522459    0.10582720   -0.03701660    0.00979009
+  22   -0.77102164   -0.64335901    0.23441399   -0.07062225
+  23   -0.00193273   -0.21907291    0.24387162    0.07631803
+  24    0.12382352    0.04623857   -0.28165685   -0.23858260
+  25   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  26    0.12522549   -0.10582609   -0.03701642   -0.00979051
+  27   -0.77102719    0.64335215    0.23441272    0.07062495
+  28    0.00193499   -0.21907283   -0.24387297    0.07631377
+  29   -0.12382346    0.04623825    0.28166012   -0.23857864
+  30   -0.00000000    0.00000000   -0.00000000    0.00000000
+  31   -0.14729569   -0.41274767   -0.34002216    0.51003967
+  32   -0.14729836    0.41274657   -0.34001468   -0.51004546
+  33    0.27019257    0.40970224   -0.09239529    0.13144720
+  34    0.27019664   -0.40969928   -0.09239388   -0.13144872
+  35    0.03570891    0.01804374   -0.07988542    0.06610621
+  36   -0.21751005   -0.11501356    0.48323393   -0.41958379
+  37    0.22888050    0.12052318    0.00001325    0.04679515
+  38    0.18068088    0.13413442   -0.09979839    0.25843825
+  39    0.00000000   -0.00000000    0.00000000   -0.00000000
+  40    0.03570903   -0.01804365   -0.07988454   -0.06610743
+  41   -0.21751085    0.11501297    0.48322829    0.41959118
+  42   -0.22888144    0.12052114   -0.00001462    0.04679501
+  43   -0.18068237    0.13413348    0.09979419    0.25843931
+  44    0.00000000   -0.00000000   -0.00000000    0.00000000
+  45    0.25863360    0.13178855   -0.34669337    0.45834598
+  46    0.25863495   -0.13178769   -0.34668671   -0.45835076
+  47    0.08171386    0.07626090    0.07466156    0.04394560
+  48   -0.51884474   -0.48153225   -0.46069298   -0.28438910
+  49   -0.04309914   -0.07408019    0.05069365   -0.34047090
+  50   -0.16095768   -0.20672115   -0.11214939    0.02795249
+  51   -0.00000000    0.00000000   -0.00000000    0.00000000
+  52    0.08171464   -0.07626006    0.07466267   -0.04394436
+  53   -0.51884966    0.48152693   -0.46070007    0.28438143
+  54    0.04310003   -0.07408032   -0.05068836   -0.34047165
+  55    0.16095947   -0.20671903    0.11214966    0.02795400
+  56   -0.00000000    0.00000000    0.00000000   -0.00000000
+  57    0.38668763    0.39554885    0.35656057    0.02858595
+  58    0.38669134   -0.39554432    0.35656310   -0.02858041
+  59    0.25677194    0.25854913    0.16644948    0.46225613
+  60    0.25677484   -0.25854714    0.16645780   -0.46225314
+
+           49 - bu       50 - ag       51 - ag       52 - bu
+   1   -0.05831182    0.02569306   -0.04558361    0.00034515
+   2    0.35376843   -0.16333817    0.31752501   -0.01021325
+   3    0.11755637   -0.03944229    0.61215016    0.07358644
+   4    0.19143543   -0.32598088   -0.14296076    0.54921560
+   5    0.00000000    0.00000000    0.00000000   -0.00000000
+   6    0.05831215    0.02569299   -0.04558356   -0.00034517
+   7   -0.35377046   -0.16333774    0.31752470    0.01021339
+   8    0.11755687    0.03944211   -0.61215028    0.07358633
+   9    0.19143590    0.32598023    0.14296047    0.54921581
+  10   -0.00000000   -0.00000000    0.00000000    0.00000000
+  11    0.05864450   -0.09013589   -0.00198590    0.09529168
+  12   -0.36131197    0.57367260    0.00944433   -0.64058854
+  13    0.15309562    0.14157370    0.11401309    0.14345501
+  14    0.17112736   -0.14988216    0.43897625   -0.06095917
+  15    0.00000000   -0.00000000   -0.00000000    0.00000000
+  16   -0.05864491   -0.09013576   -0.00198587   -0.09529179
+  17    0.36131453    0.57367176    0.00944417    0.64058926
+  18    0.15309598   -0.14157424   -0.11401347    0.14345444
+  19    0.17112741    0.14988210   -0.43897596   -0.06095922
+  20    0.00000000   -0.00000000   -0.00000000    0.00000000
+  21   -0.05300540    0.08993225    0.03636545    0.04412649
+  22    0.32370272   -0.57444131   -0.23760382   -0.30545012
+  23    0.09113927    0.17460748    0.08746995   -0.46926979
+  24    0.14440441   -0.06945828    0.33502478    0.15934172
+  25    0.00000000    0.00000000   -0.00000000   -0.00000000
+  26    0.05300544    0.08993227    0.03636551   -0.04412634
+  27   -0.32370300   -0.57444147   -0.23760419    0.30544919
+  28    0.09113843   -0.17460728   -0.08747005   -0.46927024
+  29    0.14440543    0.06945818   -0.33502504    0.15934180
+  30   -0.00000000    0.00000000   -0.00000000   -0.00000000
+  31    0.06618405   -0.10719847   -0.30340506    0.35588340
+  32   -0.06618533   -0.10719800   -0.30340467   -0.35588360
+  33   -0.40068624    0.27952474   -0.13806193    0.27116119
+  34    0.40068655    0.27952473   -0.13806199   -0.27116090
+  35   -0.07657043   -0.02594331   -0.09257106   -0.02264274
+  36    0.46937893    0.18629901    0.60027413    0.16972132
+  37    0.13714707   -0.07222337   -0.01969222    0.06046369
+  38   -0.03809553   -0.06404183   -0.12419132    0.22397277
+  39    0.00000000    0.00000000   -0.00000000    0.00000000
+  40    0.07657021   -0.02594341   -0.09257105    0.02264272
+  41   -0.46937754    0.18629960    0.60027419   -0.16972117
+  42    0.13714717    0.07222317    0.01969185    0.06046373
+  43   -0.03809511    0.06404158    0.12419127    0.22397302
+  44   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  45   -0.31194696   -0.09497771   -0.34347958    0.13232511
+  46    0.31194594   -0.09497782   -0.34347958   -0.13232533
+  47    0.11649520   -0.08146572    0.02906004   -0.00422572
+  48   -0.73817390    0.52462606   -0.18352141    0.01525167
+  49    0.04640923    0.40903231   -0.05920143    0.45939669
+  50   -0.16755027    0.13396278    0.31727496    0.02694433
+  51   -0.00000000   -0.00000000    0.00000000    0.00000000
+  52   -0.11649507   -0.08146556    0.02906006    0.00422567
+  53    0.73817316    0.52462506   -0.18352158   -0.01525137
+  54    0.04640883   -0.40903262    0.05920131    0.45939664
+  55   -0.16755006   -0.13396262   -0.31727521    0.02694419
+  56   -0.00000000    0.00000000    0.00000000   -0.00000000
+  57    0.57670977   -0.34450726   -0.17330175    0.01305179
+  58   -0.57670913   -0.34450656   -0.17330185   -0.01305207
+  59    0.28035457   -0.56986210    0.23028974   -0.37757908
+  60   -0.28035457   -0.56986189    0.23028977    0.37757893
+
+           53 - ag       54 - bu       55 - bu       56 - ag
+   1   -0.00169256    0.06301468   -0.07726303    0.01471452
+   2    0.00630637   -0.43952767    0.52923248   -0.09066693
+   3   -0.01632183    0.03820929   -0.02092450    0.27720526
+   4    0.15502762   -0.18457972   -0.19298326   -0.12182304
+   5   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+   6   -0.00169256   -0.06301473    0.07726300    0.01471480
+   7    0.00630634    0.43952797   -0.52923231   -0.09066881
+   8    0.01632177    0.03820945   -0.02092293   -0.27720516
+   9   -0.15502790   -0.18457976   -0.19298348    0.12182302
+  10    0.00000000   -0.00000000    0.00000000   -0.00000000
+  11   -0.01180550    0.04815855   -0.00029287    0.02578271
+  12    0.06954293   -0.32653862    0.01195492   -0.18288711
+  13   -0.15482064   -0.70899232    0.00961668   -0.42441440
+  14    0.54538231   -0.22782231    0.24846829    0.23503754
+  15    0.00000000    0.00000000    0.00000000    0.00000000
+  16   -0.01180546   -0.04815851    0.00029281    0.02578263
+  17    0.06954268    0.32653836   -0.01195449   -0.18288654
+  18    0.15482076   -0.70899222    0.00961586    0.42441457
+  19   -0.54538247   -0.22782240    0.24846948   -0.23503653
+  20    0.00000000   -0.00000000    0.00000000    0.00000000
+  21    0.01504835   -0.08534854   -0.03836423   -0.03426339
+  22   -0.09006637    0.58516369    0.25820026    0.23635494
+  23   -0.35800017   -0.42957361    0.09434758   -0.35136140
+  24   -0.50508953    0.38382458   -0.31898858    0.14455224
+  25   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  26    0.01504832    0.08534853    0.03836430   -0.03426329
+  27   -0.09006620   -0.58516365   -0.25820078    0.23635429
+  28    0.35800032   -0.42957329    0.09434700    0.35136127
+  29    0.50508921    0.38382458   -0.31898799   -0.14455318
+  30   -0.00000000    0.00000000    0.00000000    0.00000000
+  31   -0.49843173    0.12462231   -0.14284155   -0.21596615
+  32   -0.49843182   -0.12462231    0.14284250   -0.21596581
+  33    0.55002093   -0.27281979    0.00032386   -0.02343363
+  34    0.55002068    0.27281992   -0.00032351   -0.02343384
+  35    0.04617246    0.05615132    0.03549370   -0.03475833
+  36   -0.31718626   -0.38313236   -0.25925705    0.24848467
+  37   -0.16506592    0.00255766   -0.46812752   -0.10585238
+  38   -0.13619686    0.04127009    0.32181154    0.56329616
+  39    0.00000000    0.00000000   -0.00000000   -0.00000000
+  40    0.04617244   -0.05615126   -0.03549361   -0.03475845
+  41   -0.31718615    0.38313202    0.25925645    0.24848560
+  42    0.16506591    0.00255751   -0.46812856    0.10585063
+  43    0.13619704    0.04127004    0.32181319   -0.56329548
+  44   -0.00000000    0.00000000    0.00000000   -0.00000000
+  45    0.07474992    0.20738946    0.40148028    0.33901684
+  46    0.07474973   -0.20738929   -0.40148143    0.33901572
+  47   -0.04256851   -0.00054993   -0.02121495    0.02962523
+  48    0.29424795    0.00035090    0.14950860   -0.22160339
+  49   -0.26628975   -0.12568319    0.23506205    0.55140287
+  50   -0.06110594   -0.19430277   -0.56061982   -0.13891901
+  51   -0.00000000   -0.00000000    0.00000000    0.00000000
+  52   -0.04256849    0.00054993    0.02121490    0.02962532
+  53    0.29424787   -0.00035088   -0.14950823   -0.22160411
+  54    0.26628979   -0.12568307    0.23506359   -0.55140232
+  55    0.06110604   -0.19430278   -0.56062079    0.13891703
+  56    0.00000000   -0.00000000   -0.00000000    0.00000000
+  57   -0.16512755    0.17493177    0.39096646    0.26886499
+  58   -0.16512739   -0.17493181   -0.39096756    0.26886373
+  59    0.07034698    0.04194642   -0.36798225   -0.35303001
+  60    0.07034701   -0.04194634    0.36798346   -0.35302885
+
+           57 - ag       58 - bu       59 - ag       60 - bu
+   1    0.01892124   -0.01984729   -0.00551259   -0.04010906
+   2   -0.12166250    0.14081105    0.03669650    0.30348144
+   3    0.38428365    0.13737894    0.05216662    0.64221228
+   4    0.11048267    0.44321679    0.69105832   -0.16326726
+   5   -0.00000000    0.00000000   -0.00000000    0.00000000
+   6    0.01892131    0.01984731   -0.00551269    0.04010906
+   7   -0.12166301   -0.14081117    0.03669725   -0.30348139
+   8   -0.38428356    0.13737865   -0.05216811    0.64221255
+   9   -0.11048372    0.44321554   -0.69105878   -0.16326861
+  10    0.00000000   -0.00000000   -0.00000000    0.00000000
+  11   -0.01872642    0.04484823    0.00480678    0.04735524
+  12    0.13396693   -0.32497115   -0.03416075   -0.34585184
+  13    0.35157055    0.12734937    0.54463529   -0.24104529
+  14    0.11094183    0.19492399    0.23679716    0.56951049
+  15    0.00000000   -0.00000000    0.00000000   -0.00000000
+  16   -0.01872638   -0.04484826    0.00480694   -0.04735523
+  17    0.13396662    0.32497141   -0.03416196    0.34585175
+  18   -0.35157104    0.12734791   -0.54463507   -0.24104621
+  19   -0.11094155    0.19492363   -0.23679857    0.56951020
+  20    0.00000000    0.00000000    0.00000000   -0.00000000
+  21    0.01246952    0.02107364   -0.00431778   -0.05216978
+  22   -0.09200283   -0.15671519    0.02976449    0.38311085
+  23    0.42436896   -0.21364214    0.41573158   -0.39987564
+  24    0.03947468    0.03850398   -0.43942307   -0.49375126
+  25   -0.00000000    0.00000000   -0.00000000    0.00000000
+  26    0.01246964   -0.02107362   -0.00431783    0.05216976
+  27   -0.09200372    0.15671500    0.02976490   -0.38311071
+  28   -0.42436879   -0.21364343   -0.41573042   -0.39987626
+  29   -0.03947532    0.03850482    0.43942392   -0.49375027
+  30    0.00000000   -0.00000000    0.00000000   -0.00000000
+  31   -0.05397952    0.01661871   -0.01208438   -0.29064535
+  32   -0.05397915   -0.01661870   -0.01208491    0.29064542
+  33   -0.21480853    0.11392338    0.04609031    0.29849512
+  34   -0.21480845   -0.11392345    0.04609109   -0.29849489
+  35    0.04092511    0.05874444   -0.02531662    0.01107998
+  36   -0.32042768   -0.44795725    0.20385970   -0.06537700
+  37   -0.67052621   -0.45888248    0.31669979    0.37368275
+  38   -0.05736341   -0.62032353    0.43212603   -0.02525487
+  39   -0.00000000    0.00000000    0.00000000   -0.00000000
+  40    0.04092513   -0.05874439   -0.02531653   -0.01108004
+  41   -0.32042784    0.44795682    0.20385903    0.06537744
+  42    0.67052641   -0.45888209   -0.31669996    0.37368176
+  43    0.05736453   -0.62032362   -0.43212513   -0.02525571
+  44    0.00000000   -0.00000000    0.00000000    0.00000000
+  45    0.18605443   -0.19579830    0.17139939   -0.05739451
+  46    0.18605374    0.19579857    0.17139898    0.05739478
+  47   -0.04422302   -0.06792255    0.03939189    0.00989672
+  48    0.33503170    0.51828522   -0.31146869   -0.08498971
+  49   -0.15341389   -0.55444958    0.32298509    0.00266143
+  50   -0.60518250   -0.38147020    0.25048810    0.23844560
+  51    0.00000000    0.00000000    0.00000000    0.00000000
+  52   -0.04422307    0.06792252    0.03939182   -0.00989662
+  53    0.33503217   -0.51828497   -0.31146820    0.08498894
+  54    0.15341477   -0.55444940   -0.32298438    0.00266079
+  55    0.60518247   -0.38146980   -0.25048811    0.23844485
+  56   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  57    0.30932982    0.00830734   -0.03714287   -0.15473645
+  58    0.30932950   -0.00830719   -0.03714317    0.15473626
+  59   -0.14874563    0.11604665   -0.05708308    0.07236606
+  60   -0.14874516   -0.11604669   -0.05708278   -0.07236606
+
+beta_mo_coefficients: 60x60, 4
+            1 - bu        2 - ag        3 - bu        4 - ag
+   1    0.70135514   -0.69928049    0.01085710   -0.00638436
+   2    0.03101493   -0.03073241   -0.00759987    0.00388162
+   3    0.00100675   -0.00073397   -0.00243091    0.00077968
+   4   -0.00005215    0.00000009    0.00318021   -0.00486945
+   5   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+   6   -0.69925801   -0.70137754   -0.01083816   -0.00641600
+   7   -0.03092276   -0.03082514    0.00758834    0.00390378
+   8    0.00100454    0.00073698   -0.00242851   -0.00078681
+   9   -0.00005215   -0.00000025    0.00316620    0.00487845
+  10    0.00000000    0.00000000    0.00000000   -0.00000000
+  11   -0.00775033    0.00810887    0.16585018    0.19280332
+  12   -0.00710939    0.00648062    0.01388579    0.01469645
+  13    0.00269282   -0.00291479    0.00432559    0.00429155
+  14    0.00347928   -0.00329233   -0.00110711   -0.00104032
+  15   -0.00000000   -0.00000000    0.00000000    0.00000000
+  16    0.00772602    0.00813205   -0.16638072    0.19229422
+  17    0.00708995    0.00650188   -0.01392714    0.01465503
+  18    0.00268408    0.00292284    0.00433801   -0.00427905
+  19    0.00346941    0.00330273   -0.00111009    0.00103707
+  20   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  21    0.00807420    0.00843063   -0.67920266   -0.67413096
+  22    0.00706039    0.00645566   -0.03167612   -0.03143502
+  23    0.00136266    0.00165478    0.00184201    0.00181008
+  24   -0.00414273   -0.00404655    0.00070649    0.00039661
+  25    0.00000000   -0.00000000    0.00000000    0.00000000
+  26   -0.00809940    0.00840640    0.68115648   -0.67217139
+  27   -0.00707969    0.00643449    0.03176696   -0.03134334
+  28    0.00136761   -0.00165070    0.00184708   -0.00180457
+  29   -0.00415483    0.00403413    0.00070766   -0.00039460
+  30   -0.00000000   -0.00000000   -0.00000000    0.00000000
+  31    0.00022969   -0.00011696   -0.00165592   -0.00178229
+  32   -0.00022934   -0.00011764    0.00166083   -0.00177724
+  33   -0.00022519   -0.00011595    0.00612103    0.00613727
+  34    0.00022554   -0.00011527   -0.00613881    0.00611961
+  35    0.00963167    0.00979413    0.00413710    0.01020432
+  36    0.00584391    0.00592457   -0.00003471    0.00039629
+  37   -0.00392172   -0.00397595    0.00006016   -0.00003849
+  38    0.00089141    0.00090273   -0.00005633   -0.00010238
+  39   -0.00000000    0.00000000   -0.00000000   -0.00000000
+  40   -0.00966095    0.00976525   -0.00416709    0.01019334
+  41   -0.00586163    0.00590704    0.00003354    0.00039643
+  42   -0.00393361    0.00396419    0.00006005    0.00003866
+  43    0.00089411   -0.00090006   -0.00005662    0.00010222
+  44    0.00000000    0.00000000    0.00000000    0.00000000
+  45   -0.00015925   -0.00016802    0.00000524   -0.00004572
+  46    0.00015975   -0.00016754   -0.00000511   -0.00004575
+  47   -0.00009494   -0.00009312    0.00119011    0.00078161
+  48   -0.00028501   -0.00028548    0.00009676    0.00000863
+  49    0.00019131    0.00019691   -0.00005349   -0.00000208
+  50   -0.00007839   -0.00007910    0.00006435    0.00008135
+  51    0.00000000   -0.00000000   -0.00000000    0.00000000
+  52    0.00009523   -0.00009284   -0.00119239    0.00077816
+  53    0.00028586   -0.00028463   -0.00009678    0.00000835
+  54    0.00019190   -0.00019634   -0.00005349    0.00000193
+  55   -0.00007863    0.00007887    0.00006459   -0.00008116
+  56    0.00000000   -0.00000000   -0.00000000    0.00000000
+  57    0.00014020    0.00013300   -0.00017685   -0.00017752
+  58   -0.00014060    0.00013258    0.00017736   -0.00017701
+  59    0.00002480    0.00002389    0.00001198    0.00001075
+  60   -0.00002487    0.00002381   -0.00001200    0.00001072
+
+            5 - ag        6 - bu        7 - bu        8 - ag
+   1    0.01407740    0.00479829   -0.00650100    0.01189826
+   2   -0.00650771   -0.00232913    0.00471103   -0.00739813
+   3    0.00557966    0.00176440    0.00244452   -0.00300529
+   4   -0.00070169   -0.00029841    0.00409566   -0.00208379
+   5   -0.00000000    0.00000000    0.00000000    0.00000000
+   6    0.00442820   -0.01419808    0.00649040    0.01190439
+   7   -0.00195746    0.00662894   -0.00470445   -0.00740254
+   8   -0.00186608    0.00554649    0.00244191    0.00300747
+   9    0.00017291   -0.00074265    0.00409407    0.00208721
+  10   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  11   -0.03528443    0.00696189   -0.68065861    0.67229869
+  12   -0.00147394    0.00044180   -0.02852204    0.02777447
+  13   -0.00007484    0.00005498    0.00054683   -0.00082191
+  14    0.00014808   -0.00004050    0.00088225   -0.00049429
+  15    0.00000000    0.00000000   -0.00000000    0.00000000
+  16   -0.02642819    0.02439104    0.68008548    0.67289323
+  17   -0.00122593    0.00092984    0.02849864    0.02779966
+  18    0.00008856   -0.00002800    0.00054594    0.00082222
+  19   -0.00012004    0.00009570    0.00088187    0.00049509
+  20    0.00000000   -0.00000000    0.00000000    0.00000000
+  21   -0.00244932   -0.00603964   -0.16713941    0.19363448
+  22    0.00022383   -0.00050948   -0.00082792    0.00232424
+  23   -0.00013424   -0.00004576   -0.00406217    0.00404707
+  24    0.00010175   -0.00006143    0.00080909   -0.00076469
+  25    0.00000000    0.00000000    0.00000000    0.00000000
+  26    0.00343584    0.00554092    0.16694347    0.19375245
+  27    0.00054354    0.00011974    0.00082458    0.00232372
+  28    0.00004220   -0.00013541   -0.00405875   -0.00405065
+  29   -0.00010961    0.00004595    0.00080841    0.00076536
+  30   -0.00000000    0.00000000   -0.00000000   -0.00000000
+  31    0.00028923   -0.00006285    0.00601179   -0.00607080
+  32    0.00022130   -0.00019653   -0.00600662   -0.00607606
+  33   -0.00006105    0.00025112    0.00131197   -0.00173086
+  34   -0.00023883   -0.00009881   -0.00131021   -0.00173176
+  35    0.30645464   -0.94088472    0.01093895    0.03295670
+  36    0.01355387   -0.04165342    0.00062558    0.00157099
+  37    0.00046338   -0.00140188   -0.00000099    0.00010662
+  38    0.00042640   -0.00130869    0.00002876    0.00002741
+  39    0.00000000    0.00000000    0.00000000    0.00000000
+  40    0.94055463    0.30746671   -0.01097028    0.03294165
+  41    0.04163113    0.01362222   -0.00062706    0.00157020
+  42   -0.00140538   -0.00045264   -0.00000090   -0.00010662
+  43   -0.00130832   -0.00042754    0.00002879   -0.00002738
+  44    0.00000000   -0.00000000   -0.00000000    0.00000000
+  45   -0.00277759    0.00853466   -0.00014446   -0.00038315
+  46   -0.00853035   -0.00279079    0.00014482   -0.00038297
+  47   -0.00798235    0.02465188   -0.00043918   -0.00236997
+  48   -0.00354660    0.01089994   -0.00017438   -0.00052065
+  49    0.00153491   -0.00472122    0.00008085    0.00025532
+  50    0.00133464   -0.00409533    0.00006669    0.00013338
+  51   -0.00000000   -0.00000000   -0.00000000    0.00000000
+  52   -0.02461544   -0.00809379    0.00044130   -0.00236941
+  53   -0.01089398   -0.00356485    0.00017486   -0.00052043
+  54   -0.00471789   -0.00154512    0.00008109   -0.00025522
+  55   -0.00409434   -0.00133768    0.00006682   -0.00013330
+  56   -0.00000000   -0.00000000    0.00000000    0.00000000
+  57    0.00012631   -0.00038794   -0.00001652    0.00004732
+  58    0.00038778    0.00012681    0.00001648    0.00004732
+  59    0.00013326   -0.00040840    0.00000930    0.00000812
+  60    0.00040840    0.00013327   -0.00000930    0.00000811
+
+            9 - ag       10 - bu       11 - ag       12 - bu
+   1   -0.00029032   -0.00008272    0.10975058    0.11074437
+   2   -0.00009805   -0.00003654   -0.27992704   -0.29436157
+   3   -0.00000821   -0.00000360   -0.04701893    0.02920895
+   4    0.00004187    0.00001193    0.00779689   -0.00202810
+   5    0.00000000    0.00000000    0.00000000   -0.00000000
+   6   -0.00010788    0.00028195    0.10975042   -0.11074447
+   7   -0.00002955    0.00010038   -0.27992661    0.29436181
+   8    0.00000204   -0.00000873    0.04701893    0.02920870
+   9   -0.00001556    0.00004066   -0.00779688   -0.00202807
+  10    0.00000000    0.00000000   -0.00000000   -0.00000000
+  11   -0.00125963    0.00011146    0.09705105    0.04081716
+  12    0.00002874   -0.00002944   -0.24440846   -0.10680534
+  13   -0.00005704   -0.00006437   -0.01388524    0.06309713
+  14   -0.00001792    0.00000381    0.06148753    0.03247298
+  15   -0.00000000    0.00000000   -0.00000000   -0.00000000
+  16   -0.00084454    0.00094124    0.09705098   -0.04081736
+  17    0.00004079   -0.00000534   -0.24440829    0.10680585
+  18   -0.00001732   -0.00008425    0.01388534    0.06309703
+  19    0.00001379   -0.00001205   -0.06148747    0.03247308
+  20   -0.00000000   -0.00000000    0.00000000    0.00000000
+  21   -0.00073447    0.00175946    0.09738907   -0.04638933
+  22    0.00001584    0.00000535   -0.24565968    0.12202299
+  23    0.00002739   -0.00013259    0.03295418    0.04854284
+  24   -0.00000024    0.00000838    0.05345875   -0.05162103
+  25    0.00000000    0.00000000    0.00000000    0.00000000
+  26   -0.00184849   -0.00046723    0.09738915    0.04638914
+  27    0.00000522   -0.00001589   -0.24565989   -0.12202250
+  28   -0.00012253   -0.00005759   -0.03295412    0.04854300
+  29    0.00000685    0.00000484   -0.05345884   -0.05162095
+  30    0.00000000    0.00000000    0.00000000   -0.00000000
+  31    0.00002591    0.00000222   -0.03875798   -0.02439370
+  32    0.00001376   -0.00002206   -0.03875794    0.02439379
+  33   -0.00003991    0.00012290   -0.03994698    0.02936148
+  34   -0.00012229   -0.00004175   -0.03994702   -0.02936140
+  35   -0.00859560    0.02581266    0.04697806   -0.11128846
+  36    0.00286929   -0.00861452   -0.12145648    0.29208141
+  37    0.00150109   -0.00450826    0.02996573   -0.01604637
+  38    0.00135984   -0.00408346   -0.01473712    0.03934361
+  39    0.00000000   -0.00000000    0.00000000   -0.00000000
+  40   -0.02581159   -0.00859854    0.04697818    0.11128862
+  41    0.00861459    0.00286909   -0.12145678   -0.29208184
+  42   -0.00450799   -0.00150189   -0.02996578   -0.01604627
+  43   -0.00408334   -0.00136022    0.01473715    0.03934369
+  44   -0.00000000   -0.00000000    0.00000000   -0.00000000
+  45    0.00002210   -0.00006550   -0.02088036    0.05714718
+  46    0.00006567    0.00002159   -0.02088040   -0.05714727
+  47   -0.31298750    0.93972635    0.02161203   -0.07279618
+  48   -0.01355902    0.04071044   -0.05435616    0.18710833
+  49    0.00046010   -0.00138203    0.02029577   -0.05412372
+  50    0.00040983   -0.00123059    0.01174489   -0.03713766
+  51    0.00000000   -0.00000000    0.00000000   -0.00000000
+  52   -0.93972584   -0.31298902    0.02161209    0.07279633
+  53   -0.04071036   -0.01355926   -0.05435632   -0.18710872
+  54   -0.00138191   -0.00046046   -0.02029583   -0.05412382
+  55   -0.00123057   -0.00040989   -0.01174492   -0.03713774
+  56    0.00000000    0.00000000   -0.00000000    0.00000000
+  57    0.00278747   -0.00836896   -0.01123599    0.04021985
+  58    0.00836901    0.00278733   -0.01123603   -0.04021994
+  59    0.00278059   -0.00834844   -0.00793396    0.03378930
+  60    0.00834846    0.00278053   -0.00793398   -0.03378938
+
+           13 - ag       14 - bu       15 - bu       16 - ag
+   1   -0.00908105   -0.01203873   -0.09487475    0.07135241
+   2    0.02770082    0.03285663    0.26276321   -0.21025441
+   3   -0.10525487    0.02544675    0.07102888    0.06748944
+   4    0.01130805    0.13346632   -0.02013170   -0.14335930
+   5   -0.00000000    0.00000000   -0.00000000    0.00000000
+   6   -0.00908137    0.01203872    0.09487472    0.07135246
+   7    0.02770167   -0.03285658   -0.26276309   -0.21025454
+   8    0.10525479    0.02544678    0.07102908   -0.06748925
+   9   -0.01130808    0.13346619   -0.02013172    0.14335923
+  10    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  11    0.04500746   -0.13285905   -0.04084359    0.00993101
+  12   -0.11812932    0.35967066    0.11295043   -0.03021714
+  13   -0.03888308    0.05718254   -0.08815631    0.17299356
+  14    0.01979613   -0.00918428   -0.04071368    0.02867895
+  15    0.00000000    0.00000000    0.00000000    0.00000000
+  16    0.04500728    0.13285903    0.04084371    0.00993114
+  17   -0.11812884   -0.35967058   -0.11295074   -0.03021750
+  18    0.03888329    0.05718262   -0.08815616   -0.17299354
+  19   -0.01979602   -0.00918428   -0.04071372   -0.02867898
+  20   -0.00000000   -0.00000000    0.00000000    0.00000000
+  21    0.04012883   -0.12186916    0.07008992   -0.08786204
+  22   -0.10486896    0.33000228   -0.19385693    0.25282450
+  23    0.05070085   -0.06844842   -0.04417694   -0.01822950
+  24    0.00374931    0.02437477    0.05970777    0.05592316
+  25   -0.00000000    0.00000000    0.00000000   -0.00000000
+  26    0.04012895    0.12186923   -0.07008982   -0.08786206
+  27   -0.10486930   -0.33000249    0.19385668    0.25282460
+  28   -0.05070068   -0.06844840   -0.04417711    0.01822934
+  29   -0.00374947    0.02437476    0.05970781   -0.05592309
+  30   -0.00000000   -0.00000000   -0.00000000    0.00000000
+  31   -0.01985385    0.08659712    0.02802826   -0.02556963
+  32   -0.01985373   -0.08659708   -0.02802831   -0.02556972
+  33   -0.01386821    0.08154293   -0.04544332    0.10274024
+  34   -0.01386829   -0.08154299    0.04544327    0.10274030
+  35   -0.12403443    0.00030540   -0.06456950    0.04347860
+  36    0.32968824   -0.00151376    0.17327405   -0.13291756
+  37    0.05267068    0.01747002    0.12816493    0.13928099
+  38    0.05371470    0.02236412    0.04602941    0.08115119
+  39    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  40   -0.12403434   -0.00030546    0.06456934    0.04347869
+  41    0.32968801    0.00151392   -0.17327362   -0.13291784
+  42   -0.05267088    0.01747002    0.12816495   -0.13928103
+  43   -0.05371472    0.02236414    0.04602936   -0.08115126
+  44   -0.00000000    0.00000000    0.00000000    0.00000000
+  45    0.07024942   -0.00849038    0.04140483   -0.06377008
+  46    0.07024937    0.00849041   -0.04140473   -0.06377021
+  47   -0.11322498   -0.01256694   -0.11105639   -0.08192896
+  48    0.29671886    0.03259735    0.29958957    0.23522030
+  49   -0.06496337   -0.00739468   -0.03461311    0.02031257
+  50   -0.05350275    0.00096634   -0.04374265    0.02208793
+  51    0.00000000    0.00000000   -0.00000000   -0.00000000
+  52   -0.11322500    0.01256691    0.11105630   -0.08192899
+  53    0.29671892   -0.03259727   -0.29958933    0.23522041
+  54    0.06496334   -0.00739465   -0.03461303   -0.02031263
+  55    0.05350276    0.00096636   -0.04374260   -0.02208800
+  56   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  57    0.06605226    0.01183628    0.07124357    0.09045779
+  58    0.06605227   -0.01183625   -0.07124351    0.09045786
+  59    0.06258424    0.00660782    0.07724033    0.08180936
+  60    0.06258426   -0.00660779   -0.07724029    0.08180941
+
+           17 - ag       18 - bu       19 - ag       20 - ag
+   1   -0.05790041    0.00836957   -0.04801983   -0.03184404
+   2    0.17332697   -0.02317860    0.14424634    0.10601706
+   3   -0.07484556   -0.15527087    0.16325026   -0.12088488
+   4   -0.19202060    0.06559565    0.00854865    0.05383387
+   5    0.00000000    0.00000000    0.00000000    0.00000000
+   6   -0.05790043   -0.00836936   -0.04801981   -0.03184404
+   7    0.17332703    0.02317798    0.14424628    0.10601703
+   8    0.07484545   -0.15527054   -0.16325060    0.12088432
+   9    0.19202055    0.06559577   -0.00854845   -0.05383389
+  10    0.00000000    0.00000000    0.00000000   -0.00000000
+  11    0.11128051    0.05019272    0.01393078   -0.01692153
+  12   -0.32920895   -0.15442211   -0.04833763    0.06356552
+  13    0.02486394   -0.00303925   -0.08324571   -0.13880224
+  14   -0.06484899    0.01114335   -0.19313816    0.13017718
+  15   -0.00000000    0.00000000    0.00000000    0.00000000
+  16    0.11128051   -0.05019277    0.01393062   -0.01692160
+  17   -0.32920894    0.15442226   -0.04833710    0.06356576
+  18   -0.02486376   -0.00303971    0.08324566    0.13880246
+  19    0.06484901    0.01114286    0.19313806   -0.13017710
+  20   -0.00000000   -0.00000000    0.00000000    0.00000000
+  21   -0.05246375   -0.02980899    0.05199656    0.01672917
+  22    0.15690215    0.09147170   -0.16771029   -0.04674268
+  23    0.17909689    0.08210178   -0.03637018    0.13253685
+  24   -0.09653870   -0.04334009   -0.20593606    0.08491266
+  25    0.00000000    0.00000000    0.00000000   -0.00000000
+  26   -0.05246366    0.02980877    0.05199666    0.01672926
+  27    0.15690189   -0.09147103   -0.16771059   -0.04674299
+  28   -0.17909699    0.08210183    0.03637051   -0.13253697
+  29    0.09653874   -0.04334069    0.20593603   -0.08491277
+  30    0.00000000   -0.00000000    0.00000000    0.00000000
+  31   -0.14535940   -0.04322476   -0.10314071    0.12278006
+  32   -0.14535938    0.04322497   -0.10314048    0.12278017
+  33    0.07144666    0.05022861   -0.15817821    0.08485801
+  34    0.07144659   -0.05022815   -0.15817847    0.08485801
+  35   -0.00541790    0.09590539    0.05680355    0.04962407
+  36    0.01867440   -0.29832396   -0.17604630   -0.16000447
+  37   -0.09330711    0.06925652    0.02515197   -0.18031863
+  38    0.03899360    0.11635733    0.06296849    0.11678814
+  39    0.00000000    0.00000000    0.00000000   -0.00000000
+  40   -0.00541793   -0.09590551    0.05680329    0.04962401
+  41    0.01867449    0.29832437   -0.17604552   -0.16000431
+  42    0.09330713    0.06925642   -0.02515179    0.18031910
+  43   -0.03899364    0.11635750   -0.06296819   -0.11678847
+  44    0.00000000    0.00000000    0.00000000   -0.00000000
+  45   -0.02742394   -0.15180705   -0.09670966   -0.15090132
+  46   -0.02742393    0.15180730   -0.09670926   -0.15090153
+  47    0.04587593   -0.08750935   -0.05660606   -0.02593939
+  48   -0.13619046    0.27013279    0.17835270    0.09373941
+  49   -0.04083366    0.08200457    0.07375987    0.01409065
+  50    0.01779519    0.11127272    0.06673240    0.22215085
+  51   -0.00000000    0.00000000    0.00000000    0.00000000
+  52    0.04587593    0.08750945   -0.05660584   -0.02593935
+  53   -0.13619047   -0.27013310    0.17835202    0.09373928
+  54    0.04083371    0.08200474   -0.07375968   -0.01409031
+  55   -0.01779518    0.11127295   -0.06673211   -0.22215123
+  56   -0.00000000    0.00000000    0.00000000   -0.00000000
+  57   -0.02928851    0.15408252    0.08974430    0.18159481
+  58   -0.02928852   -0.15408274    0.08974389    0.18159504
+  59   -0.06525647    0.11963460    0.09199448    0.00608991
+  60   -0.06525650   -0.11963477    0.09199419    0.00608959
+
+           21 - bu       22 - bu       23 - bu       24 - ag
+   1    0.01710664    0.05231939   -0.04769693    0.01801081
+   2   -0.05960986   -0.18046987    0.16480518   -0.06045349
+   3    0.15010999    0.05770344    0.15749850   -0.00207122
+   4    0.16787189   -0.17717844   -0.15335545   -0.01263442
+   5    0.00000000    0.00000000   -0.00000000   -0.00000000
+   6   -0.01710673   -0.05231944    0.04769691    0.01801082
+   7    0.05961015    0.18047005   -0.16480506   -0.06045354
+   8    0.15011019    0.05770337    0.15749866    0.00207170
+   9    0.16787182   -0.17717840   -0.15335540    0.01263481
+  10   -0.00000000   -0.00000000    0.00000000   -0.00000000
+  11   -0.01757375   -0.04764000    0.02360928   -0.02447899
+  12    0.05984767    0.16345610   -0.08484401    0.08279785
+  13   -0.21540737    0.09354405    0.07803942    0.07486448
+  14   -0.01654981    0.19012770   -0.10531471   -0.00439502
+  15    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  16    0.01757380    0.04763997   -0.02360931   -0.02447898
+  17   -0.05984781   -0.16345599    0.08484409    0.08279780
+  18   -0.21540701    0.09354435    0.07803961   -0.07486512
+  19   -0.01654999    0.19012756   -0.10531505    0.00439488
+  20   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  21    0.03742303    0.04833891   -0.01398253    0.02036153
+  22   -0.12203517   -0.16723075    0.05335891   -0.07579589
+  23    0.13859791   -0.18452211    0.05367632   -0.13217578
+  24   -0.10515682    0.00319335    0.28849701   -0.03345275
+  25    0.00000000    0.00000000   -0.00000000    0.00000000
+  26   -0.03742305   -0.04833885    0.01398253    0.02036149
+  27    0.12203528    0.16723056   -0.05335892   -0.07579577
+  28    0.13859744   -0.18452232    0.05367608    0.13217643
+  29   -0.10515701    0.00319348    0.28849694    0.03345274
+  30    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  31    0.06778846    0.17898271   -0.12925610    0.00898926
+  32   -0.06778833   -0.17898249    0.12925638    0.00898918
+  33   -0.03952511   -0.14815231    0.22968953   -0.10571307
+  34    0.03952545    0.14815225   -0.22968941   -0.10571335
+  35   -0.01286941    0.01359422   -0.00476188   -0.02343252
+  36    0.03874512   -0.03698211    0.01712707    0.06739520
+  37   -0.09991262   -0.20362923   -0.11793525    0.06173926
+  38    0.21410973   -0.00230898   -0.00007059    0.26897715
+  39   -0.00000000   -0.00000000    0.00000000    0.00000000
+  40    0.01286951   -0.01359416    0.00476193   -0.02343250
+  41   -0.03874543    0.03698192   -0.01712723    0.06739510
+  42   -0.09991227   -0.20362928   -0.11793509   -0.06173963
+  43    0.21410981   -0.00230923   -0.00007063   -0.26897733
+  44    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  45   -0.13797952   -0.05563233   -0.00088979   -0.15127505
+  46    0.13797942    0.05563212    0.00088969   -0.15127517
+  47    0.01520648   -0.01597885    0.00460209    0.00296442
+  48   -0.05479424    0.06630657   -0.00956254   -0.02531596
+  49   -0.19367089    0.07250941   -0.07965464   -0.34340959
+  50    0.07988598    0.19007512    0.18083904   -0.00247526
+  51   -0.00000000   -0.00000000    0.00000000   -0.00000000
+  52   -0.01520651    0.01597883   -0.00460210    0.00296438
+  53    0.05479439   -0.06630650    0.00956259   -0.02531585
+  54   -0.19367122    0.07250951   -0.07965482    0.34340982
+  55    0.07988561    0.19007511    0.18083898    0.00247550
+  56    0.00000000   -0.00000000   -0.00000000    0.00000000
+  57    0.04894351    0.14035265    0.15136012    0.01652837
+  58   -0.04894322   -0.14035261   -0.15136010    0.01652824
+  59   -0.15367859    0.03650353   -0.09603516   -0.24848009
+  60    0.15367879   -0.03650357    0.09603531   -0.24848018
+
+           25 - bu       26 - bu       27 - ag       28 - au
+   1    0.00444706   -0.00539158   -0.02328345    0.00000000
+   2   -0.01557989    0.01983521    0.08409153   -0.00000000
+   3   -0.09781974   -0.16507085    0.03861778   -0.00000000
+   4   -0.09254982   -0.13853669   -0.09595737    0.00000000
+   5    0.00000000    0.00000000    0.00000000    0.33575623
+   6   -0.00444706    0.00539165   -0.02328342   -0.00000000
+   7    0.01557990   -0.01983547    0.08409139    0.00000000
+   8   -0.09781967   -0.16507065   -0.03861841    0.00000000
+   9   -0.09254961   -0.13853666    0.09595747   -0.00000000
+  10    0.00000000    0.00000000    0.00000000    0.33575578
+  11    0.02081272    0.01408285   -0.00832670   -0.00000000
+  12   -0.06411722   -0.05242363    0.03886496    0.00000000
+  13   -0.12713108    0.21455562   -0.17037953    0.00000000
+  14    0.33487310    0.05736953    0.14126420   -0.00000000
+  15    0.00000000    0.00000000    0.00000000    0.29861121
+  16   -0.02081271   -0.01408290   -0.00832675   -0.00000000
+  17    0.06411716    0.05242378    0.03886513    0.00000000
+  18   -0.12713116    0.21455504    0.17037972   -0.00000000
+  19    0.33487293    0.05736963   -0.14126417    0.00000000
+  20    0.00000000   -0.00000000    0.00000000    0.29861104
+  21    0.01677551   -0.00780016    0.00840102    0.00000000
+  22   -0.05282817    0.02225203   -0.02792510   -0.00000000
+  23    0.20392375   -0.19807869    0.17033500   -0.00000000
+  24    0.18983723    0.04143266   -0.07272630    0.00000000
+  25    0.00000000    0.00000000    0.00000000    0.29910970
+  26   -0.01677552    0.00780019    0.00840108   -0.00000000
+  27    0.05282824   -0.02225217   -0.02792531    0.00000000
+  28    0.20392382   -0.19807801   -0.17033526    0.00000000
+  29    0.18983743    0.04143277    0.07272602   -0.00000000
+  30    0.00000000    0.00000000    0.00000000    0.29910990
+  31    0.25150200   -0.03166984    0.17003894   -0.00000000
+  32   -0.25150188    0.03166968    0.17003905   -0.00000000
+  33    0.19231250   -0.06064414    0.00450746   -0.00000000
+  34   -0.19231266    0.06064370    0.00450764   -0.00000000
+  35   -0.00379125   -0.00220557    0.02239884   -0.00000000
+  36    0.00979850   -0.00854061   -0.09225509    0.00000000
+  37    0.08217785    0.17696643    0.12406877   -0.00000000
+  38    0.00171524    0.21997662    0.18904403    0.00000000
+  39   -0.00000000    0.00000000    0.00000000    0.17831956
+  40    0.00379126    0.00220549    0.02239884   -0.00000000
+  41   -0.00979850    0.00854091   -0.09225511    0.00000000
+  42    0.08217790    0.17696662   -0.12406816    0.00000000
+  43    0.00171531    0.21997645   -0.18904395   -0.00000000
+  44    0.00000000    0.00000000    0.00000000    0.17831994
+  45    0.00444236   -0.14071722   -0.16692674   -0.00000000
+  46   -0.00444230    0.14071720   -0.16692683    0.00000000
+  47    0.00432804   -0.01306098   -0.00959098   -0.00000000
+  48   -0.01958346    0.02921436    0.02286500    0.00000000
+  49   -0.02506167   -0.28179453    0.04012045    0.00000000
+  50   -0.08427472   -0.09614921   -0.29226395   -0.00000000
+  51   -0.00000000   -0.00000000    0.00000000    0.08225244
+  52   -0.00432804    0.01306099   -0.00959097    0.00000000
+  53    0.01958346   -0.02921440    0.02286499   -0.00000000
+  54   -0.02506184   -0.28179397   -0.04012107    0.00000000
+  55   -0.08427470   -0.09614968    0.29226389   -0.00000000
+  56    0.00000000    0.00000000   -0.00000000    0.08225265
+  57   -0.05496933   -0.03746658   -0.24295189   -0.00000000
+  58    0.05496926    0.03746698   -0.24295196    0.00000000
+  59   -0.00814497   -0.18031194    0.11800561    0.00000000
+  60    0.00814511    0.18031140    0.11800610   -0.00000000
+
+           29 - bu       30 - ag       31 - ag       32 - bg
+   1   -0.01352074    0.00587471   -0.01066910   -0.00000000
+   2    0.05647269   -0.03013930    0.04755087    0.00000000
+   3   -0.21558661    0.25505746   -0.11376946   -0.00000000
+   4    0.08323412    0.16114594    0.26897921    0.00000000
+   5    0.00000000    0.00000000   -0.00000000    0.36052353
+   6    0.01352071    0.00587479   -0.01066914    0.00000000
+   7   -0.05647252   -0.03013965    0.04755105   -0.00000000
+   8   -0.21558503   -0.25505869    0.11377009    0.00000000
+   9    0.08323399   -0.16114571   -0.26897958    0.00000000
+  10    0.00000000    0.00000000   -0.00000000   -0.36052384
+  11    0.00369482   -0.00027013   -0.00632591    0.00000000
+  12   -0.01021718   -0.00078326    0.01543682   -0.00000000
+  13   -0.04444345   -0.25111155    0.06614116    0.00000000
+  14    0.05387775   -0.15757947   -0.21371961   -0.00000000
+  15    0.00000000    0.00000000   -0.00000000    0.13000293
+  16   -0.00369483   -0.00027020   -0.00632589   -0.00000000
+  17    0.01021718   -0.00078303    0.01543679    0.00000000
+  18   -0.04444506    0.25111144   -0.06614096    0.00000000
+  19    0.05387781    0.15757993    0.21371962   -0.00000000
+  20   -0.00000000   -0.00000000   -0.00000000   -0.13000347
+  21   -0.01023484    0.00415773    0.00325617    0.00000000
+  22    0.03595416   -0.00642074   -0.00766691   -0.00000000
+  23    0.00698164    0.22185069   -0.09154612   -0.00000000
+  24   -0.12732687    0.12264961    0.26266505    0.00000000
+  25    0.00000000    0.00000000   -0.00000000   -0.13298909
+  26    0.01023481    0.00415779    0.00325612    0.00000000
+  27   -0.03595410   -0.00642098   -0.00766673   -0.00000000
+  28    0.00698320   -0.22185069    0.09154609    0.00000000
+  29   -0.12732710   -0.12265001   -0.26266454    0.00000000
+  30    0.00000000    0.00000000   -0.00000000    0.13298857
+  31    0.03876471   -0.05819956   -0.23795156   -0.00000000
+  32   -0.03876535   -0.05819980   -0.23795157    0.00000000
+  33   -0.04159332    0.24949881    0.12908368    0.00000000
+  34    0.04159249    0.24949887    0.12908351   -0.00000000
+  35   -0.00447197    0.01385360   -0.00695413   -0.00000000
+  36    0.02156397   -0.05963570    0.02252540   -0.00000000
+  37    0.13837104    0.22302562   -0.12146877   -0.00000000
+  38   -0.23370398   -0.05032779    0.16358106    0.00000000
+  39    0.00000000   -0.00000000   -0.00000000   -0.39013931
+  40    0.00447186    0.01385362   -0.00695413   -0.00000000
+  41   -0.02156352   -0.05963579    0.02252545    0.00000000
+  42    0.13837258   -0.22302475    0.12146836    0.00000000
+  43   -0.23370448    0.05032679   -0.16358035    0.00000000
+  44    0.00000000    0.00000000   -0.00000000    0.39013953
+  45    0.25624153    0.06666270   -0.19586544    0.00000000
+  46   -0.25624220    0.06666154   -0.19586465   -0.00000000
+  47    0.00647779   -0.00452368   -0.00520142   -0.00000000
+  48   -0.02338674    0.00856059    0.01990052    0.00000000
+  49   -0.14855815   -0.15969619    0.06730327    0.00000000
+  50    0.23273000   -0.00311526   -0.13890985   -0.00000000
+  51    0.00000000    0.00000000   -0.00000000   -0.23638706
+  52   -0.00647777   -0.00452370   -0.00520139    0.00000000
+  53    0.02338674    0.00856066    0.01990044   -0.00000000
+  54   -0.14855909    0.15969528   -0.06730291    0.00000000
+  55    0.23273008    0.00311625    0.13890920    0.00000000
+  56    0.00000000    0.00000000   -0.00000000    0.23638727
+  57    0.24076133    0.06352910   -0.14105792   -0.00000000
+  58   -0.24076178    0.06352800   -0.14105724   -0.00000000
+  59   -0.21234854   -0.14207133    0.11639238    0.00000000
+  60    0.21234942   -0.14207018    0.11639180    0.00000000
+
+           33 - bg       34 - au       35 - bg       36 - au
+   1   -0.00000000    0.00000000   -0.00000000   -0.00000000
+   2    0.00000000    0.00000000   -0.00000000   -0.00000000
+   3   -0.00000000   -0.00000000    0.00000000   -0.00000000
+   4    0.00000000   -0.00000000    0.00000000   -0.00000000
+   5    0.00436972    0.01239442   -0.37745133   -0.46216417
+   6   -0.00000000   -0.00000000    0.00000000    0.00000000
+   7    0.00000000   -0.00000000   -0.00000000   -0.00000000
+   8    0.00000000    0.00000000    0.00000000    0.00000000
+   9   -0.00000000    0.00000000    0.00000000    0.00000000
+  10   -0.00436969    0.01239498    0.37745121   -0.46216417
+  11    0.00000000   -0.00000000    0.00000000    0.00000000
+  12   -0.00000000    0.00000000   -0.00000000   -0.00000000
+  13    0.00000000   -0.00000000    0.00000000   -0.00000000
+  14   -0.00000000    0.00000000   -0.00000000   -0.00000000
+  15    0.46204438   -0.19521069   -0.22160341    0.21549222
+  16   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  17    0.00000000    0.00000000    0.00000000    0.00000000
+  18   -0.00000000    0.00000000    0.00000000   -0.00000000
+  19   -0.00000000    0.00000000   -0.00000000    0.00000000
+  20   -0.46204445   -0.19520997    0.22160366    0.21549183
+  21   -0.00000000    0.00000000    0.00000000   -0.00000000
+  22    0.00000000   -0.00000000   -0.00000000    0.00000000
+  23    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  24    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  25    0.45919465   -0.19220667    0.23089226    0.28225332
+  26    0.00000000   -0.00000000    0.00000000    0.00000000
+  27   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  28    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  29   -0.00000000   -0.00000000    0.00000000    0.00000000
+  30   -0.45919495   -0.19220651   -0.23089203    0.28225367
+  31    0.00000000   -0.00000000    0.00000000    0.00000000
+  32   -0.00000000   -0.00000000    0.00000000    0.00000000
+  33   -0.00000000    0.00000000    0.00000000   -0.00000000
+  34   -0.00000000   -0.00000000    0.00000000    0.00000000
+  35   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  36    0.00000000    0.00000000    0.00000000    0.00000000
+  37   -0.00000000   -0.00000000   -0.00000000    0.00000000
+  38   -0.00000000    0.00000000   -0.00000000   -0.00000000
+  39   -0.00258152    0.44626934   -0.25897536   -0.19366749
+  40    0.00000000    0.00000000   -0.00000000   -0.00000000
+  41   -0.00000000   -0.00000000    0.00000000    0.00000000
+  42    0.00000000   -0.00000000    0.00000000   -0.00000000
+  43   -0.00000000    0.00000000   -0.00000000    0.00000000
+  44    0.00258196    0.44626917    0.25897510   -0.19366791
+  45   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  46    0.00000000    0.00000000   -0.00000000   -0.00000000
+  47   -0.00000000    0.00000000    0.00000000    0.00000000
+  48    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  49    0.00000000    0.00000000    0.00000000   -0.00000000
+  50   -0.00000000   -0.00000000    0.00000000    0.00000000
+  51    0.00657234    0.37008548   -0.38252321    0.46592006
+  52    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  53   -0.00000000    0.00000000    0.00000000    0.00000000
+  54    0.00000000    0.00000000   -0.00000000   -0.00000000
+  55    0.00000000   -0.00000000   -0.00000000    0.00000000
+  56   -0.00657198    0.37008548    0.38252308    0.46592044
+  57   -0.00000000   -0.00000000    0.00000000   -0.00000000
+  58    0.00000000   -0.00000000   -0.00000000    0.00000000
+  59    0.00000000    0.00000000    0.00000000   -0.00000000
+  60    0.00000000    0.00000000   -0.00000000   -0.00000000
+
+           37 - au       38 - bg       39 - au       40 - bg
+   1   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+   2    0.00000000    0.00000000    0.00000000    0.00000001
+   3   -0.00000000    0.00000000   -0.00000000   -0.00000000
+   4    0.00000000    0.00000000    0.00000000    0.00000000
+   5   -0.04156586   -0.03631776   -0.47989086    0.54234532
+   6    0.00000000   -0.00000000   -0.00000000   -0.00000000
+   7   -0.00000000    0.00000000   -0.00000000    0.00000000
+   8   -0.00000000    0.00000000   -0.00000000    0.00000000
+   9    0.00000000   -0.00000000    0.00000000    0.00000000
+  10   -0.04156588    0.03631858   -0.47989036   -0.54234585
+  11    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  12   -0.00000000    0.00000000    0.00000000    0.00000000
+  13   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  14    0.00000000    0.00000000    0.00000000    0.00000001
+  15    0.58691510    0.24642727    0.15492793   -0.46012395
+  16    0.00000000    0.00000000    0.00000000   -0.00000000
+  17   -0.00000000   -0.00000000   -0.00000000    0.00000000
+  18   -0.00000000   -0.00000000    0.00000000    0.00000000
+  19    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  20    0.58691518   -0.24642763    0.15492727    0.46012413
+  21   -0.00000000   -0.00000000    0.00000000   -0.00000000
+  22    0.00000000    0.00000000   -0.00000000    0.00000000
+  23    0.00000000    0.00000000   -0.00000000    0.00000000
+  24    0.00000000    0.00000000   -0.00000000    0.00000000
+  25   -0.54787950   -0.23730897    0.18985921    0.46235848
+  26   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  27    0.00000000    0.00000000    0.00000000    0.00000000
+  28   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  29    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  30   -0.54787939    0.23730855    0.18985985   -0.46235825
+  31   -0.00000000   -0.00000000   -0.00000000   -0.00000001
+  32    0.00000000   -0.00000000    0.00000000   -0.00000000
+  33   -0.00000000   -0.00000000    0.00000000   -0.00000001
+  34    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  35   -0.00000000    0.00000000   -0.00000000    0.00000000
+  36    0.00000000   -0.00000000    0.00000001   -0.00000001
+  37   -0.00000000    0.00000000   -0.00000000    0.00000000
+  38   -0.00000000   -0.00000000   -0.00000000    0.00000001
+  39    0.00419221    0.49062575    0.52782029    0.29532735
+  40   -0.00000000    0.00000000    0.00000000    0.00000000
+  41    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  42   -0.00000000   -0.00000000   -0.00000000   -0.00000001
+  43    0.00000000   -0.00000000    0.00000000    0.00000001
+  44    0.00419219   -0.49062600    0.52782013   -0.29532691
+  45   -0.00000000   -0.00000000   -0.00000001    0.00000001
+  46   -0.00000000    0.00000000   -0.00000000   -0.00000001
+  47   -0.00000000   -0.00000000    0.00000000    0.00000000
+  48    0.00000000    0.00000000   -0.00000000   -0.00000000
+  49   -0.00000000    0.00000000    0.00000000   -0.00000000
+  50    0.00000000   -0.00000000    0.00000000    0.00000000
+  51    0.01860566   -0.54633014   -0.41050783   -0.17014983
+  52   -0.00000000    0.00000000   -0.00000000   -0.00000000
+  53    0.00000000   -0.00000000    0.00000000    0.00000001
+  54   -0.00000000    0.00000000   -0.00000000   -0.00000000
+  55    0.00000000    0.00000000    0.00000000    0.00000000
+  56    0.01860567    0.54633009   -0.41050754    0.17014953
+  57   -0.00000000    0.00000000    0.00000000   -0.00000000
+  58    0.00000000    0.00000000    0.00000000    0.00000000
+  59    0.00000000   -0.00000000    0.00000000    0.00000000
+  60   -0.00000000    0.00000000   -0.00000000   -0.00000001
+
+           41 - ag       42 - bu       43 - bu       44 - ag
+   1    0.07895178   -0.04667054   -0.05911752    0.03107194
+   2   -0.46640374    0.27305430    0.34234978   -0.18965593
+   3    0.29888049   -0.20899321   -0.46165593   -0.10661485
+   4   -0.09438931    0.30566490   -0.16614054   -0.13050856
+   5    0.00000000   -0.00000001    0.00000000   -0.00000001
+   6    0.07895138    0.04667105    0.05911758    0.03107179
+   7   -0.46640145   -0.27305729   -0.34235012   -0.18965500
+   8   -0.29887845   -0.20899513   -0.46165601    0.10661481
+   9    0.09438758    0.30566528   -0.16614001    0.13050933
+  10   -0.00000001    0.00000001    0.00000000    0.00000000
+  11    0.02282363    0.01450675    0.02505389   -0.07691579
+  12   -0.14030641   -0.08272662   -0.15001676    0.47352191
+  13    0.02644104   -0.03926136   -0.26998003   -0.13110681
+  14   -0.29427889    0.34612878   -0.17488038   -0.02342076
+  15   -0.00000000    0.00000000   -0.00000000    0.00000000
+  16    0.02282375   -0.01450654   -0.02505395   -0.07691562
+  17   -0.14030709    0.08272531    0.15001712    0.47352085
+  18   -0.02644046   -0.03926160   -0.26998022    0.13110667
+  19    0.29427688    0.34613064   -0.17487968    0.02342170
+  20    0.00000000   -0.00000001   -0.00000000   -0.00000000
+  21    0.04060078   -0.01934297   -0.01484628   -0.01858527
+  22   -0.24603113    0.11402747    0.08523614    0.11886140
+  23   -0.09622424   -0.06449649   -0.30198818    0.23934722
+  24   -0.20232668    0.26746642   -0.28843572    0.16158346
+  25    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  26    0.04060066    0.01934323    0.01484643   -0.01858541
+  27   -0.24603040   -0.11402901   -0.08523709    0.11886224
+  28    0.09622510   -0.06449565   -0.30198816   -0.23934732
+  29    0.20232549    0.26746804   -0.28843575   -0.16158263
+  30   -0.00000000    0.00000001   -0.00000000    0.00000000
+  31    0.39156088   -0.30897434    0.14895695   -0.31781115
+  32    0.39155907    0.30897712   -0.14895650   -0.31780960
+  33    0.40108554   -0.23050349    0.40000272   -0.30707875
+  34    0.40108478    0.23050637   -0.40000215   -0.30707858
+  35   -0.05808892   -0.01551689   -0.09943215    0.05743890
+  36    0.33415309    0.09186848    0.58577825   -0.34620838
+  37   -0.36885156   -0.27146479   -0.33614547   -0.06103721
+  38    0.24555192    0.33238608   -0.00780650    0.31856160
+  39    0.00000001   -0.00000000   -0.00000000   -0.00000000
+  40   -0.05808917    0.01551647    0.09943221    0.05743885
+  41    0.33415451   -0.09186604   -0.58577861   -0.34620809
+  42    0.36885384   -0.27146246   -0.33614509    0.06103743
+  43   -0.24555412    0.33238484   -0.00780737   -0.31856139
+  44   -0.00000000    0.00000000   -0.00000000    0.00000000
+  45    0.12732965    0.36938220   -0.25670901    0.55393001
+  46    0.12733174   -0.36938192    0.25671016    0.55392971
+  47    0.03648574    0.00856473    0.03315940   -0.01628519
+  48   -0.20887070   -0.05218312   -0.18681108    0.09038959
+  49   -0.11736882   -0.13620647   -0.05766196   -0.21409196
+  50    0.15405712    0.31025192    0.06807765    0.29715722
+  51   -0.00000000    0.00000000    0.00000000    0.00000000
+  52    0.03648586   -0.00856449   -0.03315934   -0.01628522
+  53   -0.20887141    0.05218173    0.18681070    0.09038982
+  54    0.11736979   -0.13620584   -0.05766156    0.21409212
+  55   -0.15405914    0.31025120    0.06807727   -0.29715735
+  56    0.00000000   -0.00000000    0.00000000   -0.00000000
+  57   -0.13626839   -0.31813783   -0.01828594   -0.37413208
+  58   -0.13627037    0.31813728    0.01828555   -0.37413235
+  59    0.33510766    0.29437510    0.21501034    0.24743057
+  60    0.33510993   -0.29437314   -0.21500955    0.24743064
+
+           45 - ag       46 - bu       47 - bu       48 - ag
+   1   -0.07465935    0.08688780   -0.01067215    0.11957171
+   2    0.45358143   -0.51965944    0.07376385   -0.73398630
+   3   -0.11970827   -0.10883191    0.17429827   -0.15351577
+   4   -0.32058854    0.14002450   -0.10378520   -0.06702511
+   5   -0.00000000   -0.00000000   -0.00000000    0.00000000
+   6   -0.07465862   -0.08688835    0.01067185    0.11957170
+   7    0.45357700    0.51966274   -0.07376201   -0.73398621
+   8    0.11970935   -0.10883076    0.17429801    0.15351579
+   9    0.32058734    0.14002739   -0.10378463    0.06702403
+  10   -0.00000000    0.00000000    0.00000000    0.00000000
+  11   -0.06167178   -0.08509954    0.03787126   -0.10709785
+  12    0.37820666    0.50928975   -0.23781817    0.67018344
+  13    0.25297745   -0.08801056    0.28120250   -0.22175981
+  14   -0.01305351    0.11595321   -0.27569765   -0.03950574
+  15    0.00000000    0.00000000    0.00000000   -0.00000000
+  16   -0.06167245    0.08509892   -0.03787121   -0.10709791
+  17    0.37821063   -0.50928592    0.23781783    0.67018380
+  18   -0.25297676   -0.08801283    0.28120177    0.22175976
+  19    0.01305295    0.11595344   -0.27569758    0.03950439
+  20    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  21    0.12951314    0.10810282    0.01737390   -0.03053015
+  22   -0.79869756   -0.65729929   -0.11697808    0.19369327
+  23   -0.02011240   -0.22065318    0.05418216    0.25323816
+  24    0.10248013    0.03348382   -0.25115811   -0.27809690
+  25   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  26    0.12951414   -0.10810162   -0.01737366   -0.03053013
+  27   -0.79870365    0.65729188    0.11697661    0.19369316
+  28    0.02011482   -0.22065306    0.05418231   -0.25323815
+  29   -0.10248000    0.03348359   -0.25115917    0.27809601
+  30   -0.00000000    0.00000000    0.00000000   -0.00000000
+  31   -0.12024152   -0.42892865    0.49793168   -0.35271242
+  32   -0.12024459    0.42892756   -0.49793132   -0.35271395
+  33    0.30877221    0.42841309    0.18499162   -0.07580996
+  34    0.30877671   -0.42840979   -0.18499148   -0.07581077
+  35    0.03439188    0.02074061    0.07170360   -0.08183803
+  36   -0.21033944   -0.13166288   -0.45463719    0.49681257
+  37    0.22809791    0.11198728    0.02912491   -0.01546444
+  38    0.15453758    0.12374527    0.26882607   -0.09533294
+  39    0.00000000   -0.00000000   -0.00000000    0.00000000
+  40    0.03439205   -0.02074050   -0.07170338   -0.08183831
+  41   -0.21034056    0.13166218    0.45463589    0.49681430
+  42   -0.22809883    0.11198519    0.02912471    0.01546391
+  43   -0.15453908    0.12374438    0.26882534    0.09533332
+  44    0.00000000   -0.00000000    0.00000000   -0.00000000
+  45    0.22588938    0.13129898    0.49006871   -0.33992337
+  46    0.22589090   -0.13129813   -0.49006731   -0.33992478
+  47    0.07943406    0.06989548    0.03517431    0.07491600
+  48   -0.49936334   -0.43754852   -0.22692709   -0.45816238
+  49   -0.01859032   -0.06518245   -0.34071539    0.04347587
+  50   -0.18907843   -0.21022099    0.03896203   -0.09320039
+  51   -0.00000000    0.00000000    0.00000000   -0.00000000
+  52    0.07943481   -0.06989462   -0.03517439    0.07491634
+  53   -0.49936806    0.43754319    0.22692756   -0.45816449
+  54    0.01859119   -0.06518271   -0.34071524   -0.04347654
+  55    0.18908035   -0.21021869    0.03896164    0.09320119
+  56   -0.00000000    0.00000000   -0.00000000    0.00000000
+  57    0.40227057    0.37268771   -0.01663168    0.33079384
+  58    0.40227422   -0.37268305    0.01663100    0.33079588
+  59    0.21368800    0.22468830    0.43446031    0.17764179
+  60    0.21369071   -0.22468649   -0.43446031    0.17764201
+
+           49 - bu       50 - ag       51 - ag       52 - bu
+   1   -0.05669097    0.02296370   -0.05108840    0.00141370
+   2    0.34303141   -0.14465582    0.35056129   -0.01739973
+   3    0.11852330   -0.01586053    0.61801851    0.07535044
+   4    0.18932785   -0.31770514   -0.13684737    0.54997786
+   5    0.00000000    0.00000000    0.00000000   -0.00000000
+   6    0.05669128    0.02296362   -0.05108835   -0.00141372
+   7   -0.34303334   -0.14465533    0.35056099    0.01739988
+   8    0.11852368    0.01586033   -0.61801862    0.07535035
+   9    0.18932846    0.31770444    0.13684710    0.54997804
+  10   -0.00000000   -0.00000000    0.00000000    0.00000000
+  11    0.05892461   -0.08609629    0.00214181    0.09572362
+  12   -0.36452280    0.54863807   -0.01709734   -0.64381093
+  13    0.16789429    0.14691765    0.12045779    0.13015780
+  14    0.14650165   -0.13496023    0.44783308   -0.05871172
+  15    0.00000000   -0.00000000   -0.00000000    0.00000000
+  16   -0.05892503   -0.08609615    0.00214183   -0.09572373
+  17    0.36452548    0.54863715   -0.01709748    0.64381161
+  18    0.16789451   -0.14691823   -0.12045813    0.13015723
+  19    0.14650171    0.13496015   -0.44783280   -0.05871177
+  20   -0.00000000   -0.00000000   -0.00000000    0.00000000
+  21   -0.04739870    0.08791094    0.03727062    0.04222790
+  22    0.28840334   -0.56245266   -0.24327726   -0.29274369
+  23    0.08182802    0.17680360    0.07436791   -0.47463071
+  24    0.12558102   -0.05217647    0.34119431    0.16991582
+  25   -0.00000000    0.00000000   -0.00000000   -0.00000000
+  26    0.04739879    0.08791095    0.03727066   -0.04222776
+  27   -0.28840396   -0.56245277   -0.24327757    0.29274278
+  28    0.08182713   -0.17680342   -0.07436802   -0.47463114
+  29    0.12558195    0.05217632   -0.34119458    0.16991592
+  30    0.00000000   -0.00000000   -0.00000000   -0.00000000
+  31    0.09495406   -0.10483937   -0.29619736    0.35019602
+  32   -0.09495534   -0.10483887   -0.29619700   -0.35019620
+  33   -0.36395658    0.26185482   -0.13357537    0.26005018
+  34    0.36395699    0.26185472   -0.13357547   -0.26004988
+  35   -0.06991886   -0.02688609   -0.08763313   -0.02226931
+  36    0.42679664    0.19422776    0.56942696    0.16778699
+  37    0.13320953   -0.07309543   -0.01939138    0.06195985
+  38   -0.01396180   -0.06580894   -0.12123625    0.22288171
+  39    0.00000000    0.00000000   -0.00000000    0.00000000
+  40    0.06991863   -0.02688620   -0.08763313    0.02226929
+  41   -0.42679521    0.19422844    0.56942702   -0.16778689
+  42    0.13320968    0.07309518    0.01939103    0.06195989
+  43   -0.01396141    0.06580869    0.12123622    0.22288196
+  44   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  45   -0.26533135   -0.09841156   -0.32565205    0.13155348
+  46    0.26533037   -0.09841173   -0.32565208   -0.13155367
+  47    0.12533298   -0.08597655    0.03055600   -0.00387266
+  48   -0.78839659    0.54859384   -0.19171664    0.01270572
+  49   -0.00241346    0.40868043   -0.08155376    0.46410295
+  50   -0.17468270    0.15883376    0.30958002    0.02129188
+  51   -0.00000000   -0.00000000    0.00000000    0.00000000
+  52   -0.12533289   -0.08597636    0.03055603    0.00387261
+  53    0.78839612    0.54859260   -0.19171682   -0.01270539
+  54   -0.00241397   -0.40868070    0.08155366    0.46410291
+  55   -0.17468264   -0.15883354   -0.30958025    0.02129174
+  56   -0.00000000    0.00000000    0.00000000   -0.00000000
+  57    0.59000400   -0.37429578   -0.16475168    0.02079836
+  58   -0.59000365   -0.37429491   -0.16475174   -0.02079865
+  59    0.34519151   -0.57023043    0.24897614   -0.37935975
+  60   -0.34519168   -0.57023009    0.24897619    0.37935960
+
+           53 - ag       54 - bu       55 - bu       56 - ag
+   1   -0.00151051    0.06265310   -0.08025019    0.01525066
+   2    0.00495652   -0.43387235    0.54678441   -0.09360594
+   3   -0.01896471    0.03900877   -0.02582319    0.28166698
+   4    0.15756912   -0.20134976   -0.19659706   -0.13079232
+   5   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+   6   -0.00151051   -0.06265315    0.08025016    0.01525099
+   7    0.00495648    0.43387266   -0.54678420   -0.09360818
+   8    0.01896465    0.03900893   -0.02582147   -0.28166691
+   9   -0.15756939   -0.20134980   -0.19659736    0.13079217
+  10    0.00000000   -0.00000000    0.00000000   -0.00000000
+  11   -0.01016519    0.04561954   -0.00153489    0.02528360
+  12    0.05847113   -0.30949333    0.02118770   -0.17944698
+  13   -0.16683786   -0.71217447    0.02768957   -0.42110358
+  14    0.54599709   -0.21902745    0.24832966    0.22367261
+  15    0.00000000    0.00000000    0.00000000    0.00000000
+  16   -0.01016515   -0.04561950    0.00153481    0.02528352
+  17    0.05847089    0.30949306   -0.02118715   -0.17944646
+  18    0.16683798   -0.71217436    0.02768853    0.42110382
+  19   -0.54599725   -0.21902753    0.24833094   -0.22367147
+  20    0.00000000   -0.00000000    0.00000000    0.00000000
+  21    0.01330945   -0.08617303   -0.03756712   -0.03387880
+  22   -0.07832251    0.59126259    0.25225412    0.23345412
+  23   -0.37033737   -0.42114813    0.11295386   -0.34238987
+  24   -0.50558235    0.36953707   -0.32843101    0.15650494
+  25   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  26    0.01330942    0.08617302    0.03756722   -0.03387867
+  27   -0.07832234   -0.59126254   -0.25225477    0.23345334
+  28    0.37033752   -0.42114779    0.11295311    0.34238987
+  29    0.50558203    0.36953706   -0.32843032   -0.15650610
+  30   -0.00000000    0.00000000    0.00000000    0.00000000
+  31   -0.49692889    0.11115460   -0.14147105   -0.20730839
+  32   -0.49692898   -0.11115458    0.14147208   -0.20730797
+  33    0.55126808   -0.27098431    0.00011152   -0.03410240
+  34    0.55126784    0.27098444   -0.00011114   -0.03410260
+  35    0.04596844    0.05809595    0.03193758   -0.03635566
+  36   -0.31511861   -0.39728966   -0.23532279    0.25960964
+  37   -0.15891756   -0.00717908   -0.46233173   -0.10732507
+  38   -0.12034944    0.04647288    0.32545667    0.55985406
+  39    0.00000000    0.00000000   -0.00000000   -0.00000000
+  40    0.04596842   -0.05809590   -0.03193747   -0.03635579
+  41   -0.31511851    0.39728933    0.23532204    0.25961061
+  42    0.15891754   -0.00717924   -0.46233282    0.10732310
+  43    0.12034960    0.04647283    0.32545863   -0.55985315
+  44   -0.00000000    0.00000000    0.00000000   -0.00000000
+  45    0.08489211    0.21688230    0.39155229    0.33133355
+  46    0.08489194   -0.21688213   -0.39155363    0.33133223
+  47   -0.04390185   -0.00128152   -0.02068359    0.03125277
+  48    0.29934233    0.00550378    0.14430613   -0.23060411
+  49   -0.24929145   -0.12568575    0.24889423    0.55802471
+  50   -0.05555474   -0.21176867   -0.55197961   -0.14432448
+  51   -0.00000000   -0.00000000    0.00000000    0.00000000
+  52   -0.04390183    0.00128152    0.02068352    0.03125287
+  53    0.29934223   -0.00550378   -0.14430562   -0.23060487
+  54    0.24929147   -0.12568564    0.24889610   -0.55802394
+  55    0.05555483   -0.21176869   -0.55198067    0.14432223
+  56    0.00000000   -0.00000000   -0.00000000    0.00000000
+  57   -0.16964735    0.18513165    0.38521944    0.27780389
+  58   -0.16964719   -0.18513168   -0.38522072    0.27780242
+  59    0.05481063    0.03537169   -0.37194070   -0.35321858
+  60    0.05481066   -0.03537161    0.37194211   -0.35321718
+
+           57 - ag       58 - bu       59 - ag       60 - bu
+   1    0.01897483   -0.02107390   -0.00570251   -0.04147582
+   2   -0.12172574    0.14883997    0.03784386    0.31153915
+   3    0.38164478    0.14154698    0.05000459    0.64367512
+   4    0.12528952    0.43886544    0.69057433   -0.16598105
+   5   -0.00000000    0.00000000   -0.00000000    0.00000000
+   6    0.01897490    0.02107392   -0.00570263    0.04147582
+   7   -0.12172627   -0.14884008    0.03784469   -0.31153910
+   8   -0.38164469    0.14154672   -0.05000618    0.64367538
+   9   -0.12529052    0.43886418   -0.69057477   -0.16598250
+  10    0.00000000   -0.00000000   -0.00000000    0.00000000
+  11   -0.01839423    0.04504150    0.00563043    0.04761058
+  12    0.13172613   -0.32651831   -0.04001726   -0.34748155
+  13    0.35893865    0.12577333    0.53683270   -0.23754200
+  14    0.11695028    0.19974174    0.23523162    0.56915389
+  15    0.00000000   -0.00000000    0.00000000   -0.00000000
+  16   -0.01839419   -0.04504153    0.00563060   -0.04761056
+  17    0.13172584    0.32651853   -0.04001854    0.34748145
+  18   -0.35893910    0.12577192   -0.53683245   -0.23754298
+  19   -0.11694999    0.19974138   -0.23523312    0.56915357
+  20    0.00000000    0.00000000    0.00000000   -0.00000000
+  21    0.01231731    0.02016045   -0.00514919   -0.05278201
+  22   -0.09101931   -0.15041526    0.03565749    0.38732148
+  23    0.42675914   -0.21370369    0.40853142   -0.39514657
+  24    0.02489741    0.03153726   -0.43634610   -0.49589764
+  25   -0.00000000    0.00000000   -0.00000000    0.00000000
+  26    0.01231743   -0.02016043   -0.00514925    0.05278199
+  27   -0.09102017    0.15041511    0.03565797   -0.38732132
+  28   -0.42675897   -0.21370492   -0.40853022   -0.39514724
+  29   -0.02489804    0.03153811    0.43634703   -0.49589659
+  30    0.00000000   -0.00000000    0.00000000   -0.00000000
+  31   -0.05529009    0.01416780   -0.01057225   -0.28810070
+  32   -0.05528974   -0.01416778   -0.01057282    0.28810078
+  33   -0.20662540    0.11499816    0.04545348    0.29513174
+  34   -0.20662533   -0.11499821    0.04545430   -0.29513151
+  35    0.04162525    0.05990946   -0.02660570    0.01036217
+  36   -0.32546264   -0.45709382    0.21378295   -0.06060686
+  37   -0.66598840   -0.46292878    0.32559782    0.37360534
+  38   -0.05609461   -0.61382525    0.43485092   -0.02108139
+  39   -0.00000000    0.00000000    0.00000000   -0.00000000
+  40    0.04162527   -0.05990941   -0.02660561   -0.01036223
+  41   -0.32546278    0.45709346    0.21378227    0.06060735
+  42    0.66598856   -0.46292848   -0.32559803    0.37360429
+  43    0.05609565   -0.61382540   -0.43485002   -0.02108230
+  44    0.00000000   -0.00000000    0.00000000    0.00000000
+  45    0.18743747   -0.18679125    0.16785731   -0.05626653
+  46    0.18743681    0.18679153    0.16785690    0.05626682
+  47   -0.04593079   -0.07044808    0.04152875    0.01064043
+  48    0.34380426    0.53202467   -0.32479813   -0.08973767
+  49   -0.15281321   -0.55191617    0.32827507    0.00589906
+  50   -0.60431192   -0.38642871    0.25834422    0.24064090
+  51    0.00000000    0.00000000    0.00000000    0.00000000
+  52   -0.04593084    0.07044806    0.04152868   -0.01064033
+  53    0.34380470   -0.53202449   -0.32479763    0.08973681
+  54    0.15281404   -0.55191605   -0.32827436    0.00589836
+  55    0.60431186   -0.38642840   -0.25834426    0.24064010
+  56   -0.00000000   -0.00000000   -0.00000000   -0.00000000
+  57    0.30221939    0.00556842   -0.03612363   -0.15326179
+  58    0.30221907   -0.00556829   -0.03612396    0.15326160
+  59   -0.15246050    0.10611272   -0.05337067    0.07228441
+  60   -0.15246005   -0.10611277   -0.05337036   -0.07228441
+
+begin Mulliken analysis
+Mulliken orbital populations: 60, 5
+             1             2             3             4             5
+    1.99082606    1.16317750    0.95484220    0.95972182    0.87563985
+             6             7             8             9            10
+    1.99082606    1.16317748    0.95484219    0.95972178    0.87563967
+            11            12            13            14            15
+    1.99087136    1.16787251    0.94741518    0.99888762    0.93370977
+            16            17            18            19            20
+    1.99087136    1.16787246    0.94741509    0.99888762    0.93370949
+            21            22            23            24            25
+    1.99084473    1.16569289    0.97662437    0.97232643    0.93498267
+            26            27            28            29            30
+    1.99084473    1.16569294    0.97662448    0.97232643    0.93498298
+            31            32            33            34            35
+    0.87263747    0.87263751    0.87682064    0.87682060    1.99094681
+            36            37            38            39            40
+    1.16829995    0.92112668    1.02166986    0.93813863    1.99094681
+            41            42            43            44            45
+    1.16829998    0.92112669    1.02166991    0.93813883    0.87546744
+            46            47            48            49            50
+    0.87546737    1.99122304    1.21060454    1.02977710    1.02763454
+            51            52            53            54            55
+    0.81752897    1.99122304    1.21060456    1.02977713    1.02763457
+            56            57            58            59            60
+    0.81752914    0.87638455    0.87638450    0.85830477    0.85830471
+Mulliken atomic populations: 20, 5
+             1             2             3             4             5
+    5.94420742    5.94420718    6.03875644    6.03875601    6.04047109
+             6             7             8             9            10
+    6.04047155    0.87263747    0.87263751    0.87682064    0.87682060
+            11            12            13            14            15
+    6.04018192    6.04018221    0.87546744    0.87546737    6.07676819
+            16            17            18            19            20
+    6.07676844    0.87638455    0.87638450    0.85830477    0.85830471
+Mulliken atomic charges: 20, 5
+             1             2             3             4             5
+    0.05579258    0.05579282   -0.03875644   -0.03875601   -0.04047109
+             6             7             8             9            10
+   -0.04047155    0.12736253    0.12736249    0.12317936    0.12317940
+            11            12            13            14            15
+   -0.04018192   -0.04018221    0.12453256    0.12453263   -0.07676819
+            16            17            18            19            20
+   -0.07676844    0.12361545    0.12361550    0.14169523    0.14169529
+Mulliken overlap populations: 20x20, 4
+                 1             2             3             4
+   1    4.74278797   -0.00876454    0.46644557   -0.02630651
+   2   -0.00876454    4.74278770   -0.02630651    0.46644557
+   3    0.46644557   -0.02630651    4.78589994   -0.01036529
+   4   -0.02630651    0.46644557   -0.01036529    4.78589950
+   5   -0.02636717    0.46422333    0.51912352   -0.03283932
+   6    0.46422333   -0.02636717   -0.03283932    0.51912352
+   7   -0.02437711    0.00130266    0.38898017    0.00003073
+   8    0.00130266   -0.02437711    0.00003073    0.38898017
+   9    0.00130614   -0.02430607   -0.02343040    0.00131925
+  10   -0.02430607    0.00130614    0.00131924   -0.02343040
+  11    0.00000435    0.42806815    0.00073213   -0.02778679
+  12    0.42806813    0.00000435   -0.02778679    0.00073213
+  13   -0.00000062   -0.02522397   -0.00001672   -0.00375542
+  14   -0.02522397   -0.00000062   -0.00375542   -0.00001672
+  15   -0.00000024   -0.02230452    0.00000857    0.00073418
+  16   -0.02230452   -0.00000024    0.00073418    0.00000857
+  17   -0.00000024   -0.00358833   -0.00001318    0.00001049
+  18   -0.00358833   -0.00000024    0.00001049   -0.00001318
+  19    0.00000001    0.00130859    0.00000011   -0.00001457
+  20    0.00130859    0.00000001   -0.00001457    0.00000011
+
+                 5             6             7             8
+   1   -0.02636717    0.46422333   -0.02437711    0.00130266
+   2    0.46422333   -0.02636717    0.00130266   -0.02437711
+   3    0.51912352   -0.03283932    0.38898017    0.00003073
+   4   -0.03283932    0.51912352    0.00003073    0.38898017
+   5    4.78499658   -0.01000248   -0.02347745    0.00130131
+   6   -0.01000248    4.78499706    0.00130131   -0.02347745
+   7   -0.02347745    0.00130131    0.53540852    0.00000182
+   8    0.00130131   -0.02347745    0.00000182    0.53540856
+   9    0.38900700    0.00002651   -0.00372685   -0.00003224
+  10    0.00002651    0.38900700   -0.00003224   -0.00372685
+  11   -0.02335211    0.00079673   -0.00001331   -0.00372059
+  12    0.00079673   -0.02335212   -0.00372059   -0.00001331
+  13    0.00103865    0.00002226    0.00000033    0.00092836
+  14    0.00002226    0.00103865    0.00092836    0.00000033
+  15   -0.00354129   -0.00000795    0.00000011    0.00003020
+  16   -0.00000795   -0.00354129    0.00003020    0.00000011
+  17   -0.00049107   -0.00000036    0.00000223    0.00000087
+  18   -0.00000036   -0.00049106    0.00000087    0.00000223
+  19    0.00001429    0.00000010   -0.00000001   -0.00000228
+  20    0.00000010    0.00001429   -0.00000228   -0.00000001
+
+                 9            10            11            12
+   1    0.00130614   -0.02430607    0.00000435    0.42806813
+   2   -0.02430607    0.00130614    0.42806815    0.00000435
+   3   -0.02343040    0.00131924    0.00073213   -0.02778679
+   4    0.00131925   -0.02343040   -0.02778679    0.00073213
+   5    0.38900700    0.00002651   -0.02335211    0.00079673
+   6    0.00002651    0.38900700    0.00079673   -0.02335212
+   7   -0.00372685   -0.00003224   -0.00001331   -0.00372059
+   8   -0.00003224   -0.00372685   -0.00372059   -0.00001331
+   9    0.53967974    0.00000190   -0.00306376   -0.00001393
+  10    0.00000190    0.53967970   -0.00001393   -0.00306376
+  11   -0.00306376   -0.00001393    4.77380536    0.00000011
+  12   -0.00001393   -0.00306376    0.00000011    4.77380566
+  13    0.00002032   -0.00000154    0.38750838   -0.00000000
+  14   -0.00000154    0.00002032   -0.00000000    0.38750838
+  15   -0.00052316    0.00000009    0.55387991    0.00000000
+  16    0.00000009   -0.00052317    0.00000000    0.55387993
+  17    0.00057635    0.00000001   -0.02370248   -0.00000000
+  18    0.00000001    0.00057635   -0.00000000   -0.02370248
+  19   -0.00001870   -0.00000000   -0.02296021   -0.00000000
+  20   -0.00000000   -0.00001870   -0.00000000   -0.02296021
+
+                13            14            15            16
+   1   -0.00000062   -0.02522397   -0.00000024   -0.02230452
+   2   -0.02522397   -0.00000062   -0.02230452   -0.00000024
+   3   -0.00001672   -0.00375542    0.00000857    0.00073418
+   4   -0.00375542   -0.00001672    0.00073418    0.00000857
+   5    0.00103865    0.00002226   -0.00354129   -0.00000795
+   6    0.00002226    0.00103865   -0.00000795   -0.00354129
+   7    0.00000033    0.00092836    0.00000011    0.00003020
+   8    0.00092836    0.00000033    0.00003020    0.00000011
+   9    0.00002032   -0.00000154   -0.00052316    0.00000009
+  10   -0.00000154    0.00002032    0.00000009   -0.00052317
+  11    0.38750838   -0.00000000    0.55387991    0.00000000
+  12   -0.00000000    0.38750838    0.00000000    0.55387993
+  13    0.54504690    0.00000000   -0.02707669    0.00000000
+  14    0.00000000    0.54504683    0.00000000   -0.02707669
+  15   -0.02707669    0.00000000    4.80512528   -0.00000000
+  16    0.00000000   -0.02707669   -0.00000000    4.80512552
+  17    0.00197515   -0.00000000    0.38376517    0.00000000
+  18   -0.00000000    0.00197515    0.00000000    0.38376516
+  19   -0.00499795   -0.00000000    0.38667853    0.00000000
+  20   -0.00000000   -0.00499795    0.00000000    0.38667853
+
+                17            18            19            20
+   1   -0.00000024   -0.00358833    0.00000001    0.00130859
+   2   -0.00358833   -0.00000024    0.00130859    0.00000001
+   3   -0.00001318    0.00001049    0.00000011   -0.00001457
+   4    0.00001049   -0.00001318   -0.00001457    0.00000011
+   5   -0.00049107   -0.00000036    0.00001429    0.00000010
+   6   -0.00000036   -0.00049106    0.00000010    0.00001429
+   7    0.00000223    0.00000087   -0.00000001   -0.00000228
+   8    0.00000087    0.00000223   -0.00000228   -0.00000001
+   9    0.00057635    0.00000001   -0.00001870   -0.00000000
+  10    0.00000001    0.00057635   -0.00000000   -0.00001870
+  11   -0.02370248   -0.00000000   -0.02296021   -0.00000000
+  12   -0.00000000   -0.02370248   -0.00000000   -0.02296021
+  13    0.00197515   -0.00000000   -0.00499795   -0.00000000
+  14   -0.00000000    0.00197515   -0.00000000   -0.00499795
+  15    0.38376517    0.00000000    0.38667853    0.00000000
+  16    0.00000000    0.38376516    0.00000000    0.38667853
+  17    0.53894788   -0.00000000   -0.02109794    0.00000000
+  18   -0.00000000    0.53894783    0.00000000   -0.02109794
+  19   -0.02109794    0.00000000    0.51939479   -0.00000000
+  20    0.00000000   -0.02109794   -0.00000000    0.51939473
+
+end Mulliken analysis
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 296.96 MB 
+
+begin Lowdin analysis
+Lowdin orbital populations: 60, 5
+             1             2             3             4             5
+    1.98511277    1.05899924    0.99572714    1.00734259    0.87291622
+             6             7             8             9            10
+    1.98511277    1.05899922    0.99572714    1.00734256    0.87291605
+            11            12            13            14            15
+    1.98542580    1.05155604    1.00111988    1.02767017    0.93487796
+            16            17            18            19            20
+    1.98542580    1.05155601    1.00111981    1.02767017    0.93487768
+            21            22            23            24            25
+    1.98538367    1.04934996    1.01924658    1.01204403    0.93593665
+            26            27            28            29            30
+    1.98538367    1.04934999    1.01924666    1.01204402    0.93593696
+            31            32            33            34            35
+    0.91980661    0.91980664    0.92264487    0.92264484    1.98549018
+            36            37            38            39            40
+    1.05160324    0.97517075    1.04802722    0.93800201    1.98549018
+            41            42            43            44            45
+    1.05160326    0.97517076    1.04802726    0.93800220    0.92250917
+            46            47            48            49            50
+    0.92250912    1.98618129    1.06788020    1.05895763    1.05430365
+            51            52            53            54            55
+    0.81826705    1.98618129    1.06788021    1.05895765    1.05430368
+            56            57            58            59            60
+    0.81826722    0.92110632    0.92110628    0.90734103    0.90734099
+Lowdin atomic populations: 20, 5
+             1             2             3             4             5
+    5.92009796    5.92009773    6.00064985    6.00064947    6.00196088
+             6             7             8             9            10
+    6.00196130    0.91980661    0.91980664    0.92264487    0.92264484
+            11            12            13            14            15
+    5.99829340    5.99829366    0.92250917    0.92250912    5.98558982
+            16            17            18            19            20
+    5.98559005    0.92110632    0.92110628    0.90734103    0.90734099
+Lowdin atomic charges: 20, 5
+             1             2             3             4             5
+    0.07990204    0.07990227   -0.00064985   -0.00064947   -0.00196088
+             6             7             8             9            10
+   -0.00196130    0.08019339    0.08019336    0.07735513    0.07735516
+            11            12            13            14            15
+    0.00170660    0.00170634    0.07749083    0.07749088    0.01441018
+            16            17            18            19            20
+    0.01440995    0.07889368    0.07889372    0.09265897    0.09265901
+end Lowdin analysis
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 296.96 MB 
+
+begin Mayer analysis
+bond order threshold:     0.05000000
+bond orders: 24, 5
+           1 3           1 6          1 12          1 16           2 4
+    1.26322477    1.26226979    1.16858856    0.05865107    1.26322471
+           2 5          2 11          2 15           3 4           3 5
+    1.26226973    1.16858867    0.05865115    0.07129228    1.55327199
+           3 7           4 6           4 8           5 6           5 9
+    0.95235862    1.55327200    0.95235863    0.07238792    0.95162917
+          6 10         11 13         11 15         12 14         12 16
+    0.95162916    0.95004304    1.70491958    0.95004302    1.70491981
+         15 17         15 19         16 18         16 20
+    0.95730594    0.95593383    0.95730592    0.95593382
+Vtotal: 20, 5
+             1             2             3             4             5
+    3.95708813    3.95708809    3.95607645    3.95607643    3.95814082
+             6             7             8             9            10
+    3.95814085    0.98377878    0.98377880    0.98482685    0.98482684
+            11            12            13            14            15
+    3.95560590    3.95560591    0.98449164    0.98449162    3.91092712
+            16            17            18            19            20
+    3.91092716    0.98471922    0.98471921    0.97992246    0.97992244
+Vfree: 20, 5
+             1             2             3             4             5
+    0.03585086    0.03585085    0.00064218    0.00064218    0.00107688
+             6             7             8             9            10
+    0.00107687    0.00000148    0.00000148    0.00000249    0.00000249
+            11            12            13            14            15
+    0.00122470    0.00122471    0.00000429    0.00000429    0.08235477
+            16            17            18            19            20
+    0.08235468    0.00020728    0.00020728    0.00021937    0.00021937
+end Mayer analysis
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 296.934 MB 
+
+begin Gopinathan-Jug analysis
+bond order threshold:     0.05000000
+bond orders: 20, 5
+           1 3           1 6          1 12           2 4           2 5
+    0.63880297    0.63819767    0.59256542    0.63880293    0.63819764
+          2 11           3 5           3 7           4 6           4 8
+    0.59256548    0.78278166    0.48478815    0.78278167    0.48478815
+           5 9          6 10         11 13         11 15         12 14
+    0.48389593    0.48389593    0.48355335    0.85868684    0.48355334
+         12 16         15 17         15 19         16 18         16 20
+    0.85868696    0.48673146    0.48721476    0.48673146    0.48721476
+end Gopinathan-Jug analysis
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 296.934 MB 
+
+begin Nalewajski-Mrozek analysis
+bond order threshold:     0.05000000
+bond orders: 24, 5
+           1 3           1 6          1 12          1 16           2 4
+    1.26415626    1.26262175    1.17864993    0.05485549    1.26415618
+           2 5          2 11          2 15           3 4           3 5
+    1.26262167    1.17865001    0.05485556    0.07183941    1.57055945
+           3 7           4 6           4 8           5 6           5 9
+    0.97482993    1.57055947    0.97482992    0.07287519    0.97268705
+          6 10         11 13         11 15         12 14         12 16
+    0.97268706    0.97582978    1.71052353    0.97582979    1.71052379
+         15 17         15 19         16 18         16 20
+    0.97119744    0.97352064    0.97119744    0.97352064
+Vab: 20x20, 4
+                 1             2             3             4
+   1    0.00000000    0.02516204    0.63880297    0.00757606
+   2    0.02516204    0.00000000    0.00757605    0.63880293
+   3    0.63880297    0.00757605    0.00000000    0.03579603
+   4    0.00757606    0.63880293    0.03579603    0.00000000
+   5    0.00815607    0.63819764    0.78278166    0.00301430
+   6    0.63819767    0.00815606    0.00301430    0.78278167
+   7    0.00008844    0.00376676    0.48478815    0.00012735
+   8    0.00376676    0.00008844    0.00012735    0.48478815
+   9    0.00375741    0.00008372    0.00003498    0.00364337
+  10    0.00008372    0.00375741    0.00364337    0.00003498
+  11    0.00823581    0.59256548    0.01241636    0.00331649
+  12    0.59256542    0.00823579    0.00331647    0.01241636
+  13    0.00002145    0.00032062    0.00024910    0.00102377
+  14    0.00032062    0.00002145    0.00102377    0.00024910
+  15    0.01079117    0.02807432    0.00822100    0.01206669
+  16    0.02807429    0.01079115    0.01206669    0.00822100
+  17    0.00000358    0.00221994    0.00005386    0.00006235
+  18    0.00221994    0.00000358    0.00006235    0.00005386
+  19    0.00001538    0.00561490    0.00000902    0.00022908
+  20    0.00561490    0.00001538    0.00022908    0.00000902
+
+                 5             6             7             8
+   1    0.00815607    0.63819767    0.00008844    0.00376676
+   2    0.63819764    0.00815606    0.00376676    0.00008844
+   3    0.78278166    0.00301430    0.48478815    0.00012735
+   4    0.00301430    0.78278167    0.00012735    0.48478815
+   5    0.00000000    0.03633124    0.00003696    0.00359734
+   6    0.03633124    0.00000000    0.00359734    0.00003696
+   7    0.00003696    0.00359734    0.00000000    0.00005888
+   8    0.00359734    0.00003696    0.00005888    0.00000000
+   9    0.48389593    0.00011828    0.00135145    0.00040204
+  10    0.00011828    0.48389593    0.00040204    0.00135145
+  11    0.00290086    0.01151782    0.00030565    0.00139599
+  12    0.01151782    0.00290085    0.00139599    0.00030565
+  13    0.00296276    0.00004364    0.00011609    0.00061607
+  14    0.00004364    0.00296276    0.00061607    0.00011609
+  15    0.01066202    0.00967404    0.00001574    0.00005479
+  16    0.00967404    0.01066202    0.00005479    0.00001574
+  17    0.00017351    0.00001226    0.00000687    0.00001030
+  18    0.00001226    0.00017351    0.00001030    0.00000687
+  19    0.00015475    0.00010520    0.00000938    0.00003585
+  20    0.00010520    0.00015475    0.00003585    0.00000938
+
+                 9            10            11            12
+   1    0.00375741    0.00008372    0.00823581    0.59256542
+   2    0.00008372    0.00375741    0.59256548    0.00823579
+   3    0.00003498    0.00364337    0.01241636    0.00331647
+   4    0.00364337    0.00003498    0.00331649    0.01241636
+   5    0.48389593    0.00011828    0.00290086    0.01151782
+   6    0.00011828    0.48389593    0.01151782    0.00290085
+   7    0.00135145    0.00040204    0.00030565    0.00139599
+   8    0.00040204    0.00135145    0.00139599    0.00030565
+   9    0.00000000    0.00006356    0.00149327    0.00028383
+  10    0.00006356    0.00000000    0.00028383    0.00149327
+  11    0.00149327    0.00028383    0.00000000    0.00694599
+  12    0.00028383    0.00149327    0.00694599    0.00000000
+  13    0.00006339    0.00002019    0.48355335    0.00000051
+  14    0.00002019    0.00006339    0.00000051    0.48355334
+  15    0.00023048    0.00006490    0.85868684    0.01002059
+  16    0.00006490    0.00023048    0.01002060    0.85868696
+  17    0.00141263    0.00000793    0.00013502    0.00000039
+  18    0.00000793    0.00141263    0.00000039    0.00013502
+  19    0.00005374    0.00002629    0.00017822    0.00000018
+  20    0.00002629    0.00005374    0.00000018    0.00017822
+
+                13            14            15            16
+   1    0.00002145    0.00032062    0.01079117    0.02807429
+   2    0.00032062    0.00002145    0.02807432    0.01079115
+   3    0.00024910    0.00102377    0.00822100    0.01206669
+   4    0.00102377    0.00024910    0.01206669    0.00822100
+   5    0.00296276    0.00004364    0.01066202    0.00967404
+   6    0.00004364    0.00296276    0.00967404    0.01066202
+   7    0.00011609    0.00061607    0.00001574    0.00005479
+   8    0.00061607    0.00011609    0.00005479    0.00001574
+   9    0.00006339    0.00002019    0.00023048    0.00006490
+  10    0.00002019    0.00006339    0.00006490    0.00023048
+  11    0.48355335    0.00000051    0.85868684    0.01002060
+  12    0.00000051    0.48355334    0.01002059    0.85868696
+  13    0.00000000    0.00000016    0.00006365    0.00000027
+  14    0.00000016    0.00000000    0.00000027    0.00006365
+  15    0.00006365    0.00000027    0.00000000    0.01353161
+  16    0.00000027    0.00006365    0.01353161    0.00000000
+  17    0.00597155    0.00000001    0.48673146    0.00000020
+  18    0.00000001    0.00597155    0.00000020    0.48673146
+  19    0.00196975    0.00000002    0.48721476    0.00000060
+  20    0.00000002    0.00196975    0.00000060    0.48721476
+
+                17            18            19            20
+   1    0.00000358    0.00221994    0.00001538    0.00561490
+   2    0.00221994    0.00000358    0.00561490    0.00001538
+   3    0.00005386    0.00006235    0.00000902    0.00022908
+   4    0.00006235    0.00005386    0.00022908    0.00000902
+   5    0.00017351    0.00001226    0.00015475    0.00010520
+   6    0.00001226    0.00017351    0.00010520    0.00015475
+   7    0.00000687    0.00001030    0.00000938    0.00003585
+   8    0.00001030    0.00000687    0.00003585    0.00000938
+   9    0.00141263    0.00000793    0.00005374    0.00002629
+  10    0.00000793    0.00141263    0.00002629    0.00005374
+  11    0.00013502    0.00000039    0.00017822    0.00000018
+  12    0.00000039    0.00013502    0.00000018    0.00017822
+  13    0.00597155    0.00000001    0.00196975    0.00000002
+  14    0.00000001    0.00597155    0.00000002    0.00196975
+  15    0.48673146    0.00000020    0.48721476    0.00000060
+  16    0.00000020    0.48673146    0.00000060    0.48721476
+  17    0.00000000    0.00000001    0.00003136    0.00000000
+  18    0.00000001    0.00000000    0.00000000    0.00003136
+  19    0.00003136    0.00000000    0.00000000    0.00000023
+  20    0.00000000    0.00003136    0.00000023    0.00000000
+
+Vi: 20, 5
+             1             2             3             4             5
+    0.85968581    0.85968580    0.92431485    0.92431478    0.92332778
+             6             7             8             9            10
+    0.92332785    0.25205929    0.25205929    0.25207654    0.25207655
+            11            12            13            14            15
+    0.94475175    0.94475183    0.25071831    0.25071832    0.84700706
+            16            17            18            19            20
+    0.84700711    0.25681083    0.25681084    0.25758094    0.25758094
+Vc: 20, 5
+             1             2             3             4             5
+    0.07867262    0.07867262    0.07968150    0.07968150    0.07967878
+             6             7             8             9            10
+    0.07967878    0.00000000    0.00000000    0.00000000    0.00000000
+            11            12            13            14            15
+    0.07928739    0.07928739    0.00000000    0.00000000    0.07932259
+            16            17            18            19            20
+    0.07932259    0.00000000    0.00000000    0.00000000    0.00000000
+end Nalewajski-Mrozek analysis
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 296.934 MB 
+
+end results
+timing: 0.01000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (100.0%)
+memory: 296.868 MB 
+
+end scf
+timing: 57.90000s wall, 111.24000s user + 0.25000s system = 111.49000s CPU (192.6%)
+memory: 296.813 MB 
+
+begin el-stat-prop
+dipoles (in std-frame) [total, electrons contribution]: 3, 5
+           p_x           p_y           p_z
+    0.00000370   -0.00000026    0.00000000
+dipole (in inp-frame) [nuclei contribution]: 3, 5
+           p_x           p_y           p_z
+   -0.00000000    0.00000000    0.00000000
+dipole (in inp-frame) [electrons contribution]: 3, 5
+           p_x           p_y           p_z
+    0.00000370   -0.00000023    0.00000000
+dipole (in inp-frame) [total]: 3, 5
+           p_x           p_y           p_z
+    0.00000370   -0.00000023    0.00000000
+quadrupole (raw, in inp-frame) [nuclei contribution]: 6, 5
+       rawQ_xx       rawQ_xy       rawQ_xz       rawQ_yy       rawQ_yz
+ 1496.88398714   11.45800370    0.00000000  244.87543635    0.00000000
+       rawQ_zz
+    0.00000000
+quadrupole (raw, in inp-frame) [electrons contribution]: 6, 5
+       rawQ_xx       rawQ_xy       rawQ_xz       rawQ_yy       rawQ_yz
+-1503.35536561  -10.66628184   -0.00000000 -276.95705838    0.00000000
+       rawQ_zz
+  -42.01987572
+quadrupole (raw, in inp-frame) [total]: 6, 5
+       rawQ_xx       rawQ_xy       rawQ_xz       rawQ_yy       rawQ_yz
+   -6.47137848    0.79172186   -0.00000000  -32.08162204    0.00000000
+       rawQ_zz
+  -42.01987572
+quadrupole (traceless, in inp-frame) [total]: 6, 5
+          Q_xx          Q_xy          Q_xz          Q_yy          Q_yz
+   61.15874081    2.37516558   -0.00000001  -15.67198988    0.00000000
+          Q_zz
+  -45.48675093
+end el-stat-prop
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 296.813 MB 
+
+integral cache searches:     6.00000000
+integral cache hit ratio:     0.33333333
+integral cache searches:     1.00000000
+integral cache hit ratio:     1.00000000
+termination: normal
+end niedoida
+timing: 58.14000s wall, 111.46000s user + 0.26000s system = 111.72000s CPU (192.2%)
+memory: 9.26949 MB 
+

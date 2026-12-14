@@ -143,6 +143,14 @@ class NormalisesymTest:
         ref = ["A'", "A''"]
         assert list(map(sym, labels)) == ref
 
+    def test_normalisesym_niedoida(self) -> None:
+        from cclib.parser.niedoidaparser import Niedoida
+
+        sym = Niedoida(io.StringIO("dummyfile")).normalisesym
+        labels = ["ag", "b1u", "a'", "e''"]
+        ref = ["Ag", "B1u", "A'", "E''"]
+        assert list(map(sym, labels)) == ref
+
     def test_normalisesym_psi4(self) -> None:
         from cclib.parser.psi4parser import Psi4
 

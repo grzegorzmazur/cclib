@@ -1,0 +1,11 @@
+title: water HF/STO-3G geometry optimization
+run_type: geometry_optimization
+theory: hf
+basis_set: sto-3g
+units:
+  length: angstrom
+  energy: hartree
+atoms:
+ - O 0.0000 0.0000 0.1141
+ - H 0.0000 0.7803 -0.4563
+ - H 0.0000 -0.7803 -0.4563
