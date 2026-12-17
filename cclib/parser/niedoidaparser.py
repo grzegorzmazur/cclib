@@ -43,6 +43,7 @@ _TD_METHODS = {
     "restricted tdks tda": "TDA",
     "restricted tdks dressed tda": "dressed TDA",
     "restricted tdks rpa": "TD-DFT",
+    "restricted tdhf": "RPA",
 }
 
 # Number of basis functions in a shell of angular momentum l.
@@ -146,22 +147,27 @@ class Niedoida(logfileparser.Logfile):
         self.step_scf = None
 
         # excited states: per multiplicity block, then all states together
-        self.td_states = []  # (energy, osc, sym, secs)
+        self.td_states = []  # (energy, osc, sym, secs, transition dipole)
         self.td_energies = []
         self.td_syms = []
         self.td_secs = []
         self.td_oscs = []
+        self.td_dips = []
 
     def after_parsing(self):
         super().after_parsing()
 
         if self.td_states:
             self.td_states.sort(key=lambda state: state[0])
-            energies, oscs, syms, secs = zip(*self.td_states)
+            energies, oscs, syms, secs, dips = zip(*self.td_states)
             self.set_attribute("etenergies", list(energies))
             self.set_attribute("etoscs", list(oscs))
             self.set_attribute("etsyms", list(syms))
             self.set_attribute("etsecs", list(secs))
+            if any(dip is not None for dip in dips):
+                self.set_attribute(
+                    "etdips", numpy.array([dip if dip is not None else [0.0] * 3 for dip in dips])
+                )
 
         if hasattr(self, "moenergies"):
             self.set_attribute("nmo", len(self.moenergies[0]))
@@ -235,8 +241,12 @@ class Niedoida(logfileparser.Logfile):
             sym = self.td_syms[i] if i < len(self.td_syms) else "?"
             secs = self.td_secs[i] if i < len(self.td_secs) else []
             osc = self.td_oscs[i] if i < len(self.td_oscs) else 0.0
-            self.td_states.append((energy, osc, f"{multiplicity}-{self.normalisesym(sym)}", secs))
+            dip = self.td_dips[i] if i < len(self.td_dips) else None
+            self.td_states.append(
+                (energy, osc, f"{multiplicity}-{self.normalisesym(sym)}", secs, dip)
+            )
         self.td_energies, self.td_syms, self.td_secs, self.td_oscs = [], [], [], []
+        self.td_dips = []
 
     # ------------------------------------------------------------------
 
@@ -439,6 +449,9 @@ class Niedoida(logfileparser.Logfile):
                 self.td_secs.append(secs)
             elif key == "oscillator_strength":
                 self.td_oscs = self._read_vector(inputfile, value)[1]
+            elif key == "ground state -> excited states transition dipole moments":
+                # in atomic units (e bohr); zero for triplets
+                self.td_dips = self._read_matrix(inputfile, value)[2]
 
     def _extract_scf_convergence(self, key, value):
         """Collect the convergence targets and values of the current SCF."""
