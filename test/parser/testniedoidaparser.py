@@ -116,6 +116,35 @@ def test_geometry_optimization_default_target(tmp_path) -> None:
     assert ccread(str(log)).geotargets.tolist() == [1e-3]
 
 
+@pytest.mark.parametrize(
+    "status, converged",
+    [
+        # TAO, before niedoida commit d1c4986
+        ("absolute tolerance criterium satisfied", True),
+        # DL-FIND
+        ("converged", True),
+        ("not converged: maximum number of steps reached", False),
+    ],
+)
+def test_geometry_optimization_status(tmp_path, status, converged) -> None:
+    """optdone follows the status printed by the optimiser."""
+    text = (DATADIR / "water_hf_gopt.log").read_text()
+    old = "status: absolute tolerance criterium satisfied\n"
+    assert text.count(old) == 1
+    log = tmp_path / "status.log"
+    log.write_text(text.replace(old, f"status: {status}\n"))
+    data = ccread(str(log), optdone_as_list=True)
+    nsteps = 6
+    assert len(data.optstatus) == nsteps
+    if converged:
+        assert data.optstatus[-1] == data.OPT_DONE
+        assert data.optdone == [nsteps - 1]
+    else:
+        assert data.optstatus[-1] == data.OPT_UNCONVERGED
+        assert data.optdone == []
+    assert ccread(str(log)).optdone is converged
+
+
 def test_energy_unit_ev() -> None:
     """total_energy is printed in eV when the input asks for it."""
     in_ev = ccread(str(DATADIR / "water_hf_ev.log"))

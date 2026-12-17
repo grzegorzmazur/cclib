@@ -420,7 +420,12 @@ class Niedoida(logfileparser.Logfile):
                 # dE/dx in hartree/bohr, in the frame of atomcoords
                 self.append_attribute("grads", self._read_matrix(inputfile, value)[2])
             elif key == "status":
-                self.opt_converged = "satisfied" in value and "NOT" not in value
+                # "converged" or "not converged: <reason>" since the DL-FIND
+                # optimiser (niedoida commit d1c4986); before, TAO's reason,
+                # e.g. "absolute tolerance criterium satisfied"
+                self.opt_converged = value.split(":")[0].strip() == "converged" or (
+                    "satisfied" in value and "NOT" not in value
+                )
 
         # ---- SCF ---------------------------------------------------------
         elif self._step_scf():
