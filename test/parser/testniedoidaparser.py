@@ -148,3 +148,94 @@ def test_dipole_moment() -> None:
     # the origin of atomcoords is the centre of nuclear charge
     centre = (data.atomnos[:, None] * data.atomcoords[-1]).sum(axis=0)
     assert numpy.abs(centre).max() < 1e-4
+
+
+# The excited states of an unrestricted TDHF job (NH2, UHF/6-31G), cut down
+# to two states, with the de-excitation amplitudes of another job added.
+UNRESTRICTED_TD = """\
+begin niedoida
+begin job info
+multiplicity: 2
+end job info
+begin excited states
+begin unrestricted tdhf
+begin rpa davidson diagonalization
+iteration: 0
+eigenvalues: 2, 5
+             1             2
+    0.09679483    0.29868700
+end rpa davidson diagonalization
+end unrestricted tdhf
+energies: 2, 5
+             1             2
+    0.07643151    0.28413268
+energies (eV): 2, 5
+             1             2
+    2.07980721    7.73164369
+deexcitation weights: 2, 5
+             1             2
+    0.00067111    0.00041527
+ground state S^2:     0.75683474
+S^2: 2, 5
+             1             2
+    0.75826139    0.75968847
+state: 1
+energy (eV):     2.07980721
+symmetry: A1
+beta coefficients: 2, 5
+          4->5         4->10
+    0.98890015    0.14751083
+state: 2
+energy (eV):     7.73164369
+symmetry: B1
+alpha coefficients: 1, 5
+          4->7
+    0.08359416
+beta coefficients: 2, 5
+          3->5         3->10
+   -0.98864665   -0.12403026
+alpha deexcitation coefficients: 1, 5
+          4<-7
+   -0.05591877
+ground state -> excited states transition dipole moments: 2x3, 4
+                 1             2             3
+   1    0.31373364   -0.00000000   -0.00000000
+   2   -0.00000000    0.00000000   -0.00000000
+
+oscillator_strength: 2, 5
+             1             2
+    0.00501537    0.00000000
+end excited states
+termination: normal
+end niedoida
+"""
+
+
+def test_unrestricted_excited_states() -> None:
+    data = Niedoida(io.StringIO(UNRESTRICTED_TD)).parse()
+    assert data.metadata["excited_states_method"] == "RPA"
+    assert data.etenergies == pytest.approx(
+        convertor(numpy.array([0.07643151, 0.28413268]), "hartree", "wavenumber")
+    )
+    assert data.etoscs.tolist() == [0.00501537, 0.0]
+    assert data.etdips[0].tolist() == [0.31373364, 0.0, 0.0]
+    # the alpha (0) and beta (1) amplitudes of each state, without the
+    # de-excitation ones
+    assert data.etsecs == [
+        [[(3, 1), (4, 1), 0.98890015], [(3, 1), (9, 1), 0.14751083]],
+        [
+            [(3, 0), (6, 0), 0.08359416],
+            [(2, 1), (4, 1), -0.98864665],
+            [(2, 1), (9, 1), -0.12403026],
+        ],
+    ]
+    # spin labelled with sqrt(1 + 4<S^2>), as Gaussian does
+    assert data.etsyms == ["2.008-A1", "2.010-B1"]
+
+
+def test_unrestricted_excited_states_without_s2() -> None:
+    """Without <S^2>, the states get the multiplicity of the reference."""
+    s2 = "S^2: 2, 5\n             1             2\n    0.75826139    0.75968847\n"
+    assert s2 in UNRESTRICTED_TD
+    data = Niedoida(io.StringIO(UNRESTRICTED_TD.replace(s2, ""))).parse()
+    assert data.etsyms == ["Doublet-A1", "Doublet-B1"]

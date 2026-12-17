@@ -44,7 +44,13 @@ _TD_METHODS = {
     "restricted tdks dressed tda": "dressed TDA",
     "restricted tdks rpa": "TD-DFT",
     "restricted tdhf": "RPA",
+    "unrestricted cis": "CIS",
+    "unrestricted tdks tda": "TDA",
+    "unrestricted tdks rpa": "TD-DFT",
+    "unrestricted tdhf": "RPA",
 }
+
+_MULTIPLICITIES = {1: "Singlet", 2: "Doublet", 3: "Triplet", 4: "Quartet", 5: "Quintet"}
 
 # Number of basis functions in a shell of angular momentum l.
 _SHELL_L = {"S": 0, "P": 1, "D": 2, "F": 3, "G": 4, "H": 5, "I": 6}
@@ -153,6 +159,7 @@ class Niedoida(logfileparser.Logfile):
         self.td_secs = []
         self.td_oscs = []
         self.td_dips = []
+        self.td_s2 = []  # <S^2> of unrestricted states
 
     def after_parsing(self):
         super().after_parsing()
@@ -235,9 +242,9 @@ class Niedoida(logfileparser.Logfile):
             return utils.convertor(value, "eV", "hartree")
         return value
 
-    def _end_td_block(self, multiplicity):
-        """Combine the per-state data of one multiplicity block."""
-        for i, energy in enumerate(self.td_energies):
+    def _end_td_block(self, multiplicities):
+        """Combine the per-state data of one block, given each state's spin label."""
+        for i, (energy, multiplicity) in enumerate(zip(self.td_energies, multiplicities)):
             sym = self.td_syms[i] if i < len(self.td_syms) else "?"
             secs = self.td_secs[i] if i < len(self.td_secs) else []
             osc = self.td_oscs[i] if i < len(self.td_oscs) else 0.0
@@ -246,7 +253,19 @@ class Niedoida(logfileparser.Logfile):
                 (energy, osc, f"{multiplicity}-{self.normalisesym(sym)}", secs, dip)
             )
         self.td_energies, self.td_syms, self.td_secs, self.td_oscs = [], [], [], []
-        self.td_dips = []
+        self.td_dips, self.td_s2 = [], []
+
+    def _unrestricted_spin_labels(self):
+        """Spin labels of unrestricted states, which are not spin eigenstates.
+
+        Like Gaussian, label each state with sqrt(1 + 4<S^2>), the
+        multiplicity 2S + 1 for which S(S + 1) = <S^2> (2.009 for a slightly
+        contaminated doublet); without <S^2>, with the reference multiplicity.
+        """
+        if len(self.td_s2) == len(self.td_energies):
+            return [f"{numpy.sqrt(1.0 + 4.0 * s2):.3f}" for s2 in self.td_s2]
+        mult = getattr(self, "mult", None)
+        return [_MULTIPLICITIES.get(mult, "???")] * len(self.td_energies)
 
     # ------------------------------------------------------------------
 
@@ -272,7 +291,11 @@ class Niedoida(logfileparser.Logfile):
                 self.sections.pop()
                 self.last_ended = name
                 if name in ("singlet states", "triplet states"):
-                    self._end_td_block(name.split()[0].capitalize())
+                    self._end_td_block([name.split()[0].capitalize()] * len(self.td_energies))
+                elif name == "excited states" and self.td_energies:
+                    # unrestricted states; restricted ones are in the
+                    # singlet and triplet blocks, already combined
+                    self._end_td_block(self._unrestricted_spin_labels())
                 elif name == "scf" and self._in("energy gradient"):
                     self.step_scf = (numpy.array(self.scfvalues_current), self.scftargets_current)
                 elif name == "scf" and not self._auxiliary() and not self._final_scf():
@@ -451,6 +474,33 @@ class Niedoida(logfileparser.Logfile):
                 self.td_oscs = self._read_vector(inputfile, value)[1]
             elif key == "ground state -> excited states transition dipole moments":
                 # in atomic units (e bohr); zero for triplets
+                self.td_dips = self._read_matrix(inputfile, value)[2]
+
+        elif self.sections and self.sections[-1] == "excited states":
+            # unrestricted states, printed after the section of the method;
+            # as for restricted ones, the de-excitation amplitudes of RPA
+            # ("<occupied><-<virtual>") are not read
+            if key == "energies":
+                self.td_energies = self._read_vector(inputfile, value)[1]
+            elif key == "S^2":
+                self.td_s2 = self._read_vector(inputfile, value)[1]
+            elif key == "state":
+                # a state may have only alpha or only beta amplitudes
+                self.td_secs.append([])
+            elif key == "symmetry":
+                self.td_syms.append(value)
+            elif key in ("alpha coefficients", "beta coefficients"):
+                # labels are "<occupied>-><virtual>" in the MOs of that
+                # spin, counted from 1
+                spin = 0 if key.startswith("alpha") else 1
+                labels, coeffs = self._read_vector(inputfile, value)
+                for label, c in zip(labels, coeffs):
+                    occ, virt = (int(x) - 1 for x in label.split("->"))
+                    self.td_secs[-1].append([(occ, spin), (virt, spin), c])
+            elif key == "oscillator_strength":
+                self.td_oscs = self._read_vector(inputfile, value)[1]
+            elif key == "ground state -> excited states transition dipole moments":
+                # in atomic units (e bohr)
                 self.td_dips = self._read_matrix(inputfile, value)[2]
 
     def _extract_scf_convergence(self, key, value):
