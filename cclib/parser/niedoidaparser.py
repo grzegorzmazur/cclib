@@ -152,6 +152,10 @@ class Niedoida(logfileparser.Logfile):
         # line search) replaces it first
         self.step_scf = None
 
+        # the symmetry group of the molecule, as given by the current
+        # symmetry section when it differs from the finite group used
+        self.symmetry_detected = None
+
         # excited states: per multiplicity block, then all states together
         self.td_states = []  # (energy, osc, sym, secs, transition dipole)
         self.td_energies = []
@@ -280,6 +284,8 @@ class Niedoida(logfileparser.Logfile):
             self.sections.append(name)
             if name in _TD_METHODS:
                 self.metadata["excited_states_method"] = _TD_METHODS[name]
+            elif name == "symmetry":
+                self.symmetry_detected = None
             elif name == "scf" and (not self._auxiliary() or self._step_scf()):
                 self.scfvalues_current = []
                 self.scftargets_current = []
@@ -352,9 +358,15 @@ class Niedoida(logfileparser.Logfile):
                 self.energy_unit = value.lower()
 
         # ---- symmetry ----------------------------------------------------
+        # One section per geometry.  "detected_group" (written when the
+        # input's symmetry_group lowers the symmetry) and "group" (written for
+        # the infinite groups of linear molecules and atoms) come before
+        # "finite_group", the group the orbitals and states are labelled in.
+        elif self._in("symmetry") and key in ("detected_group", "group"):
+            if self.symmetry_detected is None:
+                self.symmetry_detected = value.lower()
         elif self._in("symmetry") and key == "finite_group":
-            # the orbitals and states are labelled in this group
-            self.metadata["symmetry_detected"] = value.lower()
+            self.metadata["symmetry_detected"] = self.symmetry_detected or value.lower()
             self.metadata["symmetry_used"] = value.lower()
 
         # ---- orbital basis set (not the auxiliary ones) -----------------

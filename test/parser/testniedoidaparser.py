@@ -240,6 +240,47 @@ end niedoida
 """
 
 
+@pytest.mark.parametrize(
+    "keys, detected, used",
+    [
+        # the symmetry of the molecule
+        ("finite_group: C2h\n", "c2h", "c2h"),
+        # a lower symmetry requested with the input's symmetry_group
+        ("detected_group: C2h\nfinite_group: Cs\n", "c2h", "cs"),
+        # a linear molecule: the orbitals are labelled in a finite subgroup
+        ("group: D*h\nrank: inf\nfinite_group: D4h\n", "d*h", "d4h"),
+        # an atom lowered to D*h
+        ("detected_group: Kh\ngroup: D*h\nrank: inf\nfinite_group: D4h\n", "kh", "d4h"),
+    ],
+)
+def test_symmetry_groups(tmp_path, keys, detected, used) -> None:
+    """The group of the molecule is detected, the finite group is used."""
+    text = (DATADIR / "dvb_sp.log").read_text()
+    old = "finite_group: C2h\n"
+    assert text.count(old) == 1
+    log = tmp_path / "symmetry.log"
+    log.write_text(text.replace(old, keys))
+    data = ccread(str(log))
+    assert data.metadata["symmetry_detected"] == detected
+    assert data.metadata["symmetry_used"] == used
+
+
+def test_symmetry_groups_optimization(tmp_path) -> None:
+    """Each geometry has a symmetry section; the last one counts.
+
+    Optimised in a lower symmetry, the molecule may start with a higher one,
+    which only the first section gives as detected_group.
+    """
+    text = (DATADIR / "water_hf_gopt.log").read_text()
+    old = "finite_group: C2v\n"
+    assert text.count(old) > 1
+    log = tmp_path / "symmetry.log"
+    log.write_text(text.replace(old, "detected_group: D3h\n" + old, 1))
+    data = ccread(str(log))
+    assert data.metadata["symmetry_detected"] == "c2v"
+    assert data.metadata["symmetry_used"] == "c2v"
+
+
 def test_unrestricted_excited_states() -> None:
     data = Niedoida(io.StringIO(UNRESTRICTED_TD)).parse()
     assert data.metadata["excited_states_method"] == "RPA"
