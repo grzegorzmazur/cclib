@@ -309,3 +309,99 @@ def test_unrestricted_excited_states_without_s2() -> None:
     assert s2 in UNRESTRICTED_TD
     data = Niedoida(io.StringIO(UNRESTRICTED_TD.replace(s2, ""))).parse()
     assert data.etsyms == ["Doublet-A1", "Doublet-B1"]
+
+
+# The singlet states of a dressed TDA job (butadiene, B3LYP/6-31G), cut down
+# to two states, their largest amplitudes and the last dressing iteration.
+# Dressing moves the Ag state below the Bu one.
+DRESSED_TD = """\
+begin niedoida
+begin job info
+multiplicity: 1
+end job info
+begin singlet states
+begin restricted tdks tda
+end restricted tdks tda
+energies: 2, 5
+             1             2
+    0.24665231    0.26494009
+energies (eV): 2, 5
+             1             2
+    6.71175095    7.20938654
+state: 1
+energy (eV):     6.71175095
+symmetry: Bu
+coefficients: 2, 5
+        14->17        15->16
+   -0.16834126    0.95943898
+state: 2
+energy (eV):     7.20938654
+symmetry: Ag
+coefficients: 2, 5
+        14->16        15->17
+    0.72074305   -0.69241210
+ground state -> excited states transition dipole moments: 2x3, 4
+                 1             2             3
+   1   -2.49328168   -0.29955818    0.00000000
+   2    0.00000000    0.00000000   -0.00000000
+
+begin dress construction
+state to dress: 2
+dressed with double excitation: 15->16,15->16
+end dress construction
+dress iteration: 0
+begin restricted tdks dressed tda
+dressed state: 1
+end restricted tdks dressed tda
+@FINAL@max energy change:     0.00005872
+dressing converged: 1
+@FINAL@oscillator_strength: 2, 5
+             1             2
+    0.00000000    1.03695908
+end singlet states
+termination: normal
+end niedoida
+""".replace(
+    "@FINAL@",
+    """\
+energies: 2, 5
+             1             2
+    0.20373597    0.24665231
+energies (eV): 2, 5
+             1             2
+    5.54393785    6.71175095
+state: 1
+energy (eV):     5.54393785
+symmetry: Ag
+coefficients: 2, 5
+        14->16        15->17
+   -0.73518717    0.67708508
+state: 2
+energy (eV):     6.71175095
+symmetry: Bu
+coefficients: 2, 5
+        14->17        15->16
+   -0.16834109    0.95943921
+ground state -> excited states transition dipole moments: 2x3, 4
+                 1             2             3
+   1    0.00000063   -0.00000017   -0.00000005
+   2   -2.49328368   -0.29955909    0.00000000
+
+""",
+)
+
+
+def test_dressed_excited_states() -> None:
+    """The states are printed once per dressing iteration; the last ones count."""
+    data = Niedoida(io.StringIO(DRESSED_TD)).parse()
+    assert data.metadata["excited_states_method"] == "dressed TDA"
+    assert data.etenergies == pytest.approx(
+        convertor(numpy.array([0.20373597, 0.24665231]), "hartree", "wavenumber")
+    )
+    assert data.etsyms == ["Singlet-Ag", "Singlet-Bu"]
+    assert data.etsecs == [
+        [[(13, 0), (15, 0), -0.73518717], [(14, 0), (16, 0), 0.67708508]],
+        [[(13, 0), (16, 0), -0.16834109], [(14, 0), (15, 0), 0.95943921]],
+    ]
+    assert data.etoscs.tolist() == [0.0, 1.03695908]
+    assert data.etdips[1].tolist() == [-2.49328368, -0.29955909, 0.0]

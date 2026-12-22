@@ -158,12 +158,7 @@ class Niedoida(logfileparser.Logfile):
 
         # excited states: per multiplicity block, then all states together
         self.td_states = []  # (energy, osc, sym, secs, transition dipole)
-        self.td_energies = []
-        self.td_syms = []
-        self.td_secs = []
-        self.td_oscs = []
-        self.td_dips = []
-        self.td_s2 = []  # <S^2> of unrestricted states
+        self._start_td_block()
 
     def after_parsing(self):
         super().after_parsing()
@@ -246,6 +241,20 @@ class Niedoida(logfileparser.Logfile):
             return utils.convertor(value, "eV", "hartree")
         return value
 
+    def _start_td_block(self):
+        """Forget the per-state data read so far, if not combined yet.
+
+        A block starts with its energies.  A dressed CIS or TDA job prints
+        one for the undressed states, one per dressing iteration and one for
+        the final states, all in the same section; only the last one counts.
+        """
+        self.td_energies = []
+        self.td_syms = []
+        self.td_secs = []
+        self.td_oscs = []
+        self.td_dips = []
+        self.td_s2 = []  # <S^2> of unrestricted states
+
     def _end_td_block(self, multiplicities):
         """Combine the per-state data of one block, given each state's spin label."""
         for i, (energy, multiplicity) in enumerate(zip(self.td_energies, multiplicities)):
@@ -256,8 +265,7 @@ class Niedoida(logfileparser.Logfile):
             self.td_states.append(
                 (energy, osc, f"{multiplicity}-{self.normalisesym(sym)}", secs, dip)
             )
-        self.td_energies, self.td_syms, self.td_secs, self.td_oscs = [], [], [], []
-        self.td_dips, self.td_s2 = [], []
+        self._start_td_block()
 
     def _unrestricted_spin_labels(self):
         """Spin labels of unrestricted states, which are not spin eigenstates.
@@ -476,6 +484,7 @@ class Niedoida(logfileparser.Logfile):
         # ---- excited states ----------------------------------------------
         elif (self._in("singlet states") or self._in("triplet states")) and not self._in("NTO"):
             if key == "energies":
+                self._start_td_block()
                 self.td_energies = self._read_vector(inputfile, value)[1]
             elif key == "symmetry":
                 self.td_syms.append(value)
@@ -498,6 +507,7 @@ class Niedoida(logfileparser.Logfile):
             # as for restricted ones, the de-excitation amplitudes of RPA
             # ("<occupied><-<virtual>") are not read
             if key == "energies":
+                self._start_td_block()
                 self.td_energies = self._read_vector(inputfile, value)[1]
             elif key == "S^2":
                 self.td_s2 = self._read_vector(inputfile, value)[1]
