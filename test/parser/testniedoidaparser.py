@@ -405,3 +405,125 @@ def test_dressed_excited_states() -> None:
     ]
     assert data.etoscs.tolist() == [0.0, 1.03695908]
     assert data.etdips[1].tolist() == [-2.49328368, -0.29955909, 0.0]
+
+
+# The singlet states of a linear dressed TDHF job (HNO, RHF/6-31G), cut down
+# to two states before dressing and three after it.  The second dressed state
+# is the double excitation: no single excitation is large enough to print.
+DRESSED_RPA = """\
+begin niedoida
+begin job info
+multiplicity: 1
+end job info
+begin singlet states
+begin restricted tdhf
+end restricted tdhf
+energies: 2, 5
+             1             2
+    0.05077508    0.25753835
+deexcitation weights: 2, 5
+             1             2
+    0.05739729    0.01467602
+state: 1
+energy (eV):     1.38166035
+symmetry: A"
+coefficients: 2, 5
+          5->9          8->9
+    0.08745358    1.01697218
+deexcitation coefficients: 1, 5
+          8<-9
+   -0.22579702
+state: 2
+energy (eV):     7.00797518
+symmetry: A"
+coefficients: 2, 5
+          3->9          6->9
+    0.07045637    0.99464018
+deexcitation coefficients: 3, 5
+          6<-9         7<-11         7<-13
+   -0.05274281   -0.07378173    0.05227648
+ground state -> excited states transition dipole moments: 2x3, 4
+                 1             2             3
+   1   -0.00000000    0.00000000   -0.11326591
+   2    0.00000000    0.00000000   -0.07101553
+
+state of the single excitation: 1
+its weight in that state:     0.98324811
+dressed with double excitation: 8->9,8->9
+energy of the double excitation:     0.10155017
+begin restricted dressed tdhf
+end restricted dressed tdhf
+energies: 3, 5
+             1             2             3
+    0.05077508    0.10134590    0.25753835
+deexcitation weights: 3, 5
+             1             2             3
+    0.05739729    0.00000418    0.01467602
+double excitation weights: 3, 5
+             1             2             3
+    0.00000000    0.99956806    0.00000000
+state: 1
+energy (eV):     1.38166035
+symmetry: A"
+coefficients: 2, 5
+          5->9          8->9
+    0.08745358    1.01697218
+deexcitation coefficients: 1, 5
+          8<-9
+   -0.22579702
+state: 2
+energy (eV):     2.75776223
+symmetry: A'
+coefficients: 0, 1
+double excitation coefficients: 1, 5
+     8->9,8->9
+   -0.99978401
+state: 3
+energy (eV):     7.00797518
+symmetry: A"
+coefficients: 2, 5
+          3->9          6->9
+    0.07045637    0.99464018
+deexcitation coefficients: 3, 5
+          6<-9         7<-11         7<-13
+   -0.05274281   -0.07378173    0.05227648
+ground state -> excited states transition dipole moments: 3x3, 4
+                 1             2             3
+   1   -0.00000000    0.00000000   -0.11326591
+   2    0.00955885   -0.00321064    0.00000000
+   3   -0.00000000    0.00000000   -0.07101553
+
+oscillator_strength: 3, 5
+             1             2             3
+    0.00043427    0.00000687    0.00086588
+end singlet states
+termination: normal
+end niedoida
+"""
+
+
+def test_dressed_rpa_excited_states() -> None:
+    """A state made of a double excitation has no single excitations."""
+    data = Niedoida(io.StringIO(DRESSED_RPA)).parse()
+    assert data.metadata["excited_states_method"] == "dressed RPA"
+    assert data.etenergies == pytest.approx(
+        convertor(numpy.array([0.05077508, 0.10134590, 0.25753835]), "hartree", "wavenumber")
+    )
+    assert data.etsyms == ['Singlet-A"', "Singlet-A'", 'Singlet-A"']
+    # neither the de-excitation nor the double excitation amplitudes
+    assert data.etsecs == [
+        [[(4, 0), (8, 0), 0.08745358], [(7, 0), (8, 0), 1.01697218]],
+        [],
+        [[(2, 0), (8, 0), 0.07045637], [(5, 0), (8, 0), 0.99464018]],
+    ]
+    assert data.etoscs.tolist() == [0.00043427, 0.00000687, 0.00086588]
+    assert data.etdips[1].tolist() == [0.00955885, -0.00321064, 0.0]
+
+
+def test_dressed_tddft_method() -> None:
+    log = DRESSED_RPA.replace("restricted dressed tdhf", "restricted tdks dressed rpa")
+    # after the undressed TDDFT, or without it, as when the energy of the
+    # double excitation comes from the orbital energies
+    for undressed in ("restricted tdks rpa", "initial guess"):
+        data = Niedoida(io.StringIO(log.replace("restricted tdhf", undressed))).parse()
+        assert data.metadata["excited_states_method"] == "dressed TD-DFT"

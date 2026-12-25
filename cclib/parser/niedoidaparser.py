@@ -43,7 +43,9 @@ _TD_METHODS = {
     "restricted tdks tda": "TDA",
     "restricted tdks dressed tda": "dressed TDA",
     "restricted tdks rpa": "TD-DFT",
+    "restricted tdks dressed rpa": "dressed TD-DFT",
     "restricted tdhf": "RPA",
+    "restricted dressed tdhf": "dressed RPA",
     "unrestricted cis": "CIS",
     "unrestricted tdks tda": "TDA",
     "unrestricted tdks rpa": "TD-DFT",
@@ -244,9 +246,9 @@ class Niedoida(logfileparser.Logfile):
     def _start_td_block(self):
         """Forget the per-state data read so far, if not combined yet.
 
-        A block starts with its energies.  A dressed CIS or TDA job prints
-        one for the undressed states, one per dressing iteration and one for
-        the final states, all in the same section; only the last one counts.
+        A block starts with its energies.  A dressed job may print one for
+        the undressed states, one per dressing iteration and one for the
+        final states, all in the same section; only the last one counts.
         """
         self.td_energies = []
         self.td_syms = []
@@ -489,7 +491,9 @@ class Niedoida(logfileparser.Logfile):
             elif key == "symmetry":
                 self.td_syms.append(value)
             elif key == "coefficients":
-                # labels are "<occupied>-><virtual>", counted from 1
+                # labels are "<occupied>-><virtual>", counted from 1; there
+                # are none in a dressed state made of a double excitation,
+                # whose own amplitude etsecs has no form for
                 labels, coeffs = self._read_vector(inputfile, value)
                 secs = []
                 for label, c in zip(labels, coeffs):
