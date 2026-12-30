@@ -18,9 +18,9 @@ ends with a blank line.  Labels may contain spaces (molecular orbital labels
 look like ``1 - ag``), so they are cut out by column position rather than
 split on whitespace.
 
-Coordinates and gradients are printed in bohr in niedoida's standard frame,
-energies in hartree (``total_energy`` in eV when the input asks for
-``energy: ev``).
+Coordinates and gradients are printed in bohr in niedoida's standard frame, or
+in the frame of the input when it asks for ``use_input_coords``, energies in
+hartree (``total_energy`` in eV when the input asks for ``energy: ev``).
 """
 
 import datetime
@@ -296,6 +296,13 @@ class Niedoida(logfileparser.Logfile):
                 self.metadata["excited_states_method"] = _TD_METHODS[name]
             elif name == "symmetry":
                 self.symmetry_detected = None
+            elif name == "el-stat-prop":
+                # The axes (in rows) and the origin (in bohr) of the standard
+                # frame in the frame of atomcoords: the same frame, unless this
+                # section says otherwise.  The same keys elsewhere in the log
+                # refer to the coordinates of the input, not to atomcoords.
+                self.std_frame_axes = numpy.identity(3)
+                self.std_frame_origin = numpy.zeros(3)
             elif name == "scf" and (not self._auxiliary() or self._step_scf()):
                 self.scfvalues_current = []
                 self.scftargets_current = []
@@ -468,20 +475,33 @@ class Niedoida(logfileparser.Logfile):
             self.append_attribute("mpenergies", [utils.float(value)])
 
         # ---- electric properties ----------------------------------------
-        elif key == "dipoles (in std-frame) [total, electrons contribution]":
-            # The standard frame (that of atomcoords) has its origin at the
-            # centre of nuclear charge, where the nuclear contribution
-            # vanishes, so this is the total dipole about that origin, in the
-            # frame of atomcoords.  (The input-frame dipole of charged
-            # molecules is also wrong in builds before niedoida commit
-            # fd4b5ce, which shifted it by a translation in angstrom as if
-            # in bohr.)
-            dipole = numpy.array(self._read_vector(inputfile, value)[1])
-            self.set_attribute(
-                "moments",
-                [numpy.zeros(3), utils.convertor(dipole, "ebohr", "Debye")],
-                check_change=False,
-            )
+        elif self._in("el-stat-prop"):
+            if key == "rotation_to_std_frame":
+                self.std_frame_axes = numpy.array(self._read_matrix(inputfile, value)[2])
+            elif key == "translation_to_std_frame":
+                self.std_frame_origin = numpy.array(self._read_vector(inputfile, value)[1])
+            elif key == "dipoles (in std-frame) [total, electrons contribution]":
+                # The standard frame has its origin at the centre of nuclear
+                # charge, where the nuclear contribution vanishes, so this is
+                # the total dipole about that origin.  atomcoords are in the
+                # standard frame too, unless the input has use_input_coords:
+                # they are then in the frame of the input, and this section
+                # starts with the transformation r' = R (r - t) from there to
+                # the standard frame, which is undone here.  (Builds before
+                # niedoida/niedoida#169 do not print it, and their dipole with
+                # use_input_coords lacks the nuclear contribution.  The
+                # input-frame dipole of charged molecules is also wrong in
+                # builds before niedoida commit fd4b5ce, which shifted it by a
+                # translation in angstrom as if in bohr.)
+                dipole = self.std_frame_axes.T @ self._read_vector(inputfile, value)[1]
+                self.set_attribute(
+                    "moments",
+                    [
+                        utils.convertor(self.std_frame_origin, "bohr", "Angstrom"),
+                        utils.convertor(dipole, "ebohr", "Debye"),
+                    ],
+                    check_change=False,
+                )
 
         # ---- excited states ----------------------------------------------
         elif (self._in("singlet states") or self._in("triplet states")) and not self._in("NTO"):

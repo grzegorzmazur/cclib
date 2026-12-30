@@ -17,6 +17,7 @@ import pytest
 
 
 DATADIR = Path(__file__).resolve().parents[2] / "data" / "Niedoida" / "basicNiedoida18.10"
+DATADIR_26_12 = DATADIR.with_name("basicNiedoida26.12")
 
 
 def _parser():
@@ -177,6 +178,45 @@ def test_dipole_moment() -> None:
     # the origin of atomcoords is the centre of nuclear charge
     centre = (data.atomnos[:, None] * data.atomcoords[-1]).sum(axis=0)
     assert numpy.abs(centre).max() < 1e-4
+
+
+def test_dipole_moment_away_from_standard_frame() -> None:
+    """The transformation of the input to the standard frame turns nothing.
+
+    The coordinates, like the dipole, are already in the standard frame.
+    """
+    data = ccread(str(DATADIR_26_12 / "h3o_hf.log"))
+    reference, dipole = data.moments
+    assert reference.tolist() == [0.0, 0.0, 0.0]
+    printed = [-0.03804537, -0.05503204, -0.68491882]
+    assert dipole == pytest.approx(convertor(numpy.array(printed), "ebohr", "Debye"), abs=1e-6)
+
+
+def test_dipole_moment_input_coords() -> None:
+    """With use_input_coords the dipole is turned to the frame of atomcoords.
+
+    The molecule is an ion, so the dipole also depends on its origin.
+    """
+    data = ccread(str(DATADIR_26_12 / "h3o_hf_input_coords.log"))
+    reference, dipole = data.moments
+
+    # the origin is the centre of nuclear charge, here not that of atomcoords
+    centre = data.atomnos @ data.atomcoords[-1] / data.atomnos.sum()
+    assert reference == pytest.approx(centre, abs=1e-6)
+    assert numpy.abs(reference).max() > 0.1
+
+    # the log also has the dipole about the origin of the input
+    in_input_frame = convertor(numpy.array([2.53314013, -0.82113755, 0.27461447]), "ebohr", "Debye")
+    about_input_origin = dipole + data.charge * convertor(
+        convertor(reference, "Angstrom", "bohr"), "ebohr", "Debye"
+    )
+    assert about_input_origin == pytest.approx(in_input_frame, abs=1e-6)
+
+    # relative to the atoms, it is that of the calculation in the standard frame
+    standard = ccread(str(DATADIR_26_12 / "h3o_hf.log"))
+    assert (data.atomcoords[-1] - reference) @ dipole == pytest.approx(
+        standard.atomcoords[-1] @ standard.moments[1], abs=1e-5
+    )
 
 
 # The excited states of an unrestricted TDHF job (NH2, UHF/6-31G), cut down

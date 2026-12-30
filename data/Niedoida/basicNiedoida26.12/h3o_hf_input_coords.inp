@@ -1,0 +1,22 @@
+title: H3O+ HF/STO-3G, away from the standard frame
+
+run_type: single_point
+theory: hf
+basis_set: sto-3g
+use_input_coords: true
+
+properties:
+  electric:
+    dipole_in_std_frame: true
+    dipole_in_inp_frame: true
+
+units:
+  length: angstrom
+  energy: hartree
+
+charge: 1
+atoms:
+ - O 1.1000000000 -0.7000000000 0.4000000000
+ - H 1.6428991518 -0.2382007426 1.0351393208
+ - H 0.4916401412 -0.0635641862 -0.1126867826
+ - H 1.6090841120 -1.2946108439 -0.2088278174
