@@ -1,0 +1,1842 @@
+begin niedoida
+version: 26.12.0
+integral engine: OS1
+xc functionals: built-in
+begin input
+end input
+timing: 0.00000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (n/a%)
+memory: 3.08009 MB 
+
+begin job info
+job name: h3o_hf_gopt_input_coords
+job title: H3O+ HF/STO-3G optimization, away from the standard frame
+basis set: sto-3g
+charge: 1
+multiplicity: 1
+theory: HF
+run type: geometry optimization
+length unit: angstrom
+energy unit: hartree
+end job info
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.08223 MB 
+
+begin parallelization info
+number of processes: 1
+total number of threads: 1
+end parallelization info
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.08223 MB 
+
+begin symmetry
+finite_group: C1
+rank: 1
+character table: 1x1, 4
+                      C1
+         A    1.00000000
+
+largest_abelian_subgroup: C1
+rank: 1
+end symmetry
+timing: 0.21000s wall, 0.20000s user + 0.00000s system = 0.20000s CPU (95.2%)
+memory: 3.57413 MB 
+
+begin basis set
+element: O
+no_shells: 2
+type: s
+exps: 3, 5
+             1             2             3
+  130.70932000   23.80886100    6.44360830
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+type: sp
+exps: 3, 5
+             1             2             3
+    5.03315130    1.16959610    0.38038900
+coeffs: 2x3, 4
+                 1             2             3
+   1   -0.09996723    0.39951283    0.70011547
+   2    0.15591627    0.60768372    0.39195739
+
+element: H
+no_shells: 1
+type: s
+exps: 3, 5
+             1             2             3
+    3.42525091    0.62391373    0.16885540
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+element: H
+no_shells: 1
+type: s
+exps: 3, 5
+             1             2             3
+    3.42525091    0.62391373    0.16885540
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+element: H
+no_shells: 1
+type: s
+exps: 3, 5
+             1             2             3
+    3.42525091    0.62391373    0.16885540
+coeffs: 1x3, 4
+                 1             2             3
+   1    0.15432897    0.53532814    0.44463454
+
+end basis set
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.58138 MB 
+
+coordinates: 4x3, 4
+                       x             y             z
+         O    2.07869874   -1.30391103    0.71809593
+         H    3.11804811   -0.43463701    2.00310969
+         H    0.92596580   -0.15117809   -0.20786987
+         H    3.02356180   -2.45664396   -0.39684249
+
+external_charges_coords_and_charge_value: 0x4, 1
+rotation_to_std_frame: 3x3, 4
+                 1             2             3
+   1    1.00000000    0.00000000    0.00000000
+   2    0.00000000    1.00000000    0.00000000
+   3    0.00000000    0.00000000    1.00000000
+
+translation_to_std_frame: 3, 5
+             1             2             3
+    0.00000000    0.00000000    0.00000000
+begin 1-electron integrals
+begin SCF symmetry
+not used: the molecule is kept in the input frame
+end SCF symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.6324 MB 
+
+end 1-electron integrals
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.58575 MB 
+
+begin promolecule
+begin forming JK
+incremental: 0
+polarized: 1
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 19.6665 MB 
+
+begin forming JK
+incremental: 0
+polarized: 1
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 19.6681 MB 
+
+begin forming JK
+incremental: 0
+polarized: 1
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 19.6681 MB 
+
+integral cache searches:    18.00000000
+integral cache hit ratio:     0.66666667
+begin forming JK
+incremental: 0
+polarized: 1
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 18.8932 MB 
+
+begin forming JK
+incremental: 0
+polarized: 1
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 18.8937 MB 
+
+begin forming JK
+incremental: 0
+polarized: 1
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 18.8937 MB 
+
+integral cache searches:     3.00000000
+integral cache hit ratio:     0.66666667
+end promolecule
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.59358 MB 
+
+Initial guess: will be constructed from promolecular fragments
+begin Geometry optimization
+coordinate_system: cartesian
+gradient_tolerance: 4.500000e-04
+max_no_steps: 100
+begin energy gradient
+begin symmetry
+finite_group: C1
+rank: 1
+character table: 1x1, 4
+                      C1
+         A    1.00000000
+
+largest_abelian_subgroup: C1
+rank: 1
+end symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.60164 MB 
+
+begin SCF symmetry
+not used: the molecule is kept in the input frame
+end SCF symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.65298 MB 
+
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 19.6945 MB 
+
+begin scf
+target_dE: 1.000000e-06
+target_dPRMS: 1.000000e-08
+target_dPMax: 1.000000e-06
+i: 0
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 19.697 MB 
+
+E:   -89.13276693
+dE:   -89.13276693
+dPRMS:     0.01696958
+dPMax:     0.31555342
+i: 1
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 19.7017 MB 
+
+E:   -89.13761207
+dE:    -0.00484513
+dPRMS:     0.00128247
+dPMax:     0.03522935
+i: 2
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 19.7037 MB 
+
+E:   -89.13797983
+dE:    -0.00036776
+dPRMS:     0.00035169
+dPMax:     0.00459323
+i: 3
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 19.7061 MB 
+
+E:   -89.13802249
+dE:    -0.00004266
+dPRMS:     0.00015615
+dPMax:     0.00277995
+i: 4
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 19.7084 MB 
+
+E:   -89.13802452
+dE:    -0.00000204
+dPRMS:     0.00004065
+dPMax:     0.00081848
+i: 5
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 19.7108 MB 
+
+E:   -89.13802457
+dE:    -0.00000005
+dPRMS:     0.00000708
+dPMax:     0.00020915
+i: 6
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 19.7131 MB 
+
+E:   -89.13802457
+dE:    -0.00000000
+dPRMS:     0.00000005
+dPMax:     0.00000093
+i: 7
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 19.7154 MB 
+
+E:   -89.13802457
+dE:    -0.00000000
+dPRMS:     0.00000001
+dPMax:     0.00000024
+i: 8
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 19.718 MB 
+
+E:   -89.13802457
+dE:     0.00000000
+dPRMS:     0.00000000
+dPMax:     0.00000002
+scf converged: 1
+end scf
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 19.717 MB 
+
+integral cache searches:  1194.00000000
+integral cache hit ratio:     0.89949749
+end energy gradient
+timing: 0.01000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.9111 MB 
+
+geometry step: 0
+energy:   -75.33036609
+gradient norm:     0.01308368
+begin symmetry
+finite_group: C1
+rank: 1
+character table: 1x1, 4
+                      C1
+         A    1.00000000
+
+largest_abelian_subgroup: C1
+rank: 1
+end symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.9124 MB 
+
+coordinates: 4x3, 4
+                       x             y             z
+         O    2.07869874   -1.30391103    0.71809593
+         H    3.11804811   -0.43463701    2.00310969
+         H    0.92596580   -0.15117809   -0.20786987
+         H    3.02356180   -2.45664396   -0.39684249
+
+gradient: 4x3, 4
+                       x             y             z
+         O    0.00846210   -0.00608649    0.00021353
+         H   -0.00285306    0.00023757   -0.00152188
+         H   -0.00083223    0.00176697   -0.00132333
+         H   -0.00477681    0.00408195    0.00263168
+
+begin energy gradient
+begin symmetry
+finite_group: C1
+rank: 1
+character table: 1x1, 4
+                      C1
+         A    1.00000000
+
+largest_abelian_subgroup: C1
+rank: 1
+end symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.91228 MB 
+
+begin SCF symmetry
+not used: the molecule is kept in the input frame
+end SCF symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.96088 MB 
+
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 19.9994 MB 
+
+begin scf
+target_dE: 1.000000e-06
+target_dPRMS: 1.000000e-08
+target_dPMax: 1.000000e-06
+i: 0
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0016 MB 
+
+E:   -89.10915705
+dE:   -89.10915705
+dPRMS:     0.00008712
+dPMax:     0.00186791
+i: 1
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0058 MB 
+
+E:   -89.10916021
+dE:    -0.00000315
+dPRMS:     0.00002944
+dPMax:     0.00066395
+i: 2
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0083 MB 
+
+E:   -89.10916053
+dE:    -0.00000032
+dPRMS:     0.00001149
+dPMax:     0.00028288
+i: 3
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0106 MB 
+
+E:   -89.10916054
+dE:    -0.00000001
+dPRMS:     0.00000215
+dPMax:     0.00003675
+i: 4
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0127 MB 
+
+E:   -89.10916054
+dE:    -0.00000000
+dPRMS:     0.00000049
+dPMax:     0.00001161
+i: 5
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0151 MB 
+
+E:   -89.10916054
+dE:    -0.00000000
+dPRMS:     0.00000011
+dPMax:     0.00000238
+i: 6
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0171 MB 
+
+E:   -89.10916054
+dE:    -0.00000000
+dPRMS:     0.00000002
+dPMax:     0.00000037
+i: 7
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0194 MB 
+
+E:   -89.10916054
+dE:    -0.00000000
+dPRMS:     0.00000000
+dPMax:     0.00000003
+scf converged: 1
+end scf
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0184 MB 
+
+integral cache searches:  1080.00000000
+integral cache hit ratio:     0.88888889
+end energy gradient
+timing: 0.00000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (n/a%)
+memory: 3.91168 MB 
+
+geometry step: 1
+energy:   -75.33032448
+gradient norm:     0.01891297
+begin symmetry
+finite_group: C1
+rank: 1
+character table: 1x1, 4
+                      C1
+         A    1.00000000
+
+largest_abelian_subgroup: C1
+rank: 1
+end symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.91298 MB 
+
+coordinates: 4x3, 4
+                       x             y             z
+         O    2.06576338   -1.29460708    0.71776953
+         H    3.12240935   -0.43500017    2.00543607
+         H    0.92723797   -0.15387912   -0.20584701
+         H    3.03086374   -2.46288372   -0.40086533
+
+gradient: 4x3, 4
+                       x             y             z
+         O   -0.01054806    0.00988044   -0.00067904
+         H    0.00111295    0.00071796    0.00136143
+         H    0.00572794   -0.00600373    0.00417577
+         H    0.00370717   -0.00459467   -0.00485816
+
+begin energy gradient
+begin symmetry
+finite_group: C1
+rank: 1
+character table: 1x1, 4
+                      C1
+         A    1.00000000
+
+largest_abelian_subgroup: C1
+rank: 1
+end symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.91287 MB 
+
+begin SCF symmetry
+not used: the molecule is kept in the input frame
+end SCF symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.96141 MB 
+
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0002 MB 
+
+begin scf
+target_dE: 1.000000e-06
+target_dPRMS: 1.000000e-08
+target_dPMax: 1.000000e-06
+i: 0
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0018 MB 
+
+E:   -89.12349820
+dE:   -89.12349820
+dPRMS:     0.00004349
+dPMax:     0.00091975
+i: 1
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0065 MB 
+
+E:   -89.12349900
+dE:    -0.00000080
+dPRMS:     0.00001491
+dPMax:     0.00034392
+i: 2
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.009 MB 
+
+E:   -89.12349908
+dE:    -0.00000008
+dPRMS:     0.00000564
+dPMax:     0.00013937
+i: 3
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0113 MB 
+
+E:   -89.12349909
+dE:    -0.00000000
+dPRMS:     0.00000119
+dPMax:     0.00002112
+i: 4
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0136 MB 
+
+E:   -89.12349909
+dE:    -0.00000000
+dPRMS:     0.00000025
+dPMax:     0.00000597
+i: 5
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0162 MB 
+
+E:   -89.12349909
+dE:    -0.00000000
+dPRMS:     0.00000006
+dPMax:     0.00000123
+i: 6
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0188 MB 
+
+E:   -89.12349909
+dE:    -0.00000000
+dPRMS:     0.00000001
+dPMax:     0.00000018
+scf converged: 1
+end scf
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0177 MB 
+
+integral cache searches:   960.00000000
+integral cache hit ratio:     0.87500000
+end energy gradient
+timing: 0.01000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.91232 MB 
+
+geometry step: 2
+energy:   -75.33042094
+gradient norm:     0.00442126
+begin symmetry
+finite_group: C1
+rank: 1
+character table: 1x1, 4
+                      C1
+         A    1.00000000
+
+largest_abelian_subgroup: C1
+rank: 1
+end symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.91362 MB 
+
+coordinates: 4x3, 4
+                       x             y             z
+         O    2.07223106   -1.29925905    0.71793273
+         H    3.12022873   -0.43481859    2.00427288
+         H    0.92660189   -0.15252861   -0.20685844
+         H    3.02721277   -2.45976384   -0.39885391
+
+gradient: 4x3, 4
+                       x             y             z
+         O   -0.00104431    0.00191575   -0.00010418
+         H   -0.00087547    0.00048268   -0.00008042
+         H    0.00240716   -0.00207263    0.00138055
+         H   -0.00048738   -0.00032580   -0.00119594
+
+begin energy gradient
+begin symmetry
+finite_group: C1
+rank: 1
+character table: 1x1, 4
+                      C1
+         A    1.00000000
+
+largest_abelian_subgroup: C1
+rank: 1
+end symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.91351 MB 
+
+begin SCF symmetry
+not used: the molecule is kept in the input frame
+end SCF symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.96205 MB 
+
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0005 MB 
+
+begin scf
+target_dE: 1.000000e-06
+target_dPRMS: 1.000000e-08
+target_dPMax: 1.000000e-06
+i: 0
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0028 MB 
+
+E:   -89.11850311
+dE:   -89.11850311
+dPRMS:     0.00000734
+dPMax:     0.00015233
+i: 1
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.007 MB 
+
+E:   -89.11850314
+dE:    -0.00000003
+dPRMS:     0.00000303
+dPMax:     0.00006813
+i: 2
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0095 MB 
+
+E:   -89.11850314
+dE:    -0.00000000
+dPRMS:     0.00000097
+dPMax:     0.00002028
+i: 3
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0117 MB 
+
+E:   -89.11850314
+dE:    -0.00000000
+dPRMS:     0.00000041
+dPMax:     0.00000607
+i: 4
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.014 MB 
+
+E:   -89.11850314
+dE:    -0.00000000
+dPRMS:     0.00000008
+dPMax:     0.00000145
+i: 5
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0163 MB 
+
+E:   -89.11850314
+dE:    -0.00000000
+dPRMS:     0.00000001
+dPMax:     0.00000025
+i: 6
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0187 MB 
+
+E:   -89.11850314
+dE:     0.00000000
+dPRMS:     0.00000000
+dPMax:     0.00000003
+scf converged: 1
+end scf
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0177 MB 
+
+integral cache searches:   960.00000000
+integral cache hit ratio:     0.87500000
+end energy gradient
+timing: 0.00000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (n/a%)
+memory: 3.91273 MB 
+
+geometry step: 3
+energy:   -75.33042824
+gradient norm:     0.00236777
+begin symmetry
+finite_group: C1
+rank: 1
+character table: 1x1, 4
+                      C1
+         A    1.00000000
+
+largest_abelian_subgroup: C1
+rank: 1
+end symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.91403 MB 
+
+coordinates: 4x3, 4
+                       x             y             z
+         O    2.07261429   -1.30015516    0.71798386
+         H    3.12075352   -0.43508060    2.00434686
+         H    0.92533647   -0.15146054   -0.20756687
+         H    3.02757016   -2.45967379   -0.39827060
+
+gradient: 4x3, 4
+                       x             y             z
+         O    0.00020203    0.00035058    0.00008769
+         H   -0.00076936    0.00060908    0.00007421
+         H    0.00136339   -0.00099972    0.00061179
+         H   -0.00079606    0.00004006   -0.00077369
+
+begin energy gradient
+begin symmetry
+finite_group: C1
+rank: 1
+character table: 1x1, 4
+                      C1
+         A    1.00000000
+
+largest_abelian_subgroup: C1
+rank: 1
+end symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.91393 MB 
+
+begin SCF symmetry
+not used: the molecule is kept in the input frame
+end SCF symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.96246 MB 
+
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0007 MB 
+
+begin scf
+target_dE: 1.000000e-06
+target_dPRMS: 1.000000e-08
+target_dPMax: 1.000000e-06
+i: 0
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0025 MB 
+
+E:   -89.10930656
+dE:   -89.10930656
+dPRMS:     0.00001033
+dPMax:     0.00022029
+i: 1
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0079 MB 
+
+E:   -89.10930661
+dE:    -0.00000004
+dPRMS:     0.00000423
+dPMax:     0.00008957
+i: 2
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.01 MB 
+
+E:   -89.10930661
+dE:    -0.00000000
+dPRMS:     0.00000117
+dPMax:     0.00003168
+i: 3
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0123 MB 
+
+E:   -89.10930661
+dE:    -0.00000000
+dPRMS:     0.00000077
+dPMax:     0.00001400
+i: 4
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0144 MB 
+
+E:   -89.10930661
+dE:    -0.00000000
+dPRMS:     0.00000009
+dPMax:     0.00000147
+i: 5
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0165 MB 
+
+E:   -89.10930661
+dE:    -0.00000000
+dPRMS:     0.00000001
+dPMax:     0.00000019
+scf converged: 1
+end scf
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0155 MB 
+
+integral cache searches:   840.00000000
+integral cache hit ratio:     0.85714286
+end energy gradient
+timing: 0.01000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.9127 MB 
+
+geometry step: 4
+energy:   -75.33043417
+gradient norm:     0.00162728
+begin symmetry
+finite_group: C1
+rank: 1
+character table: 1x1, 4
+                      C1
+         A    1.00000000
+
+largest_abelian_subgroup: C1
+rank: 1
+end symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.9137 MB 
+
+coordinates: 4x3, 4
+                       x             y             z
+         O    2.07205865   -1.30061937    0.71787200
+         H    3.12209142   -0.43599403    2.00434364
+         H    0.92314138   -0.14986187   -0.20855101
+         H    3.02898300   -2.45989481   -0.39717138
+
+gradient: 4x3, 4
+                       x             y             z
+         O    0.00065631   -0.00075966    0.00030709
+         H   -0.00030343    0.00071819    0.00042586
+         H    0.00022426    0.00006127   -0.00014227
+         H   -0.00057714   -0.00001980   -0.00059068
+
+begin energy gradient
+begin symmetry
+finite_group: C1
+rank: 1
+character table: 1x1, 4
+                      C1
+         A    1.00000000
+
+largest_abelian_subgroup: C1
+rank: 1
+end symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.91389 MB 
+
+begin SCF symmetry
+not used: the molecule is kept in the input frame
+end SCF symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.96263 MB 
+
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0011 MB 
+
+begin scf
+target_dE: 1.000000e-06
+target_dPRMS: 1.000000e-08
+target_dPMax: 1.000000e-06
+i: 0
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0034 MB 
+
+E:   -89.10729409
+dE:   -89.10729409
+dPRMS:     0.00000982
+dPMax:     0.00020136
+i: 1
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0077 MB 
+
+E:   -89.10729410
+dE:    -0.00000001
+dPRMS:     0.00000179
+dPMax:     0.00004725
+i: 2
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0103 MB 
+
+E:   -89.10729410
+dE:    -0.00000000
+dPRMS:     0.00000069
+dPMax:     0.00001310
+i: 3
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0125 MB 
+
+E:   -89.10729410
+dE:    -0.00000000
+dPRMS:     0.00000017
+dPMax:     0.00000534
+i: 4
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0148 MB 
+
+E:   -89.10729410
+dE:    -0.00000000
+dPRMS:     0.00000003
+dPMax:     0.00000081
+i: 5
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.017 MB 
+
+E:   -89.10729410
+dE:    -0.00000000
+dPRMS:     0.00000001
+dPMax:     0.00000015
+scf converged: 1
+end scf
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.016 MB 
+
+integral cache searches:   840.00000000
+integral cache hit ratio:     0.85714286
+end energy gradient
+timing: 0.00000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (n/a%)
+memory: 3.91273 MB 
+
+geometry step: 5
+energy:   -75.33043763
+gradient norm:     0.00129975
+begin symmetry
+finite_group: C1
+rank: 1
+character table: 1x1, 4
+                      C1
+         A    1.00000000
+
+largest_abelian_subgroup: C1
+rank: 1
+end symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.91403 MB 
+
+coordinates: 4x3, 4
+                       x             y             z
+         O    2.07125865   -1.30013541    0.71737441
+         H    3.12314227   -0.43752463    2.00366018
+         H    0.92151512   -0.14893538   -0.20898468
+         H    3.03035840   -2.45977466   -0.39555665
+
+gradient: 4x3, 4
+                       x             y             z
+         O    0.00048774   -0.00075017    0.00030525
+         H   -0.00005320    0.00047819    0.00035840
+         H   -0.00017253    0.00033408   -0.00030466
+         H   -0.00026201   -0.00006210   -0.00035899
+
+begin energy gradient
+begin symmetry
+finite_group: C1
+rank: 1
+character table: 1x1, 4
+                      C1
+         A    1.00000000
+
+largest_abelian_subgroup: C1
+rank: 1
+end symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.91393 MB 
+
+begin SCF symmetry
+not used: the molecule is kept in the input frame
+end SCF symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.96246 MB 
+
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0006 MB 
+
+begin scf
+target_dE: 1.000000e-06
+target_dPRMS: 1.000000e-08
+target_dPMax: 1.000000e-06
+i: 0
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0032 MB 
+
+E:   -89.11394774
+dE:   -89.11394774
+dPRMS:     0.00001454
+dPMax:     0.00027573
+i: 1
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0079 MB 
+
+E:   -89.11394779
+dE:    -0.00000005
+dPRMS:     0.00000457
+dPMax:     0.00007754
+i: 2
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0101 MB 
+
+E:   -89.11394780
+dE:    -0.00000001
+dPRMS:     0.00000188
+dPMax:     0.00004396
+i: 3
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0123 MB 
+
+E:   -89.11394780
+dE:    -0.00000000
+dPRMS:     0.00000083
+dPMax:     0.00001358
+i: 4
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0146 MB 
+
+E:   -89.11394780
+dE:    -0.00000000
+dPRMS:     0.00000007
+dPMax:     0.00000141
+i: 5
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0167 MB 
+
+E:   -89.11394780
+dE:    -0.00000000
+dPRMS:     0.00000001
+dPMax:     0.00000019
+scf converged: 1
+end scf
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0157 MB 
+
+integral cache searches:   840.00000000
+integral cache hit ratio:     0.85714286
+end energy gradient
+timing: 0.01000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.9127 MB 
+
+geometry step: 6
+energy:   -75.33043918
+gradient norm:     0.00086086
+begin symmetry
+finite_group: C1
+rank: 1
+character table: 1x1, 4
+                      C1
+         A    1.00000000
+
+largest_abelian_subgroup: C1
+rank: 1
+end symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.914 MB 
+
+coordinates: 4x3, 4
+                       x             y             z
+         O    2.07067767   -1.29906739    0.71609271
+         H    3.12382786   -0.43957522    2.00240547
+         H    0.92043949   -0.14867273   -0.20883942
+         H    3.03132942   -2.45905476   -0.39316550
+
+gradient: 4x3, 4
+                       x             y             z
+         O    0.00019363   -0.00041550   -0.00042155
+         H    0.00002867    0.00003889   -0.00000058
+         H    0.00004675    0.00000578    0.00005345
+         H   -0.00026905    0.00037083    0.00036868
+
+begin energy gradient
+begin symmetry
+finite_group: C1
+rank: 1
+character table: 1x1, 4
+                      C1
+         A    1.00000000
+
+largest_abelian_subgroup: C1
+rank: 1
+end symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.91389 MB 
+
+begin SCF symmetry
+not used: the molecule is kept in the input frame
+end SCF symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.96255 MB 
+
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0009 MB 
+
+begin scf
+target_dE: 1.000000e-06
+target_dPRMS: 1.000000e-08
+target_dPMax: 1.000000e-06
+i: 0
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0033 MB 
+
+E:   -89.11186146
+dE:   -89.11186146
+dPRMS:     0.00000501
+dPMax:     0.00011994
+i: 1
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0075 MB 
+
+E:   -89.11186147
+dE:    -0.00000001
+dPRMS:     0.00000179
+dPMax:     0.00004347
+i: 2
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0101 MB 
+
+E:   -89.11186148
+dE:    -0.00000000
+dPRMS:     0.00000062
+dPMax:     0.00001342
+i: 3
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0123 MB 
+
+E:   -89.11186148
+dE:    -0.00000000
+dPRMS:     0.00000015
+dPMax:     0.00000289
+i: 4
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0146 MB 
+
+E:   -89.11186148
+dE:    -0.00000000
+dPRMS:     0.00000003
+dPMax:     0.00000065
+i: 5
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0169 MB 
+
+E:   -89.11186148
+dE:    -0.00000000
+dPRMS:     0.00000001
+dPMax:     0.00000014
+scf converged: 1
+end scf
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0159 MB 
+
+integral cache searches:   840.00000000
+integral cache hit ratio:     0.85714286
+end energy gradient
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.91273 MB 
+
+geometry step: 7
+energy:   -75.33043901
+gradient norm:     0.00120322
+begin symmetry
+finite_group: C1
+rank: 1
+character table: 1x1, 4
+                      C1
+         A    1.00000000
+
+largest_abelian_subgroup: C1
+rank: 1
+end symmetry
+timing: 0.00000s wall, 0.01000s user + 0.00000s system = 0.01000s CPU (n/a%)
+memory: 3.91403 MB 
+
+coordinates: 4x3, 4
+                       x             y             z
+         O    2.07063334   -1.29850200    0.71678944
+         H    3.12375420   -0.43983805    2.00223777
+         H    0.92013416   -0.14851290   -0.20903175
+         H    3.03175273   -2.45951713   -0.39350220
+
+gradient: 4x3, 4
+                       x             y             z
+         O    0.00019550    0.00047284    0.00079262
+         H   -0.00030092   -0.00033040   -0.00043089
+         H   -0.00010433    0.00006490   -0.00013181
+         H    0.00020975   -0.00020734   -0.00022993
+
+begin energy gradient
+begin symmetry
+finite_group: C1
+rank: 1
+character table: 1x1, 4
+                      C1
+         A    1.00000000
+
+largest_abelian_subgroup: C1
+rank: 1
+end symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.91393 MB 
+
+begin SCF symmetry
+not used: the molecule is kept in the input frame
+end SCF symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.96251 MB 
+
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0008 MB 
+
+begin scf
+target_dE: 1.000000e-06
+target_dPRMS: 1.000000e-08
+target_dPMax: 1.000000e-06
+i: 0
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0034 MB 
+
+E:   -89.11290413
+dE:   -89.11290413
+dPRMS:     0.00000251
+dPMax:     0.00005992
+i: 1
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0081 MB 
+
+E:   -89.11290413
+dE:    -0.00000000
+dPRMS:     0.00000090
+dPMax:     0.00002178
+i: 2
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0102 MB 
+
+E:   -89.11290413
+dE:    -0.00000000
+dPRMS:     0.00000031
+dPMax:     0.00000670
+i: 3
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0126 MB 
+
+E:   -89.11290413
+dE:    -0.00000000
+dPRMS:     0.00000008
+dPMax:     0.00000145
+i: 4
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0147 MB 
+
+E:   -89.11290413
+dE:    -0.00000000
+dPRMS:     0.00000001
+dPMax:     0.00000032
+i: 5
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0167 MB 
+
+E:   -89.11290413
+dE:    -0.00000000
+dPRMS:     0.00000000
+dPMax:     0.00000007
+scf converged: 1
+end scf
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0157 MB 
+
+integral cache searches:   840.00000000
+integral cache hit ratio:     0.85714286
+end energy gradient
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.9127 MB 
+
+geometry step: 8
+energy:   -75.33043938
+gradient norm:     0.00041837
+begin symmetry
+finite_group: C1
+rank: 1
+character table: 1x1, 4
+                      C1
+         A    1.00000000
+
+largest_abelian_subgroup: C1
+rank: 1
+end symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.914 MB 
+
+coordinates: 4x3, 4
+                       x             y             z
+         O    2.07065550   -1.29878469    0.71644108
+         H    3.12379103   -0.43970664    2.00232162
+         H    0.92028683   -0.14859281   -0.20893559
+         H    3.03154108   -2.45928594   -0.39333385
+
+gradient: 4x3, 4
+                       x             y             z
+         O    0.00019408    0.00002891    0.00018568
+         H   -0.00013596   -0.00014568   -0.00021558
+         H   -0.00002878    0.00003535   -0.00003916
+         H   -0.00002934    0.00008142    0.00006906
+
+status: converged
+begin symmetry
+finite_group: C1
+rank: 1
+character table: 1x1, 4
+                      C1
+         A    1.00000000
+
+largest_abelian_subgroup: C1
+rank: 1
+end symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.91396 MB 
+
+optimized coordinates: 4x3, 4
+                       x             y             z
+         O    2.07065550   -1.29878469    0.71644108
+         H    3.12379103   -0.43970664    2.00232162
+         H    0.92028683   -0.14859281   -0.20893559
+         H    3.03154108   -2.45928594   -0.39333385
+
+rotation_to_std_frame: 3x3, 4
+                 1             2             3
+   1    1.00000000    0.00000000    0.00000000
+   2    0.00000000    1.00000000    0.00000000
+   3    0.00000000    0.00000000    1.00000000
+
+translation_to_std_frame: 3, 5
+             1             2             3
+    0.00000000    0.00000000    0.00000000
+begin SCF symmetry
+not used: the molecule is kept in the input frame
+end SCF symmetry
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 3.96275 MB 
+
+begin scf
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0021 MB 
+
+target_dE: 1.000000e-06
+target_dPRMS: 1.000000e-08
+target_dPMax: 1.000000e-06
+i: 0
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0038 MB 
+
+E:   -89.10766438
+dE:   -89.10766438
+dPRMS:     0.01696873
+dPMax:     0.31478074
+i: 1
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0092 MB 
+
+E:   -89.11248968
+dE:    -0.00482530
+dPRMS:     0.00127878
+dPMax:     0.03501221
+i: 2
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0117 MB 
+
+E:   -89.11285893
+dE:    -0.00036924
+dPRMS:     0.00035223
+dPMax:     0.00459988
+i: 3
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.014 MB 
+
+E:   -89.11290200
+dE:    -0.00004308
+dPRMS:     0.00015681
+dPMax:     0.00280249
+i: 4
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0163 MB 
+
+E:   -89.11290408
+dE:    -0.00000207
+dPRMS:     0.00004102
+dPMax:     0.00082605
+i: 5
+begin forming JK
+incremental: 1
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0185 MB 
+
+E:   -89.11290413
+dE:    -0.00000005
+dPRMS:     0.00000714
+dPMax:     0.00021080
+i: 6
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0209 MB 
+
+E:   -89.11290413
+dE:    -0.00000000
+dPRMS:     0.00000003
+dPMax:     0.00000052
+i: 7
+begin forming JK
+incremental: 0
+polarized: 0
+end forming JK
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.023 MB 
+
+E:   -89.11290413
+dE:    -0.00000000
+dPRMS:     0.00000000
+dPMax:     0.00000001
+scf converged: 1
+begin results
+total_energy:   -75.33043938
+ground state symmetry: A
+alpha_orbital_energies: 8, 5
+         1 - a         2 - a         3 - a         4 - a         5 - a
+  -20.85088964   -1.77280685   -1.09369884   -1.09363928   -0.90591160
+         6 - a         7 - a         8 - a
+    0.08665939    0.27147848    0.27164951
+alpha_orbital_occupations: 8, 5
+         1 - a         2 - a         3 - a         4 - a         5 - a
+    1.00000000    1.00000000    1.00000000    1.00000000    1.00000000
+         6 - a         7 - a         8 - a
+    0.00000000    0.00000000    0.00000000
+begin Mulliken analysis
+Mulliken orbital populations: 8, 5
+             1             2             3             4             5
+    1.99674228    1.73758703    1.52829225    1.52070979    1.47260838
+             6             7             8
+    0.58135850    0.58133756    0.58136421
+Mulliken atomic populations: 4, 5
+             1             2             3             4
+    8.25593973    0.58135850    0.58133756    0.58136421
+Mulliken atomic charges: 4, 5
+             1             2             3             4
+   -0.25593973    0.41864150    0.41866244    0.41863579
+Mulliken overlap populations: 4x4, 4
+                 1             2             3             4
+   1    7.40990472    0.28203135    0.28199430    0.28200936
+   2    0.28203135    0.35208654   -0.02637215   -0.02638723
+   3    0.28199430   -0.02637215    0.35208265   -0.02636723
+   4    0.28200936   -0.02638723   -0.02636723    0.35210932
+
+end Mulliken analysis
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0243 MB 
+
+begin Lowdin analysis
+Lowdin orbital populations: 8, 5
+             1             2             3             4             5
+    1.99396975    1.49851233    1.51942435    1.51173684    1.46292493
+             6             7             8
+    0.67118294    0.67109754    0.67115131
+Lowdin atomic populations: 4, 5
+             1             2             3             4
+    7.98656821    0.67118294    0.67109754    0.67115131
+Lowdin atomic charges: 4, 5
+             1             2             3             4
+    0.01343179    0.32881706    0.32890246    0.32884869
+end Lowdin analysis
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0258 MB 
+
+begin Mayer analysis
+bond order threshold:     0.05000000
+bond orders: 3, 5
+           1 2           1 3           1 4
+    0.79834219    0.79832101    0.79835082
+Vtotal: 4, 5
+             1             2             3             4
+    2.39501402    0.82473930    0.82472176    0.82474408
+Vfree: 4, 5
+             1             2             3             4
+    0.00000000    0.00000000    0.00000000    0.00000000
+end Mayer analysis
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0255 MB 
+
+begin Gopinathan-Jug analysis
+bond order threshold:     0.05000000
+bond orders: 3, 5
+           1 2           1 3           1 4
+    0.44455097    0.44452071    0.44454053
+end Gopinathan-Jug analysis
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0255 MB 
+
+begin Nalewajski-Mrozek analysis
+bond order threshold:     0.05000000
+bond orders: 3, 5
+           1 2           1 3           1 4
+    1.00003979    1.00000312    1.00002793
+Vab: 4x4, 4
+                 1             2             3             4
+   1    0.00000000    0.44455097    0.44452071    0.44454053
+   2    0.44455097    0.00000000    0.00069542    0.00069328
+   3    0.44452071    0.00069542    0.00000000    0.00069546
+   4    0.44454053    0.00069328    0.00069546    0.00000000
+
+Vi: 4, 5
+             1             2             3             4
+    0.55036114    0.27703016    0.27704421    0.27703537
+Vc: 4, 5
+             1             2             3             4
+    0.28757735    0.00000000    0.00000000    0.00000000
+end Nalewajski-Mrozek analysis
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0259 MB 
+
+end results
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0241 MB 
+
+end scf
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0225 MB 
+
+begin el-stat-prop
+rotation_to_std_frame: 3x3, 4
+                 1             2             3
+   1    0.42275639    0.31842088    0.84846047
+   2   -0.67331561    0.73700571    0.05889546
+   3   -0.60656667   -0.59618011    0.52597163
+
+translation_to_std_frame: 3, 5
+             1             2             3
+    2.14916936   -1.22162390    0.64832553
+dipoles (in std-frame) [total, electrons contribution]: 3, 5
+           p_x           p_y           p_z
+   -0.00015548    0.00001888   -0.63148660
+dipole (in inp-frame) [total]: 3, 5
+           p_x           p_y           p_z
+    2.53212964   -0.84517974    0.31605069
+end el-stat-prop
+timing: 0.00000s wall, 0.00000s user + 0.00000s system = 0.00000s CPU (n/a%)
+memory: 20.0237 MB 
+
+integral cache searches:  1074.00000000
+integral cache hit ratio:     0.88826816
+end Geometry optimization
+timing: 0.05000s wall, 0.04000s user + 0.00000s system = 0.04000s CPU (80.0%)
+memory: 3.91223 MB 
+
+termination: normal
+end niedoida
+timing: 0.29000s wall, 0.26000s user + 0.02000s system = 0.28000s CPU (96.6%)
+memory: 3.90439 MB 
+

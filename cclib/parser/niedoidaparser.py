@@ -423,6 +423,7 @@ class Niedoida(logfileparser.Logfile):
             self._in("Geometry optimization")
             and not self._in("scf")
             and not self._in("energy gradient")
+            and not self._in("el-stat-prop")
         ):
             if key == "geometry step":
                 if int(value) == 0:
@@ -487,7 +488,9 @@ class Niedoida(logfileparser.Logfile):
                 # standard frame too, unless the input has use_input_coords:
                 # they are then in the frame of the input, and this section
                 # starts with the transformation r' = R (r - t) from there to
-                # the standard frame, which is undone here.  (Builds before
+                # the standard frame, which is undone here.  The standard
+                # frame may turn during an optimisation; the one meant here,
+                # after it, is that of the last step.  (Builds before
                 # niedoida/niedoida#169 do not print it, and their dipole with
                 # use_input_coords lacks the nuclear contribution.  The
                 # input-frame dipole of charged molecules is also wrong in

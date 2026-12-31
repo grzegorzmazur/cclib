@@ -1,0 +1,21 @@
+title: H3O+ HF/STO-3G optimization, away from the standard frame
+
+run_type: geometry_optimization
+theory: hf
+basis_set: sto-3g
+
+properties:
+  electric:
+    dipole_in_std_frame: true
+    dipole_in_inp_frame: true
+
+units:
+  length: angstrom
+  energy: hartree
+
+charge: 1
+atoms:
+ - O 1.10 -0.69 0.38
+ - H 1.65 -0.23 1.06
+ - H 0.49 -0.08 -0.11
+ - H 1.60 -1.30 -0.21
