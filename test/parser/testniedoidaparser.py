@@ -614,3 +614,213 @@ def test_dressed_tddft_method() -> None:
     for undressed in ("restricted tdks rpa", "initial guess"):
         data = Niedoida(io.StringIO(log.replace("restricted tdhf", undressed))).parse()
         assert data.metadata["excited_states_method"] == "dressed TD-DFT"
+
+
+# The optimization of the lowest singlet state of BH (dressed CIS/6-31G), cut
+# down to its first and last steps and, in the single point after them, to
+# three states.
+EXCITED_STATE_OPTIMIZATION = """\
+begin niedoida
+begin job info
+charge: 0
+multiplicity: 1
+theory: HF
+run type: geometry optimization
+energy unit: hartree
+end job info
+begin Geometry optimization
+begin energy gradient
+begin scf
+target_dE: 1.000000e-10
+target_dPRMS: 1.000000e-11
+target_dPMax: 1.000000e-09
+end scf
+dressed with double excitation: 3->4,3->4
+energy of the double excitation:     0.82666296
+begin restricted dressed cis
+begin davidson-liu diagonalization
+iteration: 0
+eigenvalues: 3, 5
+             1             2             3
+    0.10865325    0.10865325    0.39200027
+end davidson-liu diagonalization
+end restricted dressed cis
+excited state: 1
+excitation energy:     0.10865325
+end energy gradient
+geometry step: 0
+energy:   -24.99881847
+gradient norm:     0.03927747
+coordinates: 2x3, 4
+                       x             y             z
+         B    0.00000000    0.00000000   -0.40944066
+         H    0.00000000    0.00000000    2.04720330
+
+gradient: 2x3, 4
+                       x             y             z
+         B    0.00000000    0.00000000   -0.02777337
+         H    0.00000000    0.00000000    0.02777337
+
+begin energy gradient
+begin scf
+target_dE: 1.000000e-10
+target_dPRMS: 1.000000e-11
+target_dPMax: 1.000000e-09
+end scf
+begin restricted dressed cis
+end restricted dressed cis
+excited state: 1
+excitation energy:     0.10755600
+end energy gradient
+geometry step: 5
+energy:   -25.00129097
+gradient norm:     0.00000285
+coordinates: 2x3, 4
+                       x             y             z
+         B    0.00000000    0.00000000   -0.38217741
+         H    0.00000000    0.00000000    1.91088703
+
+gradient: 2x3, 4
+                       x             y             z
+         B    0.00000000    0.00000000    0.00000202
+         H    0.00000000    0.00000000   -0.00000202
+
+status: converged
+optimized coordinates: 2x3, 4
+                       x             y             z
+         B    0.00000000    0.00000000   -0.38217741
+         H    0.00000000    0.00000000    1.91088703
+
+begin scf
+begin results
+total_energy:   -25.10884697
+end results
+end scf
+begin singlet states
+dressed with double excitation: 3->4,3->4
+energy of the double excitation:     0.82594870
+begin restricted dressed cis
+end restricted dressed cis
+energies: 3, 5
+             1             2             3
+    0.10755600    0.10755600    0.40949834
+energies (eV): 3, 5
+             1             2             3
+    2.92674777    2.92674777   11.14301690
+double excitation weights: 3, 5
+             1             2             3
+    0.00000000    0.00000000    0.00094000
+state: 1
+energy (eV):     2.92674777
+symmetry: E
+coefficients: 3, 5
+          2->4          3->4          3->8
+   -0.12168137    0.98400862   -0.12747374
+state: 2
+energy (eV):     2.92674777
+symmetry: E
+coefficients: 3, 5
+          2->5          3->5          3->9
+   -0.12168137    0.98400862   -0.12747374
+state: 3
+energy (eV):    11.14301690
+symmetry: A1
+coefficients: 3, 5
+          3->6          3->7         3->10
+    0.98650359   -0.12184115   -0.08655631
+ground state -> excited states transition dipole moments: 3x3, 4
+                 1             2             3
+   1   -0.88840403    0.00000000    0.00000000
+   2    0.00000000   -0.88840403    0.00000000
+   3    0.00000000    0.00000000    1.82294588
+
+oscillator_strength: 3, 5
+             1             2             3
+    0.05659322    0.05659322    0.90721128
+begin NTO
+state: 1
+contribution:     0.99989487
+h coeffs: 3, 5
+             1             2             3
+   -0.00269224   -0.12396839    0.99228252
+end NTO
+end singlet states
+end Geometry optimization
+termination: normal
+end niedoida
+"""
+
+
+def test_excited_states_optimization() -> None:
+    """The excited states after an optimization are those of the last geometry."""
+    data = Niedoida(io.StringIO(EXCITED_STATE_OPTIMIZATION)).parse()
+    assert data.metadata["excited_states_method"] == "dressed CIS"
+    assert data.etenergies == pytest.approx(
+        convertor(numpy.array([0.10755600, 0.10755600, 0.40949834]), "hartree", "wavenumber")
+    )
+    assert data.etsyms == ["Singlet-E", "Singlet-E", "Singlet-A1"]
+    assert data.etoscs.tolist() == [0.05659322, 0.05659322, 0.90721128]
+    assert data.etdips.tolist() == [
+        [-0.88840403, 0.0, 0.0],
+        [0.0, -0.88840403, 0.0],
+        [0.0, 0.0, 1.82294588],
+    ]
+    assert data.etsecs == [
+        [
+            [(1, 0), (3, 0), -0.12168137],
+            [(2, 0), (3, 0), 0.98400862],
+            [(2, 0), (7, 0), -0.12747374],
+        ],
+        [
+            [(1, 0), (4, 0), -0.12168137],
+            [(2, 0), (4, 0), 0.98400862],
+            [(2, 0), (8, 0), -0.12747374],
+        ],
+        [
+            [(2, 0), (5, 0), 0.98650359],
+            [(2, 0), (6, 0), -0.12184115],
+            [(2, 0), (9, 0), -0.08655631],
+        ],
+    ]
+
+    # the steps are read as before, without the single point after them
+    assert convertor(data.scfenergies, "eV", "hartree") == pytest.approx(
+        numpy.array([-24.99881847, -25.00129097])
+    )
+    assert data.geovalues.tolist() == [[0.03927747], [0.00000285]]
+    assert data.atomcoords.shape == data.grads.shape == (2, 2, 3)
+    assert data.optstatus[-1] == data.OPT_DONE
+
+
+@pytest.mark.parametrize(
+    "scaling, methods",
+    [
+        ("", ["HF", "MP2"]),
+        # the total energy of a double hybrid is not an MP2 one
+        ("mp2_scaling_factor:     0.27000000\n", ["HF"]),
+    ],
+)
+def test_mp2_optimization(tmp_path, scaling, methods) -> None:
+    """The MP2 energy is computed once, after the optimization.
+
+    The lines added here are those of water_mp2.log.
+    """
+    text = (DATADIR / "water_hf_gopt.log").read_text()
+    end = "end Geometry optimization\n"
+    assert text.count(end) == 1
+    log = tmp_path / "mp2.log"
+    log.write_text(
+        text.replace(
+            end,
+            "begin mp2\nend mp2\n"
+            "mp2_energy_correction:    -0.03590088\n"
+            f"{scaling}"
+            "total_mp2_energy:   -74.99947701\n" + end,
+        )
+    )
+    data = ccread(str(log))
+    assert data.metadata["methods"] == methods
+    assert convertor(data.mpenergies, "eV", "hartree") == pytest.approx(
+        numpy.array([[-74.99947701]])
+    )
+    assert len(data.scfenergies) == 6

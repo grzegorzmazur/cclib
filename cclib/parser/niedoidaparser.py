@@ -36,6 +36,18 @@ import numpy
 # evaluations during an optimisation), not to the reported wavefunction.
 _AUXILIARY_SECTIONS = ("promolecule", "initial guess", "energy gradient")
 
+# Keys read in the section "Geometry optimization" itself.  All else there is
+# printed by the single point at the final geometry, which is inside that
+# section too, with the same keys and sections as without an optimisation.
+_OPTIMIZATION_KEYS = (
+    "geometry step",
+    "target_gradient_norm",
+    "energy",
+    "gradient norm",
+    "gradient",
+    "status",
+)
+
 # Excited-state section name -> metadata["excited_states_method"].
 _TD_METHODS = {
     "restricted cis": "CIS",
@@ -419,12 +431,7 @@ class Niedoida(logfileparser.Logfile):
             self._read_matrix(inputfile, value)
 
         # ---- geometry optimisation --------------------------------------
-        elif (
-            self._in("Geometry optimization")
-            and not self._in("scf")
-            and not self._in("energy gradient")
-            and not self._in("el-stat-prop")
-        ):
+        elif self.sections[-1:] == ["Geometry optimization"] and key in _OPTIMIZATION_KEYS:
             if key == "geometry step":
                 if int(value) == 0:
                     # step 0 prints the input geometry again
